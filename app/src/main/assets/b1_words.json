@@ -1,0 +1,8002 @@
+[
+  {
+    "id": 1,
+    "en": "ability",
+    "ru": "способность",
+    "tr": "əˈbɪləti",
+    "dr": "the power or skill to do something",
+    "ex": "She has the ability to learn languages quickly."
+  },
+  {
+    "id": 2,
+    "en": "abroad",
+    "ru": "за границей",
+    "tr": "əˈbrɔːd",
+    "dr": "in or to a foreign country",
+    "ex": "He works abroad for a year."
+  },
+  {
+    "id": 3,
+    "en": "absent",
+    "ru": "отсутствующий",
+    "tr": "ˈæbsənt",
+    "dr": "not present in a place",
+    "ex": "Tom was absent from school today."
+  },
+  {
+    "id": 4,
+    "en": "absolutely",
+    "ru": "абсолютно",
+    "tr": "ˈæbsəluːtli",
+    "dr": "completely and without any doubt",
+    "ex": "You are absolutely right."
+  },
+  {
+    "id": 5,
+    "en": "accent",
+    "ru": "акцент",
+    "tr": "ˈæksent",
+    "dr": "a way of pronouncing words that shows where you are from",
+    "ex": "She speaks with a French accent."
+  },
+  {
+    "id": 6,
+    "en": "accept",
+    "ru": "принимать",
+    "tr": "əkˈsept",
+    "dr": "to take something that is offered",
+    "ex": "He accepted the job offer."
+  },
+  {
+    "id": 7,
+    "en": "acceptable",
+    "ru": "приемлемый",
+    "tr": "əkˈseptəbl",
+    "dr": "good enough or allowed",
+    "ex": "The quality is not acceptable."
+  },
+  {
+    "id": 8,
+    "en": "access",
+    "ru": "доступ",
+    "tr": "ˈækses",
+    "dr": "the right or way to enter or use something",
+    "ex": "Students have access to the library."
+  },
+  {
+    "id": 9,
+    "en": "accommodation",
+    "ru": "жильё",
+    "tr": "əˌkɒməˈdeɪʃn",
+    "dr": "a place to stay or live",
+    "ex": "We need accommodation for three nights."
+  },
+  {
+    "id": 10,
+    "en": "accompany",
+    "ru": "сопровождать",
+    "tr": "əˈkʌmpəni",
+    "dr": "to go somewhere with someone",
+    "ex": "I will accompany you to the station."
+  },
+  {
+    "id": 11,
+    "en": "account",
+    "ru": "счёт",
+    "tr": "əˈkaʊnt",
+    "dr": "an arrangement to keep money in a bank",
+    "ex": "I opened a bank account."
+  },
+  {
+    "id": 12,
+    "en": "accurate",
+    "ru": "точный",
+    "tr": "ˈækjərət",
+    "dr": "correct and exact",
+    "ex": "The report is accurate."
+  },
+  {
+    "id": 13,
+    "en": "achieve",
+    "ru": "достигать",
+    "tr": "əˈtʃiːv",
+    "dr": "to succeed in doing something with effort",
+    "ex": "She achieved her goal."
+  },
+  {
+    "id": 14,
+    "en": "achievement",
+    "ru": "достижение",
+    "tr": "əˈtʃiːvmənt",
+    "dr": "something good done with effort",
+    "ex": "Winning the prize was a great achievement."
+  },
+  {
+    "id": 15,
+    "en": "act",
+    "ru": "действовать",
+    "tr": "ækt",
+    "dr": "to do something",
+    "ex": "We must act quickly."
+  },
+  {
+    "id": 16,
+    "en": "action",
+    "ru": "действие",
+    "tr": "ˈækʃn",
+    "dr": "the process of doing something",
+    "ex": "The police took action."
+  },
+  {
+    "id": 17,
+    "en": "active",
+    "ru": "активный",
+    "tr": "ˈæktɪv",
+    "dr": "busy and full of energy",
+    "ex": "My grandmother is very active."
+  },
+  {
+    "id": 18,
+    "en": "admire",
+    "ru": "восхищаться",
+    "tr": "ədˈmaɪə(r)",
+    "dr": "to respect and like someone or something",
+    "ex": "I admire her courage."
+  },
+  {
+    "id": 19,
+    "en": "admit",
+    "ru": "признавать",
+    "tr": "ədˈmɪt",
+    "dr": "to say that something is true, often unwillingly",
+    "ex": "He admitted his mistake."
+  },
+  {
+    "id": 20,
+    "en": "advantage",
+    "ru": "преимущество",
+    "tr": "ədˈvɑːntɪdʒ",
+    "dr": "something that helps you to be more successful",
+    "ex": "Speaking English is an advantage."
+  },
+  {
+    "id": 21,
+    "en": "advertise",
+    "ru": "рекламировать",
+    "tr": "ˈædvətaɪz",
+    "dr": "to tell people about a product so they buy it",
+    "ex": "They advertise on TV."
+  },
+  {
+    "id": 22,
+    "en": "advertisement",
+    "ru": "реклама",
+    "tr": "ədˈvɜːtɪsmənt",
+    "dr": "a notice that tells people about a product or job",
+    "ex": "I saw an advertisement for a new phone."
+  },
+  {
+    "id": 23,
+    "en": "advise",
+    "ru": "советовать",
+    "tr": "ədˈvaɪz",
+    "dr": "to tell someone what you think they should do",
+    "ex": "The doctor advised me to rest."
+  },
+  {
+    "id": 24,
+    "en": "afford",
+    "ru": "позволить себе",
+    "tr": "əˈfɔːd",
+    "dr": "to have enough money to buy something",
+    "ex": "I can't afford a new car."
+  },
+  {
+    "id": 25,
+    "en": "agency",
+    "ru": "агентство",
+    "tr": "ˈeɪdʒənsi",
+    "dr": "a business that provides a service",
+    "ex": "She works for a travel agency."
+  },
+  {
+    "id": 26,
+    "en": "ahead",
+    "ru": "впереди",
+    "tr": "əˈhed",
+    "dr": "in front or forward",
+    "ex": "The road ahead is closed."
+  },
+  {
+    "id": 27,
+    "en": "aim",
+    "ru": "цель",
+    "tr": "eɪm",
+    "dr": "something you want to achieve",
+    "ex": "My aim is to pass the exam."
+  },
+  {
+    "id": 28,
+    "en": "alarm",
+    "ru": "тревога",
+    "tr": "əˈlɑːm",
+    "dr": "a warning sound or signal",
+    "ex": "The fire alarm went off."
+  },
+  {
+    "id": 29,
+    "en": "alcoholic",
+    "ru": "алкогольный",
+    "tr": "ˌælkəˈhɒlɪk",
+    "dr": "containing alcohol",
+    "ex": "He doesn't drink alcoholic drinks."
+  },
+  {
+    "id": 30,
+    "en": "alive",
+    "ru": "живой",
+    "tr": "əˈlaɪv",
+    "dr": "not dead",
+    "ex": "The fish is still alive."
+  },
+  {
+    "id": 31,
+    "en": "allow",
+    "ru": "разрешать",
+    "tr": "əˈlaʊ",
+    "dr": "to let someone do something",
+    "ex": "Dogs are not allowed here."
+  },
+  {
+    "id": 32,
+    "en": "aloud",
+    "ru": "вслух",
+    "tr": "əˈlaʊd",
+    "dr": "in a voice that other people can hear",
+    "ex": "Read the text aloud."
+  },
+  {
+    "id": 33,
+    "en": "alphabet",
+    "ru": "алфавит",
+    "tr": "ˈælfəbet",
+    "dr": "the set of letters used in a language",
+    "ex": "The English alphabet has 26 letters."
+  },
+  {
+    "id": 34,
+    "en": "altogether",
+    "ru": "в общей сложности",
+    "tr": "ˌɔːltəˈɡeðə(r)",
+    "dr": "in total",
+    "ex": "There are ten people altogether."
+  },
+  {
+    "id": 35,
+    "en": "amaze",
+    "ru": "изумлять",
+    "tr": "əˈmeɪz",
+    "dr": "to surprise someone very much",
+    "ex": "His skill amazed everyone."
+  },
+  {
+    "id": 36,
+    "en": "amazed",
+    "ru": "изумлённый",
+    "tr": "əˈmeɪzd",
+    "dr": "very surprised",
+    "ex": "I was amazed by the view."
+  },
+  {
+    "id": 37,
+    "en": "ambition",
+    "ru": "амбиция",
+    "tr": "æmˈbɪʃn",
+    "dr": "a strong wish to be successful",
+    "ex": "Her ambition is to be a doctor."
+  },
+  {
+    "id": 38,
+    "en": "amount",
+    "ru": "количество",
+    "tr": "əˈmaʊnt",
+    "dr": "how much of something there is",
+    "ex": "A large amount of money was lost."
+  },
+  {
+    "id": 39,
+    "en": "amusing",
+    "ru": "забавный",
+    "tr": "əˈmjuːzɪŋ",
+    "dr": "funny and entertaining",
+    "ex": "It was an amusing story."
+  },
+  {
+    "id": 40,
+    "en": "ancient",
+    "ru": "древний",
+    "tr": "ˈeɪnʃənt",
+    "dr": "very old",
+    "ex": "We visited ancient ruins."
+  },
+  {
+    "id": 41,
+    "en": "ankle",
+    "ru": "лодыжка",
+    "tr": "ˈæŋkl",
+    "dr": "the joint between your foot and your leg",
+    "ex": "She hurt her ankle."
+  },
+  {
+    "id": 42,
+    "en": "anniversary",
+    "ru": "годовщина",
+    "tr": "ˌænɪˈvɜːsəri",
+    "dr": "a date when something happened in an earlier year",
+    "ex": "It is our wedding anniversary today."
+  },
+  {
+    "id": 43,
+    "en": "announce",
+    "ru": "объявлять",
+    "tr": "əˈnaʊns",
+    "dr": "to tell people something officially",
+    "ex": "They announced the winner."
+  },
+  {
+    "id": 44,
+    "en": "annoy",
+    "ru": "раздражать",
+    "tr": "əˈnɔɪ",
+    "dr": "to make someone a little angry",
+    "ex": "Loud music annoys me."
+  },
+  {
+    "id": 45,
+    "en": "annoyed",
+    "ru": "раздражённый",
+    "tr": "əˈnɔɪd",
+    "dr": "a little angry",
+    "ex": "She was annoyed with him."
+  },
+  {
+    "id": 46,
+    "en": "annoying",
+    "ru": "раздражающий",
+    "tr": "əˈnɔɪɪŋ",
+    "dr": "making you feel angry",
+    "ex": "That noise is really annoying."
+  },
+  {
+    "id": 47,
+    "en": "annual",
+    "ru": "ежегодный",
+    "tr": "ˈænjuəl",
+    "dr": "happening once a year",
+    "ex": "The annual meeting is in May."
+  },
+  {
+    "id": 48,
+    "en": "anxious",
+    "ru": "тревожный",
+    "tr": "ˈæŋkʃəs",
+    "dr": "worried and nervous",
+    "ex": "He felt anxious before the exam."
+  },
+  {
+    "id": 49,
+    "en": "apart",
+    "ru": "отдельно",
+    "tr": "əˈpɑːt",
+    "dr": "separated by a distance",
+    "ex": "The two houses are a mile apart."
+  },
+  {
+    "id": 50,
+    "en": "apologize",
+    "ru": "извиняться",
+    "tr": "əˈpɒlədʒaɪz",
+    "dr": "to say sorry",
+    "ex": "He apologized for being late."
+  },
+  {
+    "id": 51,
+    "en": "appear",
+    "ru": "появляться",
+    "tr": "əˈpɪə(r)",
+    "dr": "to come into view",
+    "ex": "A cat appeared at the door."
+  },
+  {
+    "id": 52,
+    "en": "appearance",
+    "ru": "внешность",
+    "tr": "əˈpɪərəns",
+    "dr": "the way someone or something looks",
+    "ex": "Don't judge people by their appearance."
+  },
+  {
+    "id": 53,
+    "en": "application",
+    "ru": "заявка",
+    "tr": "ˌæplɪˈkeɪʃn",
+    "dr": "a formal request, for example for a job",
+    "ex": "I sent my application yesterday."
+  },
+  {
+    "id": 54,
+    "en": "apply",
+    "ru": "подавать заявку",
+    "tr": "əˈplaɪ",
+    "dr": "to ask formally for something",
+    "ex": "She applied for a visa."
+  },
+  {
+    "id": 55,
+    "en": "approach",
+    "ru": "подход",
+    "tr": "əˈprəʊtʃ",
+    "dr": "a way of dealing with something",
+    "ex": "We need a new approach."
+  },
+  {
+    "id": 56,
+    "en": "approve",
+    "ru": "одобрять",
+    "tr": "əˈpruːv",
+    "dr": "to agree that something is good",
+    "ex": "My parents approve of my plan."
+  },
+  {
+    "id": 57,
+    "en": "approximately",
+    "ru": "приблизительно",
+    "tr": "əˈprɒksɪmətli",
+    "dr": "about; not exactly",
+    "ex": "The trip takes approximately two hours."
+  },
+  {
+    "id": 58,
+    "en": "argue",
+    "ru": "спорить",
+    "tr": "ˈɑːɡjuː",
+    "dr": "to speak angrily with someone who disagrees",
+    "ex": "They argue about money."
+  },
+  {
+    "id": 59,
+    "en": "argument",
+    "ru": "спор",
+    "tr": "ˈɑːɡjumənt",
+    "dr": "an angry discussion between people",
+    "ex": "We had an argument."
+  },
+  {
+    "id": 60,
+    "en": "army",
+    "ru": "армия",
+    "tr": "ˈɑːmi",
+    "dr": "a large group of soldiers",
+    "ex": "He joined the army."
+  },
+  {
+    "id": 61,
+    "en": "arrange",
+    "ru": "организовывать",
+    "tr": "əˈreɪndʒ",
+    "dr": "to plan or organize something",
+    "ex": "I'll arrange a meeting."
+  },
+  {
+    "id": 62,
+    "en": "arrangement",
+    "ru": "договорённость",
+    "tr": "əˈreɪndʒmənt",
+    "dr": "a plan or preparation for something",
+    "ex": "We made an arrangement to meet."
+  },
+  {
+    "id": 63,
+    "en": "arrest",
+    "ru": "арестовывать",
+    "tr": "əˈrest",
+    "dr": "to take someone to a police station",
+    "ex": "The police arrested the thief."
+  },
+  {
+    "id": 64,
+    "en": "arrival",
+    "ru": "прибытие",
+    "tr": "əˈraɪvl",
+    "dr": "the act of reaching a place",
+    "ex": "We waited for the arrival of the train."
+  },
+  {
+    "id": 65,
+    "en": "article",
+    "ru": "статья",
+    "tr": "ˈɑːtɪkl",
+    "dr": "a piece of writing in a newspaper",
+    "ex": "I read an article about health."
+  },
+  {
+    "id": 66,
+    "en": "ashamed",
+    "ru": "пристыженный",
+    "tr": "əˈʃeɪmd",
+    "dr": "feeling guilty or embarrassed",
+    "ex": "He felt ashamed of his behaviour."
+  },
+  {
+    "id": 67,
+    "en": "asleep",
+    "ru": "спящий",
+    "tr": "əˈsliːp",
+    "dr": "sleeping",
+    "ex": "The baby is asleep."
+  },
+  {
+    "id": 68,
+    "en": "assistant",
+    "ru": "помощник",
+    "tr": "əˈsɪstənt",
+    "dr": "a person who helps someone",
+    "ex": "She is a shop assistant."
+  },
+  {
+    "id": 69,
+    "en": "atmosphere",
+    "ru": "атмосфера",
+    "tr": "ˈætməsfɪə(r)",
+    "dr": "the feeling of a place",
+    "ex": "The café has a friendly atmosphere."
+  },
+  {
+    "id": 70,
+    "en": "attach",
+    "ru": "прикреплять",
+    "tr": "əˈtætʃ",
+    "dr": "to fix one thing to another",
+    "ex": "Please attach the photo to the email."
+  },
+  {
+    "id": 71,
+    "en": "attack",
+    "ru": "нападение",
+    "tr": "əˈtæk",
+    "dr": "an attempt to hurt someone or something",
+    "ex": "The attack happened at night."
+  },
+  {
+    "id": 72,
+    "en": "attempt",
+    "ru": "попытка",
+    "tr": "əˈtempt",
+    "dr": "an effort to do something",
+    "ex": "It was a good attempt."
+  },
+  {
+    "id": 73,
+    "en": "attend",
+    "ru": "посещать",
+    "tr": "əˈtend",
+    "dr": "to be present at an event",
+    "ex": "She attends English classes."
+  },
+  {
+    "id": 74,
+    "en": "attention",
+    "ru": "внимание",
+    "tr": "əˈtenʃn",
+    "dr": "careful listening or looking",
+    "ex": "Pay attention to the teacher."
+  },
+  {
+    "id": 75,
+    "en": "attitude",
+    "ru": "отношение",
+    "tr": "ˈætɪtjuːd",
+    "dr": "the way you think or feel about something",
+    "ex": "He has a positive attitude."
+  },
+  {
+    "id": 76,
+    "en": "attract",
+    "ru": "привлекать",
+    "tr": "əˈtrækt",
+    "dr": "to make someone interested or come closer",
+    "ex": "The festival attracts many tourists."
+  },
+  {
+    "id": 77,
+    "en": "attraction",
+    "ru": "достопримечательность",
+    "tr": "əˈtrækʃn",
+    "dr": "something interesting for visitors",
+    "ex": "The tower is a popular tourist attraction."
+  },
+  {
+    "id": 78,
+    "en": "audience",
+    "ru": "публика",
+    "tr": "ˈɔːdiəns",
+    "dr": "people who watch or listen to a show",
+    "ex": "The audience clapped loudly."
+  },
+  {
+    "id": 79,
+    "en": "author",
+    "ru": "автор",
+    "tr": "ˈɔːθə(r)",
+    "dr": "a person who writes books",
+    "ex": "She is my favourite author."
+  },
+  {
+    "id": 80,
+    "en": "average",
+    "ru": "средний",
+    "tr": "ˈævərɪdʒ",
+    "dr": "usual or typical",
+    "ex": "The average age is thirty."
+  },
+  {
+    "id": 81,
+    "en": "avoid",
+    "ru": "избегать",
+    "tr": "əˈvɔɪd",
+    "dr": "to stay away from something",
+    "ex": "I avoid fast food."
+  },
+  {
+    "id": 82,
+    "en": "awake",
+    "ru": "бодрствующий",
+    "tr": "əˈweɪk",
+    "dr": "not sleeping",
+    "ex": "I was awake all night."
+  },
+  {
+    "id": 83,
+    "en": "awful",
+    "ru": "ужасный",
+    "tr": "ˈɔːfl",
+    "dr": "very bad",
+    "ex": "The weather was awful."
+  },
+  {
+    "id": 84,
+    "en": "background",
+    "ru": "фон",
+    "tr": "ˈbækɡraʊnd",
+    "dr": "the part of a picture behind the main thing",
+    "ex": "There are mountains in the background."
+  },
+  {
+    "id": 85,
+    "en": "backwards",
+    "ru": "назад",
+    "tr": "ˈbækwədz",
+    "dr": "towards the back",
+    "ex": "She stepped backwards."
+  },
+  {
+    "id": 86,
+    "en": "baggage",
+    "ru": "багаж",
+    "tr": "ˈbæɡɪdʒ",
+    "dr": "bags and cases you take on a journey",
+    "ex": "Please collect your baggage."
+  },
+  {
+    "id": 87,
+    "en": "bandage",
+    "ru": "бинт",
+    "tr": "ˈbændɪdʒ",
+    "dr": "a strip of cloth put around an injury",
+    "ex": "He wore a bandage on his arm."
+  },
+  {
+    "id": 88,
+    "en": "based",
+    "ru": "основанный",
+    "tr": "beɪst",
+    "dr": "using something as a starting point",
+    "ex": "The film is based on a true story."
+  },
+  {
+    "id": 89,
+    "en": "basic",
+    "ru": "основной",
+    "tr": "ˈbeɪsɪk",
+    "dr": "simple and most important",
+    "ex": "You need basic computer skills."
+  },
+  {
+    "id": 90,
+    "en": "battle",
+    "ru": "битва",
+    "tr": "ˈbætl",
+    "dr": "a fight between armies",
+    "ex": "The battle lasted two days."
+  },
+  {
+    "id": 91,
+    "en": "beat",
+    "ru": "бить",
+    "tr": "biːt",
+    "dr": "to hit or defeat",
+    "ex": "Our team beat theirs 3–0."
+  },
+  {
+    "id": 92,
+    "en": "beauty",
+    "ru": "красота",
+    "tr": "ˈbjuːti",
+    "dr": "the quality of being very attractive",
+    "ex": "I enjoyed the beauty of the lake."
+  },
+  {
+    "id": 93,
+    "en": "behave",
+    "ru": "вести себя",
+    "tr": "bɪˈheɪv",
+    "dr": "to act in a particular way",
+    "ex": "Please behave yourself."
+  },
+  {
+    "id": 94,
+    "en": "behaviour",
+    "ru": "поведение",
+    "tr": "bɪˈheɪvjə(r)",
+    "dr": "the way you act",
+    "ex": "His behaviour was rude."
+  },
+  {
+    "id": 95,
+    "en": "bell",
+    "ru": "колокольчик",
+    "tr": "bel",
+    "dr": "a metal object that rings",
+    "ex": "The school bell rang."
+  },
+  {
+    "id": 96,
+    "en": "benefit",
+    "ru": "польза",
+    "tr": "ˈbenɪfɪt",
+    "dr": "an advantage or good effect",
+    "ex": "Exercise has many benefits."
+  },
+  {
+    "id": 97,
+    "en": "birth",
+    "ru": "рождение",
+    "tr": "bɜːθ",
+    "dr": "the time when a baby is born",
+    "ex": "The birth took place at home."
+  },
+  {
+    "id": 98,
+    "en": "bite",
+    "ru": "кусать",
+    "tr": "baɪt",
+    "dr": "to cut something with your teeth",
+    "ex": "The dog bit him."
+  },
+  {
+    "id": 99,
+    "en": "bitter",
+    "ru": "горький",
+    "tr": "ˈbɪtə(r)",
+    "dr": "having a strong, sharp taste",
+    "ex": "The coffee is bitter."
+  },
+  {
+    "id": 100,
+    "en": "blame",
+    "ru": "винить",
+    "tr": "bleɪm",
+    "dr": "to say someone is responsible for something bad",
+    "ex": "Don't blame me for this."
+  },
+  {
+    "id": 101,
+    "en": "blank",
+    "ru": "пустой",
+    "tr": "blæŋk",
+    "dr": "empty, with nothing written on it",
+    "ex": "Leave the page blank."
+  },
+  {
+    "id": 102,
+    "en": "blind",
+    "ru": "слепой",
+    "tr": "blaɪnd",
+    "dr": "not able to see",
+    "ex": "The old man is blind."
+  },
+  {
+    "id": 103,
+    "en": "block",
+    "ru": "блокировать",
+    "tr": "blɒk",
+    "dr": "to stop something from moving",
+    "ex": "A truck blocked the road."
+  },
+  {
+    "id": 104,
+    "en": "blow",
+    "ru": "дуть",
+    "tr": "bləʊ",
+    "dr": "to send out air or move with the wind",
+    "ex": "The wind blew hard."
+  },
+  {
+    "id": 105,
+    "en": "bomb",
+    "ru": "бомба",
+    "tr": "bɒm",
+    "dr": "a weapon that explodes",
+    "ex": "The bomb was found in the park."
+  },
+  {
+    "id": 106,
+    "en": "bone",
+    "ru": "кость",
+    "tr": "bəʊn",
+    "dr": "a hard part inside the body",
+    "ex": "He broke a bone in his leg."
+  },
+  {
+    "id": 107,
+    "en": "border",
+    "ru": "граница",
+    "tr": "ˈbɔːdə(r)",
+    "dr": "a line between two countries",
+    "ex": "We crossed the border."
+  },
+  {
+    "id": 108,
+    "en": "branch",
+    "ru": "ветка",
+    "tr": "brɑːntʃ",
+    "dr": "a part of a tree growing from the trunk",
+    "ex": "A bird sat on the branch."
+  },
+  {
+    "id": 109,
+    "en": "brave",
+    "ru": "храбрый",
+    "tr": "breɪv",
+    "dr": "ready to face danger without fear",
+    "ex": "The brave boy saved his sister."
+  },
+  {
+    "id": 110,
+    "en": "breath",
+    "ru": "дыхание",
+    "tr": "breθ",
+    "dr": "the air you take into your lungs",
+    "ex": "Take a deep breath."
+  },
+  {
+    "id": 111,
+    "en": "breathe",
+    "ru": "дышать",
+    "tr": "briːð",
+    "dr": "to take air in and out of the lungs",
+    "ex": "It is hard to breathe here."
+  },
+  {
+    "id": 112,
+    "en": "brief",
+    "ru": "краткий",
+    "tr": "briːf",
+    "dr": "lasting a short time",
+    "ex": "He gave a brief speech."
+  },
+  {
+    "id": 113,
+    "en": "briefly",
+    "ru": "кратко",
+    "tr": "ˈbriːfli",
+    "dr": "for a short time",
+    "ex": "She briefly explained the rules."
+  },
+  {
+    "id": 114,
+    "en": "broad",
+    "ru": "широкий",
+    "tr": "brɔːd",
+    "dr": "wide",
+    "ex": "He has broad shoulders."
+  },
+  {
+    "id": 115,
+    "en": "burn",
+    "ru": "гореть",
+    "tr": "bɜːn",
+    "dr": "to be on fire or to damage with fire",
+    "ex": "The paper burned quickly."
+  },
+  {
+    "id": 116,
+    "en": "bury",
+    "ru": "хоронить",
+    "tr": "ˈberi",
+    "dr": "to put something in the ground",
+    "ex": "The dog buried a bone."
+  },
+  {
+    "id": 117,
+    "en": "button",
+    "ru": "кнопка",
+    "tr": "ˈbʌtn",
+    "dr": "a small round thing on clothes or machines",
+    "ex": "Press the red button."
+  },
+  {
+    "id": 118,
+    "en": "buyer",
+    "ru": "покупатель",
+    "tr": "ˈbaɪə(r)",
+    "dr": "a person who buys something",
+    "ex": "The buyer paid in cash."
+  },
+  {
+    "id": 119,
+    "en": "cable",
+    "ru": "кабель",
+    "tr": "ˈkeɪbl",
+    "dr": "a thick wire that carries electricity or signals",
+    "ex": "Connect the cable to the computer."
+  },
+  {
+    "id": 120,
+    "en": "calm",
+    "ru": "спокойный",
+    "tr": "kɑːm",
+    "dr": "quiet and not worried",
+    "ex": "Stay calm and listen to me."
+  },
+  {
+    "id": 121,
+    "en": "camp",
+    "ru": "лагерь",
+    "tr": "kæmp",
+    "dr": "a place where people stay in tents",
+    "ex": "We set up camp near the river."
+  },
+  {
+    "id": 122,
+    "en": "cancel",
+    "ru": "отменять",
+    "tr": "ˈkænsl",
+    "dr": "to decide that something will not happen",
+    "ex": "They cancelled the flight."
+  },
+  {
+    "id": 123,
+    "en": "cancer",
+    "ru": "рак",
+    "tr": "ˈkænsə(r)",
+    "dr": "a serious disease where cells grow in a bad way",
+    "ex": "Early treatment of cancer saves lives."
+  },
+  {
+    "id": 124,
+    "en": "candidate",
+    "ru": "кандидат",
+    "tr": "ˈkændɪdət",
+    "dr": "a person who applies for a job or takes an exam",
+    "ex": "Each candidate has one hour."
+  },
+  {
+    "id": 125,
+    "en": "captain",
+    "ru": "капитан",
+    "tr": "ˈkæptɪn",
+    "dr": "the leader of a team or the person in charge of a ship",
+    "ex": "The captain spoke to the crew."
+  },
+  {
+    "id": 126,
+    "en": "care",
+    "ru": "забота",
+    "tr": "keə(r)",
+    "dr": "the process of looking after someone",
+    "ex": "The nurse gave him good care."
+  },
+  {
+    "id": 127,
+    "en": "career",
+    "ru": "карьера",
+    "tr": "kəˈrɪə(r)",
+    "dr": "the job you do for a long time",
+    "ex": "She had a long career in teaching."
+  },
+  {
+    "id": 128,
+    "en": "careless",
+    "ru": "небрежный",
+    "tr": "ˈkeələs",
+    "dr": "not paying enough attention",
+    "ex": "A careless mistake cost him the game."
+  },
+  {
+    "id": 129,
+    "en": "celebrate",
+    "ru": "праздновать",
+    "tr": "ˈselɪbreɪt",
+    "dr": "to do something special for a happy event",
+    "ex": "We celebrated her birthday."
+  },
+  {
+    "id": 130,
+    "en": "celebration",
+    "ru": "празднование",
+    "tr": "ˌselɪˈbreɪʃn",
+    "dr": "a party or event for a special occasion",
+    "ex": "The celebration lasted all night."
+  },
+  {
+    "id": 131,
+    "en": "central",
+    "ru": "центральный",
+    "tr": "ˈsentrəl",
+    "dr": "in the middle of a place",
+    "ex": "The hotel has a central location."
+  },
+  {
+    "id": 132,
+    "en": "ceremony",
+    "ru": "церемония",
+    "tr": "ˈserəməni",
+    "dr": "a formal public event",
+    "ex": "The wedding ceremony was short."
+  },
+  {
+    "id": 133,
+    "en": "certain",
+    "ru": "уверенный",
+    "tr": "ˈsɜːtn",
+    "dr": "sure and without doubt",
+    "ex": "I am certain he will come."
+  },
+  {
+    "id": 134,
+    "en": "certificate",
+    "ru": "сертификат",
+    "tr": "səˈtɪfɪkət",
+    "dr": "an official paper that shows something is true",
+    "ex": "She got a certificate for her course."
+  },
+  {
+    "id": 135,
+    "en": "challenge",
+    "ru": "вызов",
+    "tr": "ˈtʃælɪndʒ",
+    "dr": "something difficult that tests your ability",
+    "ex": "Learning Chinese is a big challenge."
+  },
+  {
+    "id": 136,
+    "en": "chance",
+    "ru": "шанс",
+    "tr": "tʃɑːns",
+    "dr": "a possibility that something will happen",
+    "ex": "There is a chance of rain."
+  },
+  {
+    "id": 137,
+    "en": "chapter",
+    "ru": "глава",
+    "tr": "ˈtʃæptə(r)",
+    "dr": "a part of a book",
+    "ex": "Read the first chapter tonight."
+  },
+  {
+    "id": 138,
+    "en": "character",
+    "ru": "характер",
+    "tr": "ˈkærəktə(r)",
+    "dr": "the qualities of a person; a person in a story",
+    "ex": "He has a strong character."
+  },
+  {
+    "id": 139,
+    "en": "charge",
+    "ru": "плата",
+    "tr": "tʃɑːdʒ",
+    "dr": "the amount of money you must pay",
+    "ex": "There is no charge for children."
+  },
+  {
+    "id": 140,
+    "en": "charity",
+    "ru": "благотворительность",
+    "tr": "ˈtʃærəti",
+    "dr": "an organization that helps people in need",
+    "ex": "She gives money to charity."
+  },
+  {
+    "id": 141,
+    "en": "cheek",
+    "ru": "щека",
+    "tr": "tʃiːk",
+    "dr": "the soft part of the face below the eye",
+    "ex": "She kissed him on the cheek."
+  },
+  {
+    "id": 142,
+    "en": "cheerful",
+    "ru": "жизнерадостный",
+    "tr": "ˈtʃɪəfl",
+    "dr": "happy and positive",
+    "ex": "He is always cheerful in the morning."
+  },
+  {
+    "id": 143,
+    "en": "chin",
+    "ru": "подбородок",
+    "tr": "tʃɪn",
+    "dr": "the part of the face below the mouth",
+    "ex": "He rested his chin on his hand."
+  },
+  {
+    "id": 144,
+    "en": "choice",
+    "ru": "выбор",
+    "tr": "tʃɔɪs",
+    "dr": "the act of choosing; things you can choose from",
+    "ex": "There is a wide choice of dishes."
+  },
+  {
+    "id": 145,
+    "en": "clap",
+    "ru": "хлопать",
+    "tr": "klæp",
+    "dr": "to hit your hands together to show you like something",
+    "ex": "The children clapped and cheered."
+  },
+  {
+    "id": 146,
+    "en": "clerk",
+    "ru": "клерк",
+    "tr": "klɑːk",
+    "dr": "a person who works in an office or a shop",
+    "ex": "The clerk gave me a receipt."
+  },
+  {
+    "id": 147,
+    "en": "climate",
+    "ru": "климат",
+    "tr": "ˈklaɪmət",
+    "dr": "the usual weather in a place",
+    "ex": "The climate here is warm and dry."
+  },
+  {
+    "id": 148,
+    "en": "coast",
+    "ru": "побережье",
+    "tr": "kəʊst",
+    "dr": "the land next to the sea",
+    "ex": "They live on the coast."
+  },
+  {
+    "id": 149,
+    "en": "coin",
+    "ru": "монета",
+    "tr": "kɔɪn",
+    "dr": "a small flat piece of metal used as money",
+    "ex": "I found a coin on the street."
+  },
+  {
+    "id": 150,
+    "en": "collection",
+    "ru": "коллекция",
+    "tr": "kəˈlekʃn",
+    "dr": "a group of things collected together",
+    "ex": "He has a large collection of stamps."
+  },
+  {
+    "id": 151,
+    "en": "comedy",
+    "ru": "комедия",
+    "tr": "ˈkɒmədi",
+    "dr": "a funny film or play",
+    "ex": "We watched a comedy last night."
+  },
+  {
+    "id": 152,
+    "en": "comment",
+    "ru": "комментарий",
+    "tr": "ˈkɒment",
+    "dr": "something you say or write about someone or something",
+    "ex": "She made a kind comment."
+  },
+  {
+    "id": 153,
+    "en": "common",
+    "ru": "обычный",
+    "tr": "ˈkɒmən",
+    "dr": "happening often or shared by many",
+    "ex": "It is a common mistake."
+  },
+  {
+    "id": 154,
+    "en": "communicate",
+    "ru": "общаться",
+    "tr": "kəˈmjuːnɪkeɪt",
+    "dr": "to share information with someone",
+    "ex": "We communicate by email."
+  },
+  {
+    "id": 155,
+    "en": "communication",
+    "ru": "общение",
+    "tr": "kəˌmjuːnɪˈkeɪʃn",
+    "dr": "the sharing of information",
+    "ex": "Good communication is important."
+  },
+  {
+    "id": 156,
+    "en": "compare",
+    "ru": "сравнивать",
+    "tr": "kəmˈpeə(r)",
+    "dr": "to look at things to see how they are different",
+    "ex": "Compare the two prices."
+  },
+  {
+    "id": 157,
+    "en": "compete",
+    "ru": "соревноваться",
+    "tr": "kəmˈpiːt",
+    "dr": "to try to win something",
+    "ex": "Many teams compete for the cup."
+  },
+  {
+    "id": 158,
+    "en": "complain",
+    "ru": "жаловаться",
+    "tr": "kəmˈpleɪn",
+    "dr": "to say that you are not happy about something",
+    "ex": "He complained about the noise."
+  },
+  {
+    "id": 159,
+    "en": "complaint",
+    "ru": "жалоба",
+    "tr": "kəmˈpleɪnt",
+    "dr": "a statement that you are not satisfied",
+    "ex": "I made a complaint to the manager."
+  },
+  {
+    "id": 160,
+    "en": "completely",
+    "ru": "полностью",
+    "tr": "kəmˈpliːtli",
+    "dr": "in every way",
+    "ex": "I completely forgot about it."
+  },
+  {
+    "id": 161,
+    "en": "complicated",
+    "ru": "сложный",
+    "tr": "ˈkɒmplɪkeɪtɪd",
+    "dr": "difficult to understand",
+    "ex": "The rules are very complicated."
+  },
+  {
+    "id": 162,
+    "en": "concentrate",
+    "ru": "концентрироваться",
+    "tr": "ˈkɒnsntreɪt",
+    "dr": "to give all your attention to something",
+    "ex": "I can't concentrate with this noise."
+  },
+  {
+    "id": 163,
+    "en": "conclusion",
+    "ru": "вывод",
+    "tr": "kənˈkluːʒn",
+    "dr": "a final decision after thinking",
+    "ex": "We came to the same conclusion."
+  },
+  {
+    "id": 164,
+    "en": "condition",
+    "ru": "состояние",
+    "tr": "kənˈdɪʃn",
+    "dr": "the state of something",
+    "ex": "The car is in good condition."
+  },
+  {
+    "id": 165,
+    "en": "conference",
+    "ru": "конференция",
+    "tr": "ˈkɒnfərəns",
+    "dr": "a large formal meeting",
+    "ex": "She spoke at a conference in Paris."
+  },
+  {
+    "id": 166,
+    "en": "confident",
+    "ru": "уверенный",
+    "tr": "ˈkɒnfɪdənt",
+    "dr": "sure about your own abilities",
+    "ex": "He feels confident about the test."
+  },
+  {
+    "id": 167,
+    "en": "confirm",
+    "ru": "подтверждать",
+    "tr": "kənˈfɜːm",
+    "dr": "to say that something is true or certain",
+    "ex": "Please confirm your booking."
+  },
+  {
+    "id": 168,
+    "en": "confused",
+    "ru": "растерянный",
+    "tr": "kənˈfjuːzd",
+    "dr": "not able to understand",
+    "ex": "I was confused by the map."
+  },
+  {
+    "id": 169,
+    "en": "confusing",
+    "ru": "запутанный",
+    "tr": "kənˈfjuːzɪŋ",
+    "dr": "difficult to understand",
+    "ex": "The instructions are confusing."
+  },
+  {
+    "id": 170,
+    "en": "connect",
+    "ru": "соединять",
+    "tr": "kəˈnekt",
+    "dr": "to join things together",
+    "ex": "Connect the printer to the laptop."
+  },
+  {
+    "id": 171,
+    "en": "connection",
+    "ru": "связь",
+    "tr": "kəˈnekʃn",
+    "dr": "a link between things",
+    "ex": "The internet connection is slow."
+  },
+  {
+    "id": 172,
+    "en": "consider",
+    "ru": "рассматривать",
+    "tr": "kənˈsɪdə(r)",
+    "dr": "to think carefully about something",
+    "ex": "I will consider your offer."
+  },
+  {
+    "id": 173,
+    "en": "considerable",
+    "ru": "значительный",
+    "tr": "kənˈsɪdərəbl",
+    "dr": "fairly large",
+    "ex": "It cost a considerable amount of money."
+  },
+  {
+    "id": 174,
+    "en": "contain",
+    "ru": "содержать",
+    "tr": "kənˈteɪn",
+    "dr": "to have something inside",
+    "ex": "The box contains old photos."
+  },
+  {
+    "id": 175,
+    "en": "contest",
+    "ru": "конкурс",
+    "tr": "ˈkɒntest",
+    "dr": "a competition",
+    "ex": "She won the singing contest."
+  },
+  {
+    "id": 176,
+    "en": "continent",
+    "ru": "континент",
+    "tr": "ˈkɒntɪnənt",
+    "dr": "one of the seven large areas of land on earth",
+    "ex": "Africa is a large continent."
+  },
+  {
+    "id": 177,
+    "en": "continue",
+    "ru": "продолжать",
+    "tr": "kənˈtɪnjuː",
+    "dr": "to keep doing something",
+    "ex": "Please continue reading."
+  },
+  {
+    "id": 178,
+    "en": "contract",
+    "ru": "контракт",
+    "tr": "ˈkɒntrækt",
+    "dr": "a legal agreement",
+    "ex": "He signed a two-year contract."
+  },
+  {
+    "id": 179,
+    "en": "control",
+    "ru": "контроль",
+    "tr": "kənˈtrəʊl",
+    "dr": "the power to direct something",
+    "ex": "The teacher lost control of the class."
+  },
+  {
+    "id": 180,
+    "en": "convenient",
+    "ru": "удобный",
+    "tr": "kənˈviːniənt",
+    "dr": "easy to use or reach",
+    "ex": "The shop is convenient for me."
+  },
+  {
+    "id": 181,
+    "en": "convince",
+    "ru": "убеждать",
+    "tr": "kənˈvɪns",
+    "dr": "to make someone believe something",
+    "ex": "He convinced me to join."
+  },
+  {
+    "id": 182,
+    "en": "cottage",
+    "ru": "коттедж",
+    "tr": "ˈkɒtɪdʒ",
+    "dr": "a small house in the countryside",
+    "ex": "They rented a cottage by the sea."
+  },
+  {
+    "id": 183,
+    "en": "cotton",
+    "ru": "хлопок",
+    "tr": "ˈkɒtn",
+    "dr": "a soft cloth made from a plant",
+    "ex": "This shirt is made of cotton."
+  },
+  {
+    "id": 184,
+    "en": "cough",
+    "ru": "кашель",
+    "tr": "kɒf",
+    "dr": "the sound made when you push air out of your throat",
+    "ex": "I have a bad cough."
+  },
+  {
+    "id": 185,
+    "en": "count",
+    "ru": "считать",
+    "tr": "kaʊnt",
+    "dr": "to say numbers in order",
+    "ex": "Count from one to ten."
+  },
+  {
+    "id": 186,
+    "en": "court",
+    "ru": "суд",
+    "tr": "kɔːt",
+    "dr": "the place where legal cases are decided",
+    "ex": "The case went to court."
+  },
+  {
+    "id": 187,
+    "en": "crash",
+    "ru": "авария",
+    "tr": "kræʃ",
+    "dr": "an accident when a vehicle hits something",
+    "ex": "Nobody was hurt in the crash."
+  },
+  {
+    "id": 188,
+    "en": "create",
+    "ru": "создавать",
+    "tr": "kriˈeɪt",
+    "dr": "to make something new",
+    "ex": "The artist created a beautiful picture."
+  },
+  {
+    "id": 189,
+    "en": "creature",
+    "ru": "существо",
+    "tr": "ˈkriːtʃə(r)",
+    "dr": "a living animal",
+    "ex": "Whales are amazing creatures."
+  },
+  {
+    "id": 190,
+    "en": "credit",
+    "ru": "кредит",
+    "tr": "ˈkredɪt",
+    "dr": "a way of paying later",
+    "ex": "She bought the sofa on credit."
+  },
+  {
+    "id": 191,
+    "en": "crime",
+    "ru": "преступление",
+    "tr": "kraɪm",
+    "dr": "an act that breaks the law",
+    "ex": "Crime is falling in this city."
+  },
+  {
+    "id": 192,
+    "en": "criminal",
+    "ru": "преступник",
+    "tr": "ˈkrɪmɪnl",
+    "dr": "a person who has broken the law",
+    "ex": "The police caught the criminal."
+  },
+  {
+    "id": 193,
+    "en": "crop",
+    "ru": "урожай",
+    "tr": "krɒp",
+    "dr": "a plant grown for food",
+    "ex": "Wheat is the main crop here."
+  },
+  {
+    "id": 194,
+    "en": "crown",
+    "ru": "корона",
+    "tr": "kraʊn",
+    "dr": "a gold circle worn by a king or queen",
+    "ex": "The queen wore a crown."
+  },
+  {
+    "id": 195,
+    "en": "cruel",
+    "ru": "жестокий",
+    "tr": "ˈkruːəl",
+    "dr": "causing pain to others on purpose",
+    "ex": "It is cruel to hurt animals."
+  },
+  {
+    "id": 196,
+    "en": "cultural",
+    "ru": "культурный",
+    "tr": "ˈkʌltʃərəl",
+    "dr": "relating to the arts and customs of a society",
+    "ex": "The city has many cultural events."
+  },
+  {
+    "id": 197,
+    "en": "culture",
+    "ru": "культура",
+    "tr": "ˈkʌltʃə(r)",
+    "dr": "the customs and ideas of a society",
+    "ex": "I love learning about other cultures."
+  },
+  {
+    "id": 198,
+    "en": "curious",
+    "ru": "любопытный",
+    "tr": "ˈkjʊəriəs",
+    "dr": "wanting to know about something",
+    "ex": "Children are curious about everything."
+  },
+  {
+    "id": 199,
+    "en": "curl",
+    "ru": "локон",
+    "tr": "kɜːl",
+    "dr": "a piece of hair in a round shape",
+    "ex": "She has a curl on her forehead."
+  },
+  {
+    "id": 200,
+    "en": "curly",
+    "ru": "кудрявый",
+    "tr": "ˈkɜːli",
+    "dr": "having many curls",
+    "ex": "He has curly hair."
+  },
+  {
+    "id": 201,
+    "en": "custom",
+    "ru": "обычай",
+    "tr": "ˈkʌstəm",
+    "dr": "a traditional way of doing something",
+    "ex": "It is a local custom to give flowers."
+  },
+  {
+    "id": 202,
+    "en": "customs",
+    "ru": "таможня",
+    "tr": "ˈkʌstəmz",
+    "dr": "the place where bags are checked at a border",
+    "ex": "We went through customs at the airport."
+  },
+  {
+    "id": 203,
+    "en": "cycle",
+    "ru": "цикл",
+    "tr": "ˈsaɪkl",
+    "dr": "a series of events that repeat",
+    "ex": "The water cycle is important."
+  },
+  {
+    "id": 204,
+    "en": "damage",
+    "ru": "ущерб",
+    "tr": "ˈdæmɪdʒ",
+    "dr": "harm done to something",
+    "ex": "The storm caused serious damage."
+  },
+  {
+    "id": 205,
+    "en": "deaf",
+    "ru": "глухой",
+    "tr": "def",
+    "dr": "not able to hear",
+    "ex": "He has been deaf since birth."
+  },
+  {
+    "id": 206,
+    "en": "deal",
+    "ru": "иметь дело",
+    "tr": "diːl",
+    "dr": "to take action about something",
+    "ex": "We must deal with this problem."
+  },
+  {
+    "id": 207,
+    "en": "death",
+    "ru": "смерть",
+    "tr": "deθ",
+    "dr": "the end of life",
+    "ex": "The death of the king shocked everyone."
+  },
+  {
+    "id": 208,
+    "en": "decision",
+    "ru": "решение",
+    "tr": "dɪˈsɪʒn",
+    "dr": "a choice you make after thinking",
+    "ex": "It was a difficult decision."
+  },
+  {
+    "id": 209,
+    "en": "declare",
+    "ru": "объявлять",
+    "tr": "dɪˈkleə(r)",
+    "dr": "to say something officially",
+    "ex": "They declared the winner."
+  },
+  {
+    "id": 210,
+    "en": "decorate",
+    "ru": "украшать",
+    "tr": "ˈdekəreɪt",
+    "dr": "to make something look nice",
+    "ex": "We decorated the room for the party."
+  },
+  {
+    "id": 211,
+    "en": "decrease",
+    "ru": "уменьшаться",
+    "tr": "dɪˈkriːs",
+    "dr": "to become smaller in size or number",
+    "ex": "Sales decreased last month."
+  },
+  {
+    "id": 212,
+    "en": "defeat",
+    "ru": "поражение",
+    "tr": "dɪˈfiːt",
+    "dr": "failure to win",
+    "ex": "The team suffered a heavy defeat."
+  },
+  {
+    "id": 213,
+    "en": "defence",
+    "ru": "защита",
+    "tr": "dɪˈfens",
+    "dr": "protection against attack",
+    "ex": "The wall was built for defence."
+  },
+  {
+    "id": 214,
+    "en": "defend",
+    "ru": "защищать",
+    "tr": "dɪˈfend",
+    "dr": "to protect someone or something",
+    "ex": "He defended his friend."
+  },
+  {
+    "id": 215,
+    "en": "definitely",
+    "ru": "определённо",
+    "tr": "ˈdefɪnətli",
+    "dr": "without doubt",
+    "ex": "I will definitely come."
+  },
+  {
+    "id": 216,
+    "en": "delighted",
+    "ru": "в восторге",
+    "tr": "dɪˈlaɪtɪd",
+    "dr": "very pleased",
+    "ex": "She was delighted with the gift."
+  },
+  {
+    "id": 217,
+    "en": "deliver",
+    "ru": "доставлять",
+    "tr": "dɪˈlɪvə(r)",
+    "dr": "to take something to a place",
+    "ex": "They deliver pizza to your door."
+  },
+  {
+    "id": 218,
+    "en": "delivery",
+    "ru": "доставка",
+    "tr": "dɪˈlɪvəri",
+    "dr": "the act of taking goods to a place",
+    "ex": "The delivery arrives on Monday."
+  },
+  {
+    "id": 219,
+    "en": "demand",
+    "ru": "требовать",
+    "tr": "dɪˈmɑːnd",
+    "dr": "to ask for something strongly",
+    "ex": "She demanded an answer."
+  },
+  {
+    "id": 220,
+    "en": "departure",
+    "ru": "отправление",
+    "tr": "dɪˈpɑːtʃə(r)",
+    "dr": "the act of leaving a place",
+    "ex": "The departure time is 9 a.m."
+  },
+  {
+    "id": 221,
+    "en": "depend",
+    "ru": "зависеть",
+    "tr": "dɪˈpend",
+    "dr": "to be decided by something else",
+    "ex": "It depends on the weather."
+  },
+  {
+    "id": 222,
+    "en": "deposit",
+    "ru": "залог",
+    "tr": "dɪˈpɒzɪt",
+    "dr": "money you pay first as part of a larger payment",
+    "ex": "I paid a deposit on the flat."
+  },
+  {
+    "id": 223,
+    "en": "depressed",
+    "ru": "подавленный",
+    "tr": "dɪˈprest",
+    "dr": "very sad",
+    "ex": "He felt depressed after the news."
+  },
+  {
+    "id": 224,
+    "en": "depth",
+    "ru": "глубина",
+    "tr": "depθ",
+    "dr": "the distance from the top to the bottom",
+    "ex": "The depth of the lake is ten metres."
+  },
+  {
+    "id": 225,
+    "en": "description",
+    "ru": "описание",
+    "tr": "dɪˈskrɪpʃn",
+    "dr": "words that tell what something is like",
+    "ex": "Give a short description of the thief."
+  },
+  {
+    "id": 226,
+    "en": "deserve",
+    "ru": "заслуживать",
+    "tr": "dɪˈzɜːv",
+    "dr": "to have earned something",
+    "ex": "You deserve a holiday."
+  },
+  {
+    "id": 227,
+    "en": "design",
+    "ru": "дизайн",
+    "tr": "dɪˈzaɪn",
+    "dr": "a plan for how something will look or work",
+    "ex": "I like the design of this phone."
+  },
+  {
+    "id": 228,
+    "en": "despite",
+    "ru": "несмотря на",
+    "tr": "dɪˈspaɪt",
+    "dr": "although something is true",
+    "ex": "We went out despite the rain."
+  },
+  {
+    "id": 229,
+    "en": "destroy",
+    "ru": "разрушать",
+    "tr": "dɪˈstrɔɪ",
+    "dr": "to damage something so badly that it cannot be used",
+    "ex": "The fire destroyed the building."
+  },
+  {
+    "id": 230,
+    "en": "develop",
+    "ru": "развивать",
+    "tr": "dɪˈveləp",
+    "dr": "to grow or make something grow",
+    "ex": "The company developed a new app."
+  },
+  {
+    "id": 231,
+    "en": "development",
+    "ru": "развитие",
+    "tr": "dɪˈveləpmənt",
+    "dr": "the process of growing or changing",
+    "ex": "Exercise helps child development."
+  },
+  {
+    "id": 232,
+    "en": "diagram",
+    "ru": "схема",
+    "tr": "ˈdaɪəɡræm",
+    "dr": "a simple drawing that explains something",
+    "ex": "The book has a diagram of the engine."
+  },
+  {
+    "id": 233,
+    "en": "diet",
+    "ru": "диета",
+    "tr": "ˈdaɪət",
+    "dr": "the food you usually eat",
+    "ex": "A healthy diet includes fruit."
+  },
+  {
+    "id": 234,
+    "en": "difficulty",
+    "ru": "трудность",
+    "tr": "ˈdɪfɪkəlti",
+    "dr": "a problem or something hard to do",
+    "ex": "She had difficulty breathing."
+  },
+  {
+    "id": 235,
+    "en": "dig",
+    "ru": "копать",
+    "tr": "dɪɡ",
+    "dr": "to make a hole in the ground",
+    "ex": "They dug a hole in the garden."
+  },
+  {
+    "id": 236,
+    "en": "direct",
+    "ru": "прямой",
+    "tr": "dəˈrekt",
+    "dr": "going straight without stopping",
+    "ex": "There is a direct flight to Rome."
+  },
+  {
+    "id": 237,
+    "en": "direction",
+    "ru": "направление",
+    "tr": "dəˈrekʃn",
+    "dr": "the way something moves or faces",
+    "ex": "Which direction is the station?"
+  },
+  {
+    "id": 238,
+    "en": "directly",
+    "ru": "напрямую",
+    "tr": "dəˈrektli",
+    "dr": "in a straight line",
+    "ex": "Go directly to the office."
+  },
+  {
+    "id": 239,
+    "en": "director",
+    "ru": "директор",
+    "tr": "dəˈrektə(r)",
+    "dr": "a person who manages a company or a film",
+    "ex": "The director spoke to the staff."
+  },
+  {
+    "id": 240,
+    "en": "dirt",
+    "ru": "грязь",
+    "tr": "dɜːt",
+    "dr": "dust or mud on something",
+    "ex": "Wash the dirt off your hands."
+  },
+  {
+    "id": 241,
+    "en": "disabled",
+    "ru": "с ограниченными возможностями",
+    "tr": "dɪsˈeɪbld",
+    "dr": "having an illness or injury that limits your body",
+    "ex": "The building has access for disabled people."
+  },
+  {
+    "id": 242,
+    "en": "disadvantage",
+    "ru": "недостаток",
+    "tr": "ˌdɪsədˈvɑːntɪdʒ",
+    "dr": "something that makes things harder",
+    "ex": "Living far away is a disadvantage."
+  },
+  {
+    "id": 243,
+    "en": "disagree",
+    "ru": "не соглашаться",
+    "tr": "ˌdɪsəˈɡriː",
+    "dr": "to have a different opinion",
+    "ex": "I disagree with you."
+  },
+  {
+    "id": 244,
+    "en": "disappear",
+    "ru": "исчезать",
+    "tr": "ˌdɪsəˈpɪə(r)",
+    "dr": "to go out of sight",
+    "ex": "The sun disappeared behind the clouds."
+  },
+  {
+    "id": 245,
+    "en": "disappoint",
+    "ru": "разочаровывать",
+    "tr": "ˌdɪsəˈpɔɪnt",
+    "dr": "to make someone feel unhappy because of failed hopes",
+    "ex": "I don't want to disappoint you."
+  },
+  {
+    "id": 246,
+    "en": "disappointed",
+    "ru": "разочарованный",
+    "tr": "ˌdɪsəˈpɔɪntɪd",
+    "dr": "sad because things were not as good as expected",
+    "ex": "He was disappointed with his result."
+  },
+  {
+    "id": 247,
+    "en": "disappointing",
+    "ru": "разочаровывающий",
+    "tr": "ˌdɪsəˈpɔɪntɪŋ",
+    "dr": "not as good as you hoped",
+    "ex": "The film was disappointing."
+  },
+  {
+    "id": 248,
+    "en": "disappointment",
+    "ru": "разочарование",
+    "tr": "ˌdɪsəˈpɔɪntmənt",
+    "dr": "a sad feeling when hopes fail",
+    "ex": "She hid her disappointment."
+  },
+  {
+    "id": 249,
+    "en": "disc",
+    "ru": "диск",
+    "tr": "dɪsk",
+    "dr": "a flat round object",
+    "ex": "He put the disc in the player."
+  },
+  {
+    "id": 250,
+    "en": "discover",
+    "ru": "обнаруживать",
+    "tr": "dɪˈskʌvə(r)",
+    "dr": "to find something for the first time",
+    "ex": "Scientists discovered a new planet."
+  },
+  {
+    "id": 251,
+    "en": "discussion",
+    "ru": "обсуждение",
+    "tr": "dɪˈskʌʃn",
+    "dr": "a talk about a subject",
+    "ex": "We had a long discussion."
+  },
+  {
+    "id": 252,
+    "en": "disease",
+    "ru": "болезнь",
+    "tr": "dɪˈziːz",
+    "dr": "an illness of the body",
+    "ex": "Many diseases can be prevented."
+  },
+  {
+    "id": 253,
+    "en": "disgusting",
+    "ru": "отвратительный",
+    "tr": "dɪsˈɡʌstɪŋ",
+    "dr": "very unpleasant",
+    "ex": "The smell was disgusting."
+  },
+  {
+    "id": 254,
+    "en": "dislike",
+    "ru": "не любить",
+    "tr": "dɪsˈlaɪk",
+    "dr": "to not like someone or something",
+    "ex": "I dislike cold weather."
+  },
+  {
+    "id": 255,
+    "en": "display",
+    "ru": "показывать",
+    "tr": "dɪˈspleɪ",
+    "dr": "to put something where people can see it",
+    "ex": "The shop displays new clothes in the window."
+  },
+  {
+    "id": 256,
+    "en": "distance",
+    "ru": "расстояние",
+    "tr": "ˈdɪstəns",
+    "dr": "the space between two places",
+    "ex": "The distance to the city is ten miles."
+  },
+  {
+    "id": 257,
+    "en": "district",
+    "ru": "район",
+    "tr": "ˈdɪstrɪkt",
+    "dr": "a part of a town or country",
+    "ex": "He lives in the business district."
+  },
+  {
+    "id": 258,
+    "en": "divide",
+    "ru": "делить",
+    "tr": "dɪˈvaɪd",
+    "dr": "to separate into parts",
+    "ex": "Divide the cake into eight pieces."
+  },
+  {
+    "id": 259,
+    "en": "divorce",
+    "ru": "развод",
+    "tr": "dɪˈvɔːs",
+    "dr": "the legal end of a marriage",
+    "ex": "They got a divorce last year."
+  },
+  {
+    "id": 260,
+    "en": "divorced",
+    "ru": "разведённый",
+    "tr": "dɪˈvɔːst",
+    "dr": "no longer married",
+    "ex": "My parents are divorced."
+  },
+  {
+    "id": 261,
+    "en": "dot",
+    "ru": "точка",
+    "tr": "dɒt",
+    "dr": "a very small round mark",
+    "ex": "Put a dot at the end."
+  },
+  {
+    "id": 262,
+    "en": "doubt",
+    "ru": "сомнение",
+    "tr": "daʊt",
+    "dr": "a feeling of not being sure",
+    "ex": "I have no doubt about it."
+  },
+  {
+    "id": 263,
+    "en": "dozen",
+    "ru": "дюжина",
+    "tr": "ˈdʌzn",
+    "dr": "a group of twelve",
+    "ex": "Buy a dozen eggs."
+  },
+  {
+    "id": 264,
+    "en": "drag",
+    "ru": "тащить",
+    "tr": "dræɡ",
+    "dr": "to pull something heavy along the ground",
+    "ex": "He dragged the bag upstairs."
+  },
+  {
+    "id": 265,
+    "en": "drama",
+    "ru": "драма",
+    "tr": "ˈdrɑːmə",
+    "dr": "a play or a serious TV show",
+    "ex": "She likes historical dramas."
+  },
+  {
+    "id": 266,
+    "en": "drop",
+    "ru": "ронять",
+    "tr": "drɒp",
+    "dr": "to let something fall",
+    "ex": "Don't drop the glass."
+  },
+  {
+    "id": 267,
+    "en": "due",
+    "ru": "ожидаемый",
+    "tr": "djuː",
+    "dr": "expected to happen at a certain time",
+    "ex": "The train is due at six."
+  },
+  {
+    "id": 268,
+    "en": "dull",
+    "ru": "скучный",
+    "tr": "dʌl",
+    "dr": "boring or not bright",
+    "ex": "The film was dull."
+  },
+  {
+    "id": 269,
+    "en": "dust",
+    "ru": "пыль",
+    "tr": "dʌst",
+    "dr": "very small dry bits of dirt",
+    "ex": "There was dust on the shelf."
+  },
+  {
+    "id": 270,
+    "en": "duty",
+    "ru": "долг",
+    "tr": "ˈdjuːti",
+    "dr": "something you must do",
+    "ex": "It is your duty to help."
+  },
+  {
+    "id": 271,
+    "en": "earth",
+    "ru": "Земля",
+    "tr": "ɜːθ",
+    "dr": "the planet we live on",
+    "ex": "The earth goes around the sun."
+  },
+  {
+    "id": 272,
+    "en": "eastern",
+    "ru": "восточный",
+    "tr": "ˈiːstən",
+    "dr": "in or from the east",
+    "ex": "He lives in eastern Europe."
+  },
+  {
+    "id": 273,
+    "en": "edge",
+    "ru": "край",
+    "tr": "edʒ",
+    "dr": "the part where something ends",
+    "ex": "Don't stand near the edge."
+  },
+  {
+    "id": 274,
+    "en": "education",
+    "ru": "образование",
+    "tr": "ˌedʒuˈkeɪʃn",
+    "dr": "the process of teaching and learning",
+    "ex": "She works in education."
+  },
+  {
+    "id": 275,
+    "en": "effect",
+    "ru": "эффект",
+    "tr": "ɪˈfekt",
+    "dr": "a change caused by something",
+    "ex": "The medicine had a quick effect."
+  },
+  {
+    "id": 276,
+    "en": "efficient",
+    "ru": "эффективный",
+    "tr": "ɪˈfɪʃnt",
+    "dr": "working well without wasting time",
+    "ex": "This is an efficient way to learn."
+  },
+  {
+    "id": 277,
+    "en": "effort",
+    "ru": "усилие",
+    "tr": "ˈefət",
+    "dr": "hard physical or mental work",
+    "ex": "He made a big effort to win."
+  },
+  {
+    "id": 278,
+    "en": "elbow",
+    "ru": "локоть",
+    "tr": "ˈelbəʊ",
+    "dr": "the joint in the middle of your arm",
+    "ex": "She hit her elbow on the table."
+  },
+  {
+    "id": 279,
+    "en": "elderly",
+    "ru": "пожилой",
+    "tr": "ˈeldəli",
+    "dr": "old, used politely",
+    "ex": "An elderly man helped me."
+  },
+  {
+    "id": 280,
+    "en": "election",
+    "ru": "выборы",
+    "tr": "ɪˈlekʃn",
+    "dr": "a vote to choose a leader",
+    "ex": "The election is next month."
+  },
+  {
+    "id": 281,
+    "en": "electrical",
+    "ru": "электрический",
+    "tr": "ɪˈlektrɪkl",
+    "dr": "using or related to electricity",
+    "ex": "The shop sells electrical goods."
+  },
+  {
+    "id": 282,
+    "en": "electronic",
+    "ru": "электронный",
+    "tr": "ɪˌlekˈtrɒnɪk",
+    "dr": "using small electric parts",
+    "ex": "I bought an electronic dictionary."
+  },
+  {
+    "id": 283,
+    "en": "embarrassed",
+    "ru": "смущённый",
+    "tr": "ɪmˈbærəst",
+    "dr": "feeling shy or uncomfortable",
+    "ex": "He was embarrassed by his mistake."
+  },
+  {
+    "id": 284,
+    "en": "embarrassing",
+    "ru": "неловкий",
+    "tr": "ɪmˈbærəsɪŋ",
+    "dr": "making you feel shy or uncomfortable",
+    "ex": "It was an embarrassing moment."
+  },
+  {
+    "id": 285,
+    "en": "emergency",
+    "ru": "чрезвычайная ситуация",
+    "tr": "ɪˈmɜːdʒənsi",
+    "dr": "a sudden dangerous situation",
+    "ex": "Call 112 in an emergency."
+  },
+  {
+    "id": 286,
+    "en": "employ",
+    "ru": "нанимать",
+    "tr": "ɪmˈplɔɪ",
+    "dr": "to give someone a job",
+    "ex": "The factory employs 200 people."
+  },
+  {
+    "id": 287,
+    "en": "employee",
+    "ru": "сотрудник",
+    "tr": "ɪmˈplɔɪiː",
+    "dr": "a person who works for a company",
+    "ex": "Each employee has a card."
+  },
+  {
+    "id": 288,
+    "en": "employer",
+    "ru": "работодатель",
+    "tr": "ɪmˈplɔɪə(r)",
+    "dr": "a person or company that gives people jobs",
+    "ex": "My employer is very kind."
+  },
+  {
+    "id": 289,
+    "en": "employment",
+    "ru": "занятость",
+    "tr": "ɪmˈplɔɪmənt",
+    "dr": "having a paid job",
+    "ex": "She is looking for employment."
+  },
+  {
+    "id": 290,
+    "en": "encourage",
+    "ru": "поощрять",
+    "tr": "ɪnˈkʌrɪdʒ",
+    "dr": "to give someone confidence or support",
+    "ex": "My teacher encouraged me to write."
+  },
+  {
+    "id": 291,
+    "en": "ending",
+    "ru": "концовка",
+    "tr": "ˈendɪŋ",
+    "dr": "the last part of a story",
+    "ex": "The film has a happy ending."
+  },
+  {
+    "id": 292,
+    "en": "enemy",
+    "ru": "враг",
+    "tr": "ˈenəmi",
+    "dr": "a person who wants to harm you",
+    "ex": "They became enemies."
+  },
+  {
+    "id": 293,
+    "en": "energy",
+    "ru": "энергия",
+    "tr": "ˈenədʒi",
+    "dr": "the power to be active",
+    "ex": "Children have lots of energy."
+  },
+  {
+    "id": 294,
+    "en": "engaged",
+    "ru": "помолвленный",
+    "tr": "ɪnˈɡeɪdʒd",
+    "dr": "having agreed to marry someone",
+    "ex": "They got engaged in May."
+  },
+  {
+    "id": 295,
+    "en": "engineering",
+    "ru": "инженерия",
+    "tr": "ˌendʒɪˈnɪərɪŋ",
+    "dr": "the design and building of machines or roads",
+    "ex": "He studies engineering."
+  },
+  {
+    "id": 296,
+    "en": "enjoyable",
+    "ru": "приятный",
+    "tr": "ɪnˈdʒɔɪəbl",
+    "dr": "giving pleasure",
+    "ex": "It was an enjoyable evening."
+  },
+  {
+    "id": 297,
+    "en": "enormous",
+    "ru": "огромный",
+    "tr": "ɪˈnɔːməs",
+    "dr": "very large",
+    "ex": "They live in an enormous house."
+  },
+  {
+    "id": 298,
+    "en": "enquiry",
+    "ru": "запрос",
+    "tr": "ɪnˈkwaɪəri",
+    "dr": "a question asking for information",
+    "ex": "I made an enquiry about prices."
+  },
+  {
+    "id": 299,
+    "en": "entertain",
+    "ru": "развлекать",
+    "tr": "ˌentəˈteɪn",
+    "dr": "to make people enjoy themselves",
+    "ex": "The clown entertained the children."
+  },
+  {
+    "id": 300,
+    "en": "entertainment",
+    "ru": "развлечение",
+    "tr": "ˌentəˈteɪnmənt",
+    "dr": "films, music and other things people enjoy",
+    "ex": "There is live entertainment tonight."
+  },
+  {
+    "id": 301,
+    "en": "entry",
+    "ru": "вход",
+    "tr": "ˈentri",
+    "dr": "the act of going in",
+    "ex": "No entry without a ticket."
+  },
+  {
+    "id": 302,
+    "en": "environment",
+    "ru": "окружающая среда",
+    "tr": "ɪnˈvaɪrənmənt",
+    "dr": "the natural world around us",
+    "ex": "We must protect the environment."
+  },
+  {
+    "id": 303,
+    "en": "environmental",
+    "ru": "экологический",
+    "tr": "ɪnˌvaɪrənˈmentl",
+    "dr": "relating to the natural world",
+    "ex": "Pollution is an environmental problem."
+  },
+  {
+    "id": 304,
+    "en": "equal",
+    "ru": "равный",
+    "tr": "ˈiːkwəl",
+    "dr": "the same in size or value",
+    "ex": "Men and women have equal rights."
+  },
+  {
+    "id": 305,
+    "en": "equipment",
+    "ru": "оборудование",
+    "tr": "ɪˈkwɪpmənt",
+    "dr": "things needed for a particular activity",
+    "ex": "The gym has modern equipment."
+  },
+  {
+    "id": 306,
+    "en": "escape",
+    "ru": "убегать",
+    "tr": "ɪˈskeɪp",
+    "dr": "to get away from a place",
+    "ex": "The prisoner escaped last night."
+  },
+  {
+    "id": 307,
+    "en": "essay",
+    "ru": "эссе",
+    "tr": "ˈeseɪ",
+    "dr": "a short piece of writing on a subject",
+    "ex": "I wrote an essay about my town."
+  },
+  {
+    "id": 308,
+    "en": "essential",
+    "ru": "необходимый",
+    "tr": "ɪˈsenʃl",
+    "dr": "completely necessary",
+    "ex": "Water is essential for life."
+  },
+  {
+    "id": 309,
+    "en": "event",
+    "ru": "событие",
+    "tr": "ɪˈvent",
+    "dr": "something that happens",
+    "ex": "The concert was a big event."
+  },
+  {
+    "id": 310,
+    "en": "exact",
+    "ru": "точный",
+    "tr": "ɪɡˈzækt",
+    "dr": "completely correct",
+    "ex": "What is the exact time?"
+  },
+  {
+    "id": 311,
+    "en": "exchange",
+    "ru": "обмен",
+    "tr": "ɪksˈtʃeɪndʒ",
+    "dr": "giving one thing and getting another",
+    "ex": "We had a student exchange."
+  },
+  {
+    "id": 312,
+    "en": "excitement",
+    "ru": "волнение",
+    "tr": "ɪkˈsaɪtmənt",
+    "dr": "a feeling of being very happy and eager",
+    "ex": "The children jumped with excitement."
+  },
+  {
+    "id": 313,
+    "en": "excuse",
+    "ru": "оправдание",
+    "tr": "ɪkˈskjuːs",
+    "dr": "a reason you give for a mistake",
+    "ex": "He had no excuse for being late."
+  },
+  {
+    "id": 314,
+    "en": "exhibition",
+    "ru": "выставка",
+    "tr": "ˌeksɪˈbɪʃn",
+    "dr": "a public show of art or objects",
+    "ex": "We visited an art exhibition."
+  },
+  {
+    "id": 315,
+    "en": "expect",
+    "ru": "ожидать",
+    "tr": "ɪkˈspekt",
+    "dr": "to think something will happen",
+    "ex": "I expect she will call."
+  },
+  {
+    "id": 316,
+    "en": "experience",
+    "ru": "опыт",
+    "tr": "ɪkˈspɪəriəns",
+    "dr": "knowledge gained from doing something",
+    "ex": "She has ten years of experience."
+  },
+  {
+    "id": 317,
+    "en": "experienced",
+    "ru": "опытный",
+    "tr": "ɪkˈspɪəriənst",
+    "dr": "having skill from doing something a lot",
+    "ex": "He is an experienced driver."
+  },
+  {
+    "id": 318,
+    "en": "experiment",
+    "ru": "эксперимент",
+    "tr": "ɪkˈsperɪmənt",
+    "dr": "a scientific test",
+    "ex": "The students did an experiment."
+  },
+  {
+    "id": 319,
+    "en": "expert",
+    "ru": "эксперт",
+    "tr": "ˈekspɜːt",
+    "dr": "a person with special knowledge",
+    "ex": "She is an expert on art."
+  },
+  {
+    "id": 320,
+    "en": "explanation",
+    "ru": "объяснение",
+    "tr": "ˌekspləˈneɪʃn",
+    "dr": "a reason or description that makes something clear",
+    "ex": "He gave a clear explanation."
+  },
+  {
+    "id": 321,
+    "en": "explode",
+    "ru": "взрываться",
+    "tr": "ɪkˈspləʊd",
+    "dr": "to burst with a loud noise",
+    "ex": "The bomb exploded."
+  },
+  {
+    "id": 322,
+    "en": "explore",
+    "ru": "исследовать",
+    "tr": "ɪkˈsplɔː(r)",
+    "dr": "to travel around a place to learn about it",
+    "ex": "We explored the old town."
+  },
+  {
+    "id": 323,
+    "en": "extraordinary",
+    "ru": "необычайный",
+    "tr": "ɪkˈstrɔːdnri",
+    "dr": "very unusual or special",
+    "ex": "She has an extraordinary talent."
+  },
+  {
+    "id": 324,
+    "en": "extremely",
+    "ru": "крайне",
+    "tr": "ɪkˈstriːmli",
+    "dr": "very much",
+    "ex": "It is extremely cold today."
+  },
+  {
+    "id": 325,
+    "en": "fairly",
+    "ru": "довольно",
+    "tr": "ˈfeəli",
+    "dr": "more than a little but not very",
+    "ex": "The test was fairly easy."
+  },
+  {
+    "id": 326,
+    "en": "false",
+    "ru": "ложный",
+    "tr": "fɔːls",
+    "dr": "not true",
+    "ex": "The answer is false."
+  },
+  {
+    "id": 327,
+    "en": "familiar",
+    "ru": "знакомый",
+    "tr": "fəˈmɪliə(r)",
+    "dr": "well known to you",
+    "ex": "Your face looks familiar."
+  },
+  {
+    "id": 328,
+    "en": "fancy",
+    "ru": "причудливый",
+    "tr": "ˈfænsi",
+    "dr": "special and expensive-looking",
+    "ex": "We ate at a fancy restaurant."
+  },
+  {
+    "id": 329,
+    "en": "farming",
+    "ru": "земледелие",
+    "tr": "ˈfɑːmɪŋ",
+    "dr": "the work of growing crops or keeping animals",
+    "ex": "Farming is hard work."
+  },
+  {
+    "id": 330,
+    "en": "fashionable",
+    "ru": "модный",
+    "tr": "ˈfæʃnəbl",
+    "dr": "popular at a particular time",
+    "ex": "She wears fashionable clothes."
+  },
+  {
+    "id": 331,
+    "en": "fasten",
+    "ru": "застёгивать",
+    "tr": "ˈfɑːsn",
+    "dr": "to close or fix something",
+    "ex": "Fasten your seat belt."
+  },
+  {
+    "id": 332,
+    "en": "favour",
+    "ru": "услуга",
+    "tr": "ˈfeɪvə(r)",
+    "dr": "something kind you do for someone",
+    "ex": "Can you do me a favour?"
+  },
+  {
+    "id": 333,
+    "en": "fear",
+    "ru": "страх",
+    "tr": "fɪə(r)",
+    "dr": "the feeling you have when you are afraid",
+    "ex": "He has a fear of heights."
+  },
+  {
+    "id": 334,
+    "en": "fee",
+    "ru": "плата",
+    "tr": "fiː",
+    "dr": "money you pay for a service",
+    "ex": "The school fee is high."
+  },
+  {
+    "id": 335,
+    "en": "feed",
+    "ru": "кормить",
+    "tr": "fiːd",
+    "dr": "to give food to a person or animal",
+    "ex": "She feeds the birds every day."
+  },
+  {
+    "id": 336,
+    "en": "feeling",
+    "ru": "чувство",
+    "tr": "ˈfiːlɪŋ",
+    "dr": "an emotion or physical sensation",
+    "ex": "I have a strange feeling about this."
+  },
+  {
+    "id": 337,
+    "en": "female",
+    "ru": "женский",
+    "tr": "ˈfiːmeɪl",
+    "dr": "belonging to the sex that can have babies",
+    "ex": "The female bird laid three eggs."
+  },
+  {
+    "id": 338,
+    "en": "festival",
+    "ru": "фестиваль",
+    "tr": "ˈfestɪvl",
+    "dr": "a special day or event with music or food",
+    "ex": "The film festival starts today."
+  },
+  {
+    "id": 339,
+    "en": "fetch",
+    "ru": "принести",
+    "tr": "fetʃ",
+    "dr": "to go and bring back",
+    "ex": "Can you fetch my bag?"
+  },
+  {
+    "id": 340,
+    "en": "fever",
+    "ru": "лихорадка",
+    "tr": "ˈfiːvə(r)",
+    "dr": "a high body temperature",
+    "ex": "The child has a fever."
+  },
+  {
+    "id": 341,
+    "en": "fight",
+    "ru": "драться",
+    "tr": "faɪt",
+    "dr": "to use force against someone",
+    "ex": "The boys fought in the yard."
+  },
+  {
+    "id": 342,
+    "en": "figure",
+    "ru": "цифра",
+    "tr": "ˈfɪɡə(r)",
+    "dr": "a number or shape",
+    "ex": "The sales figures are good."
+  },
+  {
+    "id": 343,
+    "en": "financial",
+    "ru": "финансовый",
+    "tr": "faɪˈnænʃl",
+    "dr": "relating to money",
+    "ex": "He has financial problems."
+  },
+  {
+    "id": 344,
+    "en": "fix",
+    "ru": "чинить",
+    "tr": "fɪks",
+    "dr": "to repair something",
+    "ex": "Can you fix my bike?"
+  },
+  {
+    "id": 345,
+    "en": "flag",
+    "ru": "флаг",
+    "tr": "flæɡ",
+    "dr": "a piece of cloth with a pattern for a country",
+    "ex": "The flag was blue and white."
+  },
+  {
+    "id": 346,
+    "en": "flavour",
+    "ru": "вкус",
+    "tr": "ˈfleɪvə(r)",
+    "dr": "the taste of food",
+    "ex": "Which ice cream flavour do you like?"
+  },
+  {
+    "id": 347,
+    "en": "float",
+    "ru": "плавать",
+    "tr": "fləʊt",
+    "dr": "to stay on the surface of water",
+    "ex": "The boat floated on the lake."
+  },
+  {
+    "id": 348,
+    "en": "flood",
+    "ru": "наводнение",
+    "tr": "flʌd",
+    "dr": "a large amount of water covering land",
+    "ex": "The flood destroyed many homes."
+  },
+  {
+    "id": 349,
+    "en": "flour",
+    "ru": "мука",
+    "tr": "ˈflaʊə(r)",
+    "dr": "a powder used to make bread",
+    "ex": "We need flour for the cake."
+  },
+  {
+    "id": 350,
+    "en": "flow",
+    "ru": "течь",
+    "tr": "fləʊ",
+    "dr": "to move along like water",
+    "ex": "The river flows to the sea."
+  },
+  {
+    "id": 351,
+    "en": "flu",
+    "ru": "грипп",
+    "tr": "fluː",
+    "dr": "an illness like a bad cold",
+    "ex": "She stayed home with the flu."
+  },
+  {
+    "id": 352,
+    "en": "fold",
+    "ru": "складывать",
+    "tr": "fəʊld",
+    "dr": "to bend something over itself",
+    "ex": "Fold the paper in half."
+  },
+  {
+    "id": 353,
+    "en": "forecast",
+    "ru": "прогноз",
+    "tr": "ˈfɔːkɑːst",
+    "dr": "a statement about what will happen",
+    "ex": "The weather forecast is good."
+  },
+  {
+    "id": 354,
+    "en": "forever",
+    "ru": "навсегда",
+    "tr": "fərˈevə(r)",
+    "dr": "for all time",
+    "ex": "I will remember this forever."
+  },
+  {
+    "id": 355,
+    "en": "forgive",
+    "ru": "прощать",
+    "tr": "fəˈɡɪv",
+    "dr": "to stop being angry with someone",
+    "ex": "Please forgive me."
+  },
+  {
+    "id": 356,
+    "en": "former",
+    "ru": "бывший",
+    "tr": "ˈfɔːmə(r)",
+    "dr": "from an earlier time",
+    "ex": "He is a former teacher."
+  },
+  {
+    "id": 357,
+    "en": "forward",
+    "ru": "вперёд",
+    "tr": "ˈfɔːwəd",
+    "dr": "towards the front",
+    "ex": "She stepped forward."
+  },
+  {
+    "id": 358,
+    "en": "frame",
+    "ru": "рамка",
+    "tr": "freɪm",
+    "dr": "a border around a picture",
+    "ex": "The photo is in a gold frame."
+  },
+  {
+    "id": 359,
+    "en": "freeze",
+    "ru": "замерзать",
+    "tr": "friːz",
+    "dr": "to turn into ice",
+    "ex": "Water freezes at zero degrees."
+  },
+  {
+    "id": 360,
+    "en": "frequent",
+    "ru": "частый",
+    "tr": "ˈfriːkwənt",
+    "dr": "happening often",
+    "ex": "He makes frequent trips to Paris."
+  },
+  {
+    "id": 361,
+    "en": "friendship",
+    "ru": "дружба",
+    "tr": "ˈfrendʃɪp",
+    "dr": "a relationship between friends",
+    "ex": "Their friendship lasted for years."
+  },
+  {
+    "id": 362,
+    "en": "frightened",
+    "ru": "испуганный",
+    "tr": "ˈfraɪtnd",
+    "dr": "afraid",
+    "ex": "The child was frightened of the dark."
+  },
+  {
+    "id": 363,
+    "en": "frightening",
+    "ru": "страшный",
+    "tr": "ˈfraɪtnɪŋ",
+    "dr": "making you feel afraid",
+    "ex": "It was a frightening film."
+  },
+  {
+    "id": 364,
+    "en": "frozen",
+    "ru": "замороженный",
+    "tr": "ˈfrəʊzn",
+    "dr": "very cold or turned into ice",
+    "ex": "We ate frozen pizza."
+  },
+  {
+    "id": 365,
+    "en": "fry",
+    "ru": "жарить",
+    "tr": "fraɪ",
+    "dr": "to cook in hot oil",
+    "ex": "Fry the eggs for two minutes."
+  },
+  {
+    "id": 366,
+    "en": "fuel",
+    "ru": "топливо",
+    "tr": "ˈfjuːəl",
+    "dr": "something burned to give power",
+    "ex": "The car is low on fuel."
+  },
+  {
+    "id": 367,
+    "en": "fur",
+    "ru": "мех",
+    "tr": "fɜː(r)",
+    "dr": "the soft hair of an animal",
+    "ex": "The cat has soft fur."
+  },
+  {
+    "id": 368,
+    "en": "gain",
+    "ru": "получать",
+    "tr": "ɡeɪn",
+    "dr": "to get or obtain something",
+    "ex": "He gained a lot of experience."
+  },
+  {
+    "id": 369,
+    "en": "gap",
+    "ru": "промежуток",
+    "tr": "ɡæp",
+    "dr": "an empty space between things",
+    "ex": "There is a gap in the fence."
+  },
+  {
+    "id": 370,
+    "en": "garbage",
+    "ru": "мусор",
+    "tr": "ˈɡɑːbɪdʒ",
+    "dr": "things you throw away",
+    "ex": "Take out the garbage."
+  },
+  {
+    "id": 371,
+    "en": "general",
+    "ru": "общий",
+    "tr": "ˈdʒenrəl",
+    "dr": "relating to most people or things",
+    "ex": "The general idea is simple."
+  },
+  {
+    "id": 372,
+    "en": "generally",
+    "ru": "обычно",
+    "tr": "ˈdʒenrəli",
+    "dr": "usually",
+    "ex": "People generally like him."
+  },
+  {
+    "id": 373,
+    "en": "generation",
+    "ru": "поколение",
+    "tr": "ˌdʒenəˈreɪʃn",
+    "dr": "all the people born at about the same time",
+    "ex": "My generation grew up without phones."
+  },
+  {
+    "id": 374,
+    "en": "generous",
+    "ru": "щедрый",
+    "tr": "ˈdʒenərəs",
+    "dr": "happy to give money or time",
+    "ex": "He is generous to his friends."
+  },
+  {
+    "id": 375,
+    "en": "gentle",
+    "ru": "нежный",
+    "tr": "ˈdʒentl",
+    "dr": "kind and careful",
+    "ex": "The dog is very gentle."
+  },
+  {
+    "id": 376,
+    "en": "giant",
+    "ru": "гигантский",
+    "tr": "ˈdʒaɪənt",
+    "dr": "very large",
+    "ex": "We saw a giant tree."
+  },
+  {
+    "id": 377,
+    "en": "government",
+    "ru": "правительство",
+    "tr": "ˈɡʌvənmənt",
+    "dr": "the people who rule a country",
+    "ex": "The government raised taxes."
+  },
+  {
+    "id": 378,
+    "en": "grab",
+    "ru": "хватать",
+    "tr": "ɡræb",
+    "dr": "to take something quickly",
+    "ex": "He grabbed his coat and left."
+  },
+  {
+    "id": 379,
+    "en": "grateful",
+    "ru": "благодарный",
+    "tr": "ˈɡreɪtfl",
+    "dr": "feeling thankful",
+    "ex": "I am grateful for your help."
+  },
+  {
+    "id": 380,
+    "en": "grocery",
+    "ru": "бакалея",
+    "tr": "ˈɡrəʊsəri",
+    "dr": "food and household goods",
+    "ex": "She went to buy groceries."
+  },
+  {
+    "id": 381,
+    "en": "ground",
+    "ru": "земля",
+    "tr": "ɡraʊnd",
+    "dr": "the surface of the earth",
+    "ex": "The ball fell on the ground."
+  },
+  {
+    "id": 382,
+    "en": "guard",
+    "ru": "охранять",
+    "tr": "ɡɑːd",
+    "dr": "to protect something or someone",
+    "ex": "Soldiers guard the gate."
+  },
+  {
+    "id": 383,
+    "en": "guilty",
+    "ru": "виновный",
+    "tr": "ˈɡɪlti",
+    "dr": "having done something wrong",
+    "ex": "The man was found guilty."
+  },
+  {
+    "id": 384,
+    "en": "gun",
+    "ru": "ружьё",
+    "tr": "ɡʌn",
+    "dr": "a weapon that fires bullets",
+    "ex": "The police officer had a gun."
+  },
+  {
+    "id": 385,
+    "en": "habit",
+    "ru": "привычка",
+    "tr": "ˈhæbɪt",
+    "dr": "something you do often without thinking",
+    "ex": "Biting nails is a bad habit."
+  },
+  {
+    "id": 386,
+    "en": "hairdresser",
+    "ru": "парикмахер",
+    "tr": "ˈheədresə(r)",
+    "dr": "a person who cuts hair",
+    "ex": "The hairdresser cut my hair short."
+  },
+  {
+    "id": 387,
+    "en": "handle",
+    "ru": "справляться",
+    "tr": "ˈhændl",
+    "dr": "to deal with something",
+    "ex": "She can handle stress well."
+  },
+  {
+    "id": 388,
+    "en": "hang",
+    "ru": "вешать",
+    "tr": "hæŋ",
+    "dr": "to fix something so it is held from above",
+    "ex": "Hang your coat here."
+  },
+  {
+    "id": 389,
+    "en": "happiness",
+    "ru": "счастье",
+    "tr": "ˈhæpinəs",
+    "dr": "the feeling of being happy",
+    "ex": "Money can't buy happiness."
+  },
+  {
+    "id": 390,
+    "en": "hardly",
+    "ru": "едва",
+    "tr": "ˈhɑːdli",
+    "dr": "almost not",
+    "ex": "I can hardly hear you."
+  },
+  {
+    "id": 391,
+    "en": "heat",
+    "ru": "жара",
+    "tr": "hiːt",
+    "dr": "the quality of being hot",
+    "ex": "The heat was terrible."
+  },
+  {
+    "id": 392,
+    "en": "heel",
+    "ru": "пятка",
+    "tr": "hiːl",
+    "dr": "the back part of the foot",
+    "ex": "My heel hurts."
+  },
+  {
+    "id": 393,
+    "en": "height",
+    "ru": "высота",
+    "tr": "haɪt",
+    "dr": "how tall something is",
+    "ex": "What is your height?"
+  },
+  {
+    "id": 394,
+    "en": "helpful",
+    "ru": "полезный",
+    "tr": "ˈhelpfl",
+    "dr": "giving help",
+    "ex": "The staff were very helpful."
+  },
+  {
+    "id": 395,
+    "en": "hero",
+    "ru": "герой",
+    "tr": "ˈhɪərəʊ",
+    "dr": "a person admired for brave acts",
+    "ex": "The firefighter was a hero."
+  },
+  {
+    "id": 396,
+    "en": "hide",
+    "ru": "прятать",
+    "tr": "haɪd",
+    "dr": "to put something where it cannot be seen",
+    "ex": "He hid the gift in the closet."
+  },
+  {
+    "id": 397,
+    "en": "hire",
+    "ru": "нанимать",
+    "tr": "ˈhaɪə(r)",
+    "dr": "to employ someone or rent something",
+    "ex": "We hired a car for the trip."
+  },
+  {
+    "id": 398,
+    "en": "historical",
+    "ru": "исторический",
+    "tr": "hɪˈstɒrɪkl",
+    "dr": "relating to the past",
+    "ex": "It is a historical building."
+  },
+  {
+    "id": 399,
+    "en": "hole",
+    "ru": "дыра",
+    "tr": "həʊl",
+    "dr": "an empty space in something",
+    "ex": "There is a hole in my sock."
+  },
+  {
+    "id": 400,
+    "en": "honest",
+    "ru": "честный",
+    "tr": "ˈɒnɪst",
+    "dr": "always telling the truth",
+    "ex": "He is an honest man."
+  },
+  {
+    "id": 401,
+    "en": "horror",
+    "ru": "ужас",
+    "tr": "ˈhɒrə(r)",
+    "dr": "a feeling of great fear",
+    "ex": "She watched a horror film."
+  },
+  {
+    "id": 402,
+    "en": "huge",
+    "ru": "огромный",
+    "tr": "hjuːdʒ",
+    "dr": "very large",
+    "ex": "The room was huge."
+  },
+  {
+    "id": 403,
+    "en": "human",
+    "ru": "человек",
+    "tr": "ˈhjuːmən",
+    "dr": "a person",
+    "ex": "Humans need water to live."
+  },
+  {
+    "id": 404,
+    "en": "humour",
+    "ru": "юмор",
+    "tr": "ˈhjuːmə(r)",
+    "dr": "the quality of being funny",
+    "ex": "He has a great sense of humour."
+  },
+  {
+    "id": 405,
+    "en": "hunt",
+    "ru": "охотиться",
+    "tr": "hʌnt",
+    "dr": "to chase animals to catch them",
+    "ex": "Lions hunt at night."
+  },
+  {
+    "id": 406,
+    "en": "illness",
+    "ru": "болезнь",
+    "tr": "ˈɪlnəs",
+    "dr": "a period or condition of being sick",
+    "ex": "He missed school because of illness."
+  },
+  {
+    "id": 407,
+    "en": "imagination",
+    "ru": "воображение",
+    "tr": "ɪˌmædʒɪˈneɪʃn",
+    "dr": "the ability to create pictures in your mind",
+    "ex": "Children have a rich imagination."
+  },
+  {
+    "id": 408,
+    "en": "imagine",
+    "ru": "представлять",
+    "tr": "ɪˈmædʒɪn",
+    "dr": "to form a picture in your mind",
+    "ex": "Imagine you are on a beach."
+  },
+  {
+    "id": 409,
+    "en": "importance",
+    "ru": "важность",
+    "tr": "ɪmˈpɔːtns",
+    "dr": "the quality of being very significant",
+    "ex": "We understand the importance of sleep."
+  },
+  {
+    "id": 410,
+    "en": "impossible",
+    "ru": "невозможный",
+    "tr": "ɪmˈpɒsəbl",
+    "dr": "not able to happen",
+    "ex": "It is impossible to finish today."
+  },
+  {
+    "id": 411,
+    "en": "improvement",
+    "ru": "улучшение",
+    "tr": "ɪmˈpruːvmənt",
+    "dr": "a change that makes something better",
+    "ex": "There has been an improvement in your grades."
+  },
+  {
+    "id": 412,
+    "en": "inch",
+    "ru": "дюйм",
+    "tr": "ɪntʃ",
+    "dr": "a unit of length, about 2.5 centimetres",
+    "ex": "The snow was six inches deep."
+  },
+  {
+    "id": 413,
+    "en": "increase",
+    "ru": "увеличиваться",
+    "tr": "ɪnˈkriːs",
+    "dr": "to become larger in number or amount",
+    "ex": "Prices increased last year."
+  },
+  {
+    "id": 414,
+    "en": "indeed",
+    "ru": "в самом деле",
+    "tr": "ɪnˈdiːd",
+    "dr": "used to emphasize something",
+    "ex": "It was cold indeed."
+  },
+  {
+    "id": 415,
+    "en": "independent",
+    "ru": "независимый",
+    "tr": "ˌɪndɪˈpendənt",
+    "dr": "not controlled by anyone else",
+    "ex": "She is a very independent girl."
+  },
+  {
+    "id": 416,
+    "en": "individual",
+    "ru": "индивидуальный",
+    "tr": "ˌɪndɪˈvɪdʒuəl",
+    "dr": "single or separate",
+    "ex": "Each student gets individual attention."
+  },
+  {
+    "id": 417,
+    "en": "indoors",
+    "ru": "в помещении",
+    "tr": "ˌɪnˈdɔːz",
+    "dr": "inside a building",
+    "ex": "We stayed indoors because of the rain."
+  },
+  {
+    "id": 418,
+    "en": "industry",
+    "ru": "промышленность",
+    "tr": "ˈɪndəstri",
+    "dr": "the making of goods in factories",
+    "ex": "The car industry is growing."
+  },
+  {
+    "id": 419,
+    "en": "inform",
+    "ru": "информировать",
+    "tr": "ɪnˈfɔːm",
+    "dr": "to tell someone something",
+    "ex": "Please inform me of any changes."
+  },
+  {
+    "id": 420,
+    "en": "ingredient",
+    "ru": "ингредиент",
+    "tr": "ɪnˈɡriːdiənt",
+    "dr": "one of the foods used in a recipe",
+    "ex": "Flour is the main ingredient."
+  },
+  {
+    "id": 421,
+    "en": "initial",
+    "ru": "первоначальный",
+    "tr": "ɪˈnɪʃl",
+    "dr": "at the beginning",
+    "ex": "My initial reaction was surprise."
+  },
+  {
+    "id": 422,
+    "en": "injure",
+    "ru": "ранить",
+    "tr": "ˈɪndʒə(r)",
+    "dr": "to hurt someone",
+    "ex": "He injured his knee playing football."
+  },
+  {
+    "id": 423,
+    "en": "injured",
+    "ru": "раненый",
+    "tr": "ˈɪndʒəd",
+    "dr": "physically hurt",
+    "ex": "Three people were injured."
+  },
+  {
+    "id": 424,
+    "en": "insist",
+    "ru": "настаивать",
+    "tr": "ɪnˈsɪst",
+    "dr": "to say very strongly",
+    "ex": "She insisted on paying."
+  },
+  {
+    "id": 425,
+    "en": "install",
+    "ru": "устанавливать",
+    "tr": "ɪnˈstɔːl",
+    "dr": "to put equipment in place",
+    "ex": "He installed a new program."
+  },
+  {
+    "id": 426,
+    "en": "instance",
+    "ru": "случай",
+    "tr": "ˈɪnstəns",
+    "dr": "an example of something",
+    "ex": "For instance, you could call him."
+  },
+  {
+    "id": 427,
+    "en": "instead",
+    "ru": "вместо",
+    "tr": "ɪnˈsted",
+    "dr": "in place of something",
+    "ex": "I had tea instead of coffee."
+  },
+  {
+    "id": 428,
+    "en": "intelligent",
+    "ru": "умный",
+    "tr": "ɪnˈtelɪdʒənt",
+    "dr": "good at learning and understanding",
+    "ex": "She is an intelligent student."
+  },
+  {
+    "id": 429,
+    "en": "intend",
+    "ru": "намереваться",
+    "tr": "ɪnˈtend",
+    "dr": "to plan to do something",
+    "ex": "I intend to study abroad."
+  },
+  {
+    "id": 430,
+    "en": "interest",
+    "ru": "интерес",
+    "tr": "ˈɪntrəst",
+    "dr": "the feeling of wanting to know more",
+    "ex": "He shows interest in music."
+  },
+  {
+    "id": 431,
+    "en": "interrupt",
+    "ru": "прерывать",
+    "tr": "ˌɪntəˈrʌpt",
+    "dr": "to stop someone while they speak",
+    "ex": "Don't interrupt me."
+  },
+  {
+    "id": 432,
+    "en": "interval",
+    "ru": "перерыв",
+    "tr": "ˈɪntəvl",
+    "dr": "a short break between parts of a show",
+    "ex": "We bought ice cream in the interval."
+  },
+  {
+    "id": 433,
+    "en": "interview",
+    "ru": "собеседование",
+    "tr": "ˈɪntəvjuː",
+    "dr": "a formal meeting to ask questions",
+    "ex": "I have a job interview tomorrow."
+  },
+  {
+    "id": 434,
+    "en": "introduce",
+    "ru": "представлять",
+    "tr": "ˌɪntrəˈdjuːs",
+    "dr": "to tell people someone's name for the first time",
+    "ex": "Let me introduce my friend."
+  },
+  {
+    "id": 435,
+    "en": "invent",
+    "ru": "изобретать",
+    "tr": "ɪnˈvent",
+    "dr": "to make something new for the first time",
+    "ex": "Who invented the telephone?"
+  },
+  {
+    "id": 436,
+    "en": "invention",
+    "ru": "изобретение",
+    "tr": "ɪnˈvenʃn",
+    "dr": "a new thing that someone has made",
+    "ex": "The wheel was a great invention."
+  },
+  {
+    "id": 437,
+    "en": "involve",
+    "ru": "включать",
+    "tr": "ɪnˈvɒlv",
+    "dr": "to have something as a part",
+    "ex": "The job involves travel."
+  },
+  {
+    "id": 438,
+    "en": "iron",
+    "ru": "железо",
+    "tr": "ˈaɪən",
+    "dr": "a hard grey metal",
+    "ex": "The gate is made of iron."
+  },
+  {
+    "id": 439,
+    "en": "issue",
+    "ru": "проблема",
+    "tr": "ˈɪʃuː",
+    "dr": "an important subject or problem",
+    "ex": "Pollution is a serious issue."
+  },
+  {
+    "id": 440,
+    "en": "item",
+    "ru": "предмет",
+    "tr": "ˈaɪtəm",
+    "dr": "a single thing in a group",
+    "ex": "Check each item on the list."
+  },
+  {
+    "id": 441,
+    "en": "jealous",
+    "ru": "ревнивый",
+    "tr": "ˈdʒeləs",
+    "dr": "unhappy because you want what someone else has",
+    "ex": "She was jealous of her sister."
+  },
+  {
+    "id": 442,
+    "en": "joke",
+    "ru": "шутка",
+    "tr": "dʒəʊk",
+    "dr": "something said to make people laugh",
+    "ex": "He told a funny joke."
+  },
+  {
+    "id": 443,
+    "en": "journalist",
+    "ru": "журналист",
+    "tr": "ˈdʒɜːnəlɪst",
+    "dr": "a person who writes news reports",
+    "ex": "The journalist asked the mayor a question."
+  },
+  {
+    "id": 444,
+    "en": "judge",
+    "ru": "судья",
+    "tr": "dʒʌdʒ",
+    "dr": "a person who decides cases in court",
+    "ex": "The judge listened carefully."
+  },
+  {
+    "id": 445,
+    "en": "keen",
+    "ru": "увлечённый",
+    "tr": "kiːn",
+    "dr": "very interested or eager",
+    "ex": "He is keen on football."
+  },
+  {
+    "id": 446,
+    "en": "kid",
+    "ru": "ребёнок",
+    "tr": "kɪd",
+    "dr": "a child",
+    "ex": "The kids are playing outside."
+  },
+  {
+    "id": 447,
+    "en": "knee",
+    "ru": "колено",
+    "tr": "niː",
+    "dr": "the joint in the middle of your leg",
+    "ex": "He hurt his knee."
+  },
+  {
+    "id": 448,
+    "en": "knock",
+    "ru": "стучать",
+    "tr": "nɒk",
+    "dr": "to hit a door to ask to come in",
+    "ex": "Someone knocked at the door."
+  },
+  {
+    "id": 449,
+    "en": "knowledge",
+    "ru": "знание",
+    "tr": "ˈnɒlɪdʒ",
+    "dr": "what you know",
+    "ex": "She has good knowledge of history."
+  },
+  {
+    "id": 450,
+    "en": "label",
+    "ru": "этикетка",
+    "tr": "ˈleɪbl",
+    "dr": "a piece of paper on an object with information",
+    "ex": "Read the label before you eat it."
+  },
+  {
+    "id": 451,
+    "en": "laboratory",
+    "ru": "лаборатория",
+    "tr": "ləˈbɒrətri",
+    "dr": "a room for scientific work",
+    "ex": "They work in a chemistry laboratory."
+  },
+  {
+    "id": 452,
+    "en": "lack",
+    "ru": "недостаток",
+    "tr": "læk",
+    "dr": "not having enough of something",
+    "ex": "The plants died from lack of water."
+  },
+  {
+    "id": 453,
+    "en": "lady",
+    "ru": "леди",
+    "tr": "ˈleɪdi",
+    "dr": "a polite word for a woman",
+    "ex": "The old lady crossed the street."
+  },
+  {
+    "id": 454,
+    "en": "land",
+    "ru": "земля",
+    "tr": "lænd",
+    "dr": "the solid part of the earth",
+    "ex": "They bought land near the lake."
+  },
+  {
+    "id": 455,
+    "en": "landscape",
+    "ru": "пейзаж",
+    "tr": "ˈlændskeɪp",
+    "dr": "everything you can see in an area of land",
+    "ex": "The landscape was beautiful."
+  },
+  {
+    "id": 456,
+    "en": "law",
+    "ru": "закон",
+    "tr": "lɔː",
+    "dr": "a rule made by the government",
+    "ex": "It is against the law."
+  },
+  {
+    "id": 457,
+    "en": "lawyer",
+    "ru": "юрист",
+    "tr": "ˈlɔɪə(r)",
+    "dr": "a person who gives legal advice",
+    "ex": "She works as a lawyer."
+  },
+  {
+    "id": 458,
+    "en": "lay",
+    "ru": "класть",
+    "tr": "leɪ",
+    "dr": "to put something down carefully",
+    "ex": "Lay the book on the table."
+  },
+  {
+    "id": 459,
+    "en": "lead",
+    "ru": "вести",
+    "tr": "liːd",
+    "dr": "to go in front or show the way",
+    "ex": "Please lead us to the exit."
+  },
+  {
+    "id": 460,
+    "en": "leader",
+    "ru": "лидер",
+    "tr": "ˈliːdə(r)",
+    "dr": "a person who is in charge",
+    "ex": "He is the leader of the group."
+  },
+  {
+    "id": 461,
+    "en": "leaf",
+    "ru": "лист",
+    "tr": "liːf",
+    "dr": "a flat green part of a plant",
+    "ex": "A leaf fell from the tree."
+  },
+  {
+    "id": 462,
+    "en": "league",
+    "ru": "лига",
+    "tr": "liːɡ",
+    "dr": "a group of sports teams that play each other",
+    "ex": "Our team is top of the league."
+  },
+  {
+    "id": 463,
+    "en": "lecture",
+    "ru": "лекция",
+    "tr": "ˈlektʃə(r)",
+    "dr": "a talk given to a group of students",
+    "ex": "The lecture was very interesting."
+  },
+  {
+    "id": 464,
+    "en": "length",
+    "ru": "длина",
+    "tr": "leŋθ",
+    "dr": "how long something is",
+    "ex": "Measure the length of the table."
+  },
+  {
+    "id": 465,
+    "en": "likely",
+    "ru": "вероятный",
+    "tr": "ˈlaɪkli",
+    "dr": "probably going to happen",
+    "ex": "It is likely to rain."
+  },
+  {
+    "id": 466,
+    "en": "limit",
+    "ru": "предел",
+    "tr": "ˈlɪmɪt",
+    "dr": "the largest amount that is allowed",
+    "ex": "The speed limit is 50."
+  },
+  {
+    "id": 467,
+    "en": "limited",
+    "ru": "ограниченный",
+    "tr": "ˈlɪmɪtɪd",
+    "dr": "small in amount",
+    "ex": "We have limited time."
+  },
+  {
+    "id": 468,
+    "en": "link",
+    "ru": "связь",
+    "tr": "lɪŋk",
+    "dr": "a connection between things",
+    "ex": "Click on the link."
+  },
+  {
+    "id": 469,
+    "en": "lip",
+    "ru": "губа",
+    "tr": "lɪp",
+    "dr": "the edge of your mouth",
+    "ex": "She bit her lip."
+  },
+  {
+    "id": 470,
+    "en": "liquid",
+    "ru": "жидкость",
+    "tr": "ˈlɪkwɪd",
+    "dr": "a substance like water that flows",
+    "ex": "Pour the liquid into a glass."
+  },
+  {
+    "id": 471,
+    "en": "literature",
+    "ru": "литература",
+    "tr": "ˈlɪtrətʃə(r)",
+    "dr": "books and writing of high quality",
+    "ex": "She studies English literature."
+  },
+  {
+    "id": 472,
+    "en": "live",
+    "ru": "живой",
+    "tr": "laɪv",
+    "dr": "not recorded; happening now",
+    "ex": "We watched a live concert."
+  },
+  {
+    "id": 473,
+    "en": "lively",
+    "ru": "оживлённый",
+    "tr": "ˈlaɪvli",
+    "dr": "full of energy",
+    "ex": "It is a lively city."
+  },
+  {
+    "id": 474,
+    "en": "load",
+    "ru": "груз",
+    "tr": "ləʊd",
+    "dr": "something that is carried",
+    "ex": "The truck carried a heavy load."
+  },
+  {
+    "id": 475,
+    "en": "loan",
+    "ru": "заём",
+    "tr": "ləʊn",
+    "dr": "money that you borrow",
+    "ex": "He took out a bank loan."
+  },
+  {
+    "id": 476,
+    "en": "local",
+    "ru": "местный",
+    "tr": "ˈləʊkl",
+    "dr": "belonging to a particular area",
+    "ex": "I buy local vegetables."
+  },
+  {
+    "id": 477,
+    "en": "located",
+    "ru": "расположенный",
+    "tr": "ləʊˈkeɪtɪd",
+    "dr": "in a particular place",
+    "ex": "The hotel is located near the beach."
+  },
+  {
+    "id": 478,
+    "en": "location",
+    "ru": "местоположение",
+    "tr": "ləʊˈkeɪʃn",
+    "dr": "a place or position",
+    "ex": "The location is perfect."
+  },
+  {
+    "id": 479,
+    "en": "lock",
+    "ru": "замок",
+    "tr": "lɒk",
+    "dr": "a device that keeps a door shut",
+    "ex": "He turned the key in the lock."
+  },
+  {
+    "id": 480,
+    "en": "lonely",
+    "ru": "одинокий",
+    "tr": "ˈləʊnli",
+    "dr": "sad because you are alone",
+    "ex": "She felt lonely in the new city."
+  },
+  {
+    "id": 481,
+    "en": "loose",
+    "ru": "свободный",
+    "tr": "luːs",
+    "dr": "not tight",
+    "ex": "The shirt is too loose."
+  },
+  {
+    "id": 482,
+    "en": "lover",
+    "ru": "любитель",
+    "tr": "ˈlʌvə(r)",
+    "dr": "a person who enjoys something very much",
+    "ex": "He is a music lover."
+  },
+  {
+    "id": 483,
+    "en": "main",
+    "ru": "главный",
+    "tr": "meɪn",
+    "dr": "most important",
+    "ex": "The main road is closed."
+  },
+  {
+    "id": 484,
+    "en": "mainly",
+    "ru": "в основном",
+    "tr": "ˈmeɪnli",
+    "dr": "mostly",
+    "ex": "The audience was mainly young people."
+  },
+  {
+    "id": 485,
+    "en": "male",
+    "ru": "мужской",
+    "tr": "meɪl",
+    "dr": "belonging to the sex that cannot have babies",
+    "ex": "The male lion has a large mane."
+  },
+  {
+    "id": 486,
+    "en": "mall",
+    "ru": "торговый центр",
+    "tr": "mɔːl",
+    "dr": "a large building with many shops",
+    "ex": "We went to the mall on Saturday."
+  },
+  {
+    "id": 487,
+    "en": "manage",
+    "ru": "справляться",
+    "tr": "ˈmænɪdʒ",
+    "dr": "to succeed in doing something difficult",
+    "ex": "I managed to finish on time."
+  },
+  {
+    "id": 488,
+    "en": "marriage",
+    "ru": "брак",
+    "tr": "ˈmærɪdʒ",
+    "dr": "the legal relationship of a husband and wife",
+    "ex": "Their marriage is very happy."
+  },
+  {
+    "id": 489,
+    "en": "marry",
+    "ru": "жениться",
+    "tr": "ˈmæri",
+    "dr": "to become husband or wife",
+    "ex": "They will marry in June."
+  },
+  {
+    "id": 490,
+    "en": "material",
+    "ru": "материал",
+    "tr": "məˈtɪəriəl",
+    "dr": "what something is made of",
+    "ex": "The dress is made of soft material."
+  },
+  {
+    "id": 491,
+    "en": "maximum",
+    "ru": "максимум",
+    "tr": "ˈmæksɪməm",
+    "dr": "the largest amount possible",
+    "ex": "The maximum speed is 120 km/h."
+  },
+  {
+    "id": 492,
+    "en": "meaning",
+    "ru": "значение",
+    "tr": "ˈmiːnɪŋ",
+    "dr": "what a word or sign expresses",
+    "ex": "What is the meaning of this word?"
+  },
+  {
+    "id": 493,
+    "en": "meanwhile",
+    "ru": "тем временем",
+    "tr": "ˈmiːnwaɪl",
+    "dr": "during the same time",
+    "ex": "Cook the rice. Meanwhile, cut the vegetables."
+  },
+  {
+    "id": 494,
+    "en": "medium",
+    "ru": "средний",
+    "tr": "ˈmiːdiəm",
+    "dr": "neither big nor small",
+    "ex": "I'd like a medium coffee."
+  },
+  {
+    "id": 495,
+    "en": "membership",
+    "ru": "членство",
+    "tr": "ˈmembəʃɪp",
+    "dr": "the state of being in a group",
+    "ex": "Membership costs ten euros a month."
+  },
+  {
+    "id": 496,
+    "en": "mention",
+    "ru": "упоминать",
+    "tr": "ˈmenʃn",
+    "dr": "to say something briefly",
+    "ex": "She mentioned your name."
+  },
+  {
+    "id": 497,
+    "en": "mess",
+    "ru": "беспорядок",
+    "tr": "mes",
+    "dr": "a dirty or untidy state",
+    "ex": "Your room is a mess."
+  },
+  {
+    "id": 498,
+    "en": "metal",
+    "ru": "металл",
+    "tr": "ˈmetl",
+    "dr": "a hard shiny material like iron",
+    "ex": "The door is made of metal."
+  },
+  {
+    "id": 499,
+    "en": "method",
+    "ru": "метод",
+    "tr": "ˈmeθəd",
+    "dr": "a way of doing something",
+    "ex": "This is a simple method."
+  },
+  {
+    "id": 500,
+    "en": "mild",
+    "ru": "мягкий",
+    "tr": "maɪld",
+    "dr": "not strong or severe",
+    "ex": "The winter was mild this year."
+  },
+  {
+    "id": 501,
+    "en": "mile",
+    "ru": "миля",
+    "tr": "maɪl",
+    "dr": "a unit of distance, about 1.6 kilometres",
+    "ex": "The shop is a mile away."
+  },
+  {
+    "id": 502,
+    "en": "millimetre",
+    "ru": "миллиметр",
+    "tr": "ˈmɪlɪmiːtə(r)",
+    "dr": "a unit of length, one thousandth of a metre",
+    "ex": "The insect is ten millimetres long."
+  },
+  {
+    "id": 503,
+    "en": "mind",
+    "ru": "разум",
+    "tr": "maɪnd",
+    "dr": "your thoughts and thinking",
+    "ex": "She has a quick mind."
+  },
+  {
+    "id": 504,
+    "en": "minimum",
+    "ru": "минимум",
+    "tr": "ˈmɪnɪməm",
+    "dr": "the smallest amount possible",
+    "ex": "The minimum age is 18."
+  },
+  {
+    "id": 505,
+    "en": "mood",
+    "ru": "настроение",
+    "tr": "muːd",
+    "dr": "the way you feel at a time",
+    "ex": "She is in a good mood."
+  },
+  {
+    "id": 506,
+    "en": "mostly",
+    "ru": "в основном",
+    "tr": "ˈməʊstli",
+    "dr": "in most cases",
+    "ex": "The students are mostly girls."
+  },
+  {
+    "id": 507,
+    "en": "murder",
+    "ru": "убийство",
+    "tr": "ˈmɜːdə(r)",
+    "dr": "the crime of killing a person on purpose",
+    "ex": "The police are investigating a murder."
+  },
+  {
+    "id": 508,
+    "en": "musician",
+    "ru": "музыкант",
+    "tr": "mjuˈzɪʃn",
+    "dr": "a person who plays music",
+    "ex": "He is a talented musician."
+  },
+  {
+    "id": 509,
+    "en": "mystery",
+    "ru": "тайна",
+    "tr": "ˈmɪstri",
+    "dr": "something that is difficult to explain",
+    "ex": "The case remains a mystery."
+  },
+  {
+    "id": 510,
+    "en": "narrow",
+    "ru": "узкий",
+    "tr": "ˈnærəʊ",
+    "dr": "not wide",
+    "ex": "The street is very narrow."
+  },
+  {
+    "id": 511,
+    "en": "natural",
+    "ru": "естественный",
+    "tr": "ˈnætʃrəl",
+    "dr": "existing in nature, not made by people",
+    "ex": "I like natural light."
+  },
+  {
+    "id": 512,
+    "en": "nearby",
+    "ru": "поблизости",
+    "tr": "ˌnɪəˈbaɪ",
+    "dr": "not far away",
+    "ex": "There is a park nearby."
+  },
+  {
+    "id": 513,
+    "en": "neat",
+    "ru": "аккуратный",
+    "tr": "niːt",
+    "dr": "tidy and in order",
+    "ex": "Her desk is always neat."
+  },
+  {
+    "id": 514,
+    "en": "necessary",
+    "ru": "необходимый",
+    "tr": "ˈnesəsəri",
+    "dr": "needed",
+    "ex": "It is necessary to book a table."
+  },
+  {
+    "id": 515,
+    "en": "neighbourhood",
+    "ru": "район",
+    "tr": "ˈneɪbəhʊd",
+    "dr": "a part of a town where people live",
+    "ex": "It is a quiet neighbourhood."
+  },
+  {
+    "id": 516,
+    "en": "nephew",
+    "ru": "племянник",
+    "tr": "ˈnefjuː",
+    "dr": "the son of your brother or sister",
+    "ex": "My nephew is five years old."
+  },
+  {
+    "id": 517,
+    "en": "nervous",
+    "ru": "нервный",
+    "tr": "ˈnɜːvəs",
+    "dr": "worried or afraid",
+    "ex": "I felt nervous before the interview."
+  },
+  {
+    "id": 518,
+    "en": "niece",
+    "ru": "племянница",
+    "tr": "niːs",
+    "dr": "the daughter of your brother or sister",
+    "ex": "My niece loves drawing."
+  },
+  {
+    "id": 519,
+    "en": "none",
+    "ru": "ни один",
+    "tr": "nʌn",
+    "dr": "not any",
+    "ex": "None of my friends came."
+  },
+  {
+    "id": 520,
+    "en": "normally",
+    "ru": "обычно",
+    "tr": "ˈnɔːməli",
+    "dr": "usually",
+    "ex": "I normally get up at seven."
+  },
+  {
+    "id": 521,
+    "en": "northern",
+    "ru": "северный",
+    "tr": "ˈnɔːðən",
+    "dr": "in or from the north",
+    "ex": "She lives in northern Italy."
+  },
+  {
+    "id": 522,
+    "en": "novel",
+    "ru": "роман",
+    "tr": "ˈnɒvl",
+    "dr": "a long written story",
+    "ex": "I am reading a new novel."
+  },
+  {
+    "id": 523,
+    "en": "nowhere",
+    "ru": "нигде",
+    "tr": "ˈnəʊweə(r)",
+    "dr": "not in any place",
+    "ex": "There was nowhere to sit."
+  },
+  {
+    "id": 524,
+    "en": "object",
+    "ru": "предмет",
+    "tr": "ˈɒbdʒɪkt",
+    "dr": "a thing that you can see or touch",
+    "ex": "There is a strange object on the floor."
+  },
+  {
+    "id": 525,
+    "en": "obvious",
+    "ru": "очевидный",
+    "tr": "ˈɒbviəs",
+    "dr": "clear and easy to see",
+    "ex": "The answer is obvious."
+  },
+  {
+    "id": 526,
+    "en": "occasion",
+    "ru": "случай",
+    "tr": "əˈkeɪʒn",
+    "dr": "a time when something happens",
+    "ex": "It was a special occasion."
+  },
+  {
+    "id": 527,
+    "en": "ocean",
+    "ru": "океан",
+    "tr": "ˈəʊʃn",
+    "dr": "a very large area of sea",
+    "ex": "They crossed the ocean by ship."
+  },
+  {
+    "id": 528,
+    "en": "officer",
+    "ru": "офицер",
+    "tr": "ˈɒfɪsə(r)",
+    "dr": "a person with a position of authority",
+    "ex": "The police officer stopped the car."
+  },
+  {
+    "id": 529,
+    "en": "old-fashioned",
+    "ru": "старомодный",
+    "tr": "ˌəʊld ˈfæʃnd",
+    "dr": "not modern",
+    "ex": "She wears old-fashioned clothes."
+  },
+  {
+    "id": 530,
+    "en": "operate",
+    "ru": "управлять",
+    "tr": "ˈɒpəreɪt",
+    "dr": "to make a machine work",
+    "ex": "Can you operate this machine?"
+  },
+  {
+    "id": 531,
+    "en": "operation",
+    "ru": "операция",
+    "tr": "ˌɒpəˈreɪʃn",
+    "dr": "a medical treatment where doctors cut the body",
+    "ex": "He had an operation on his knee."
+  },
+  {
+    "id": 532,
+    "en": "opinion",
+    "ru": "мнение",
+    "tr": "əˈpɪnjən",
+    "dr": "what you think about something",
+    "ex": "In my opinion, it's too expensive."
+  },
+  {
+    "id": 533,
+    "en": "opportunity",
+    "ru": "возможность",
+    "tr": "ˌɒpəˈtjuːnəti",
+    "dr": "a chance to do something",
+    "ex": "This is a great opportunity."
+  },
+  {
+    "id": 534,
+    "en": "option",
+    "ru": "вариант",
+    "tr": "ˈɒpʃn",
+    "dr": "something you can choose",
+    "ex": "You have two options."
+  },
+  {
+    "id": 535,
+    "en": "ordinary",
+    "ru": "обычный",
+    "tr": "ˈɔːdnri",
+    "dr": "normal and not special",
+    "ex": "It was an ordinary day."
+  },
+  {
+    "id": 536,
+    "en": "organization",
+    "ru": "организация",
+    "tr": "ˌɔːɡənaɪˈzeɪʃn",
+    "dr": "a group of people working together",
+    "ex": "She works for a charity organization."
+  },
+  {
+    "id": 537,
+    "en": "organize",
+    "ru": "организовывать",
+    "tr": "ˈɔːɡənaɪz",
+    "dr": "to plan an event or put things in order",
+    "ex": "He organized a party."
+  },
+  {
+    "id": 538,
+    "en": "original",
+    "ru": "оригинальный",
+    "tr": "əˈrɪdʒənl",
+    "dr": "existing from the start; new and different",
+    "ex": "The original plan was better."
+  },
+  {
+    "id": 539,
+    "en": "otherwise",
+    "ru": "иначе",
+    "tr": "ˈʌðəwaɪz",
+    "dr": "if not",
+    "ex": "Hurry up, otherwise we'll be late."
+  },
+  {
+    "id": 540,
+    "en": "outdoor",
+    "ru": "уличный",
+    "tr": "ˈaʊtdɔː(r)",
+    "dr": "done or used outside",
+    "ex": "We enjoy outdoor sports."
+  },
+  {
+    "id": 541,
+    "en": "outdoors",
+    "ru": "на улице",
+    "tr": "ˌaʊtˈdɔːz",
+    "dr": "outside a building",
+    "ex": "The kids play outdoors."
+  },
+  {
+    "id": 542,
+    "en": "oven",
+    "ru": "духовка",
+    "tr": "ˈʌvn",
+    "dr": "a closed space for cooking food",
+    "ex": "Put the cake in the oven."
+  },
+  {
+    "id": 543,
+    "en": "owe",
+    "ru": "быть должным",
+    "tr": "əʊ",
+    "dr": "to have to pay money back",
+    "ex": "I owe you ten euros."
+  },
+  {
+    "id": 544,
+    "en": "owner",
+    "ru": "владелец",
+    "tr": "ˈəʊnə(r)",
+    "dr": "a person who has something",
+    "ex": "The owner of the shop is friendly."
+  },
+  {
+    "id": 545,
+    "en": "painful",
+    "ru": "болезненный",
+    "tr": "ˈpeɪnfl",
+    "dr": "causing pain",
+    "ex": "The injection was painful."
+  },
+  {
+    "id": 546,
+    "en": "palace",
+    "ru": "дворец",
+    "tr": "ˈpæləs",
+    "dr": "a large house where a king or queen lives",
+    "ex": "We visited the royal palace."
+  },
+  {
+    "id": 547,
+    "en": "pan",
+    "ru": "сковорода",
+    "tr": "pæn",
+    "dr": "a metal container for cooking",
+    "ex": "Heat the oil in a pan."
+  },
+  {
+    "id": 548,
+    "en": "particularly",
+    "ru": "особенно",
+    "tr": "pəˈtɪkjələli",
+    "dr": "especially",
+    "ex": "I particularly like the blue one."
+  },
+  {
+    "id": 549,
+    "en": "passing",
+    "ru": "проходящий",
+    "tr": "ˈpɑːsɪŋ",
+    "dr": "going past or lasting a short time",
+    "ex": "A passing car splashed him."
+  },
+  {
+    "id": 550,
+    "en": "patient",
+    "ru": "терпеливый",
+    "tr": "ˈpeɪʃnt",
+    "dr": "able to wait without getting angry",
+    "ex": "Be patient with the children."
+  },
+  {
+    "id": 551,
+    "en": "pattern",
+    "ru": "узор",
+    "tr": "ˈpætn",
+    "dr": "a design of repeated shapes",
+    "ex": "The dress has a flower pattern."
+  },
+  {
+    "id": 552,
+    "en": "pause",
+    "ru": "пауза",
+    "tr": "pɔːz",
+    "dr": "a short stop",
+    "ex": "She made a pause before answering."
+  },
+  {
+    "id": 553,
+    "en": "peace",
+    "ru": "мир",
+    "tr": "piːs",
+    "dr": "a time without war or noise",
+    "ex": "They want peace in the region."
+  },
+  {
+    "id": 554,
+    "en": "peaceful",
+    "ru": "мирный",
+    "tr": "ˈpiːsfl",
+    "dr": "quiet and calm",
+    "ex": "It is a peaceful village."
+  },
+  {
+    "id": 555,
+    "en": "peak",
+    "ru": "вершина",
+    "tr": "piːk",
+    "dr": "the top of a mountain",
+    "ex": "They reached the peak at noon."
+  },
+  {
+    "id": 556,
+    "en": "perform",
+    "ru": "выступать",
+    "tr": "pəˈfɔːm",
+    "dr": "to do something in front of an audience",
+    "ex": "The band will perform tonight."
+  },
+  {
+    "id": 557,
+    "en": "performance",
+    "ru": "выступление",
+    "tr": "pəˈfɔːməns",
+    "dr": "a show for an audience",
+    "ex": "The performance starts at eight."
+  },
+  {
+    "id": 558,
+    "en": "performer",
+    "ru": "исполнитель",
+    "tr": "pəˈfɔːmə(r)",
+    "dr": "a person who entertains an audience",
+    "ex": "The performers received loud applause."
+  },
+  {
+    "id": 559,
+    "en": "period",
+    "ru": "период",
+    "tr": "ˈpɪəriəd",
+    "dr": "a length of time",
+    "ex": "He lived there for a short period."
+  },
+  {
+    "id": 560,
+    "en": "permanent",
+    "ru": "постоянный",
+    "tr": "ˈpɜːmənənt",
+    "dr": "lasting for a long time",
+    "ex": "She has a permanent job."
+  },
+  {
+    "id": 561,
+    "en": "permission",
+    "ru": "разрешение",
+    "tr": "pəˈmɪʃn",
+    "dr": "the act of allowing someone to do something",
+    "ex": "You need permission to enter."
+  },
+  {
+    "id": 562,
+    "en": "permit",
+    "ru": "разрешать",
+    "tr": "pəˈmɪt",
+    "dr": "to allow something",
+    "ex": "Smoking is not permitted here."
+  },
+  {
+    "id": 563,
+    "en": "personal",
+    "ru": "личный",
+    "tr": "ˈpɜːsənl",
+    "dr": "belonging to one particular person",
+    "ex": "This is a personal matter."
+  },
+  {
+    "id": 564,
+    "en": "persuade",
+    "ru": "убеждать",
+    "tr": "pəˈsweɪd",
+    "dr": "to make someone agree by giving reasons",
+    "ex": "He persuaded me to come."
+  },
+  {
+    "id": 565,
+    "en": "photocopy",
+    "ru": "ксерокопия",
+    "tr": "ˈfəʊtəʊkɒpi",
+    "dr": "a copy made by a machine",
+    "ex": "Make a photocopy of your passport."
+  },
+  {
+    "id": 566,
+    "en": "phrase",
+    "ru": "фраза",
+    "tr": "freɪz",
+    "dr": "a group of words",
+    "ex": "Learn some useful phrases."
+  },
+  {
+    "id": 567,
+    "en": "pick",
+    "ru": "выбирать",
+    "tr": "pɪk",
+    "dr": "to choose",
+    "ex": "Pick a card."
+  },
+  {
+    "id": 568,
+    "en": "pile",
+    "ru": "куча",
+    "tr": "paɪl",
+    "dr": "a lot of things put on top of each other",
+    "ex": "There is a pile of books on the desk."
+  },
+  {
+    "id": 569,
+    "en": "pill",
+    "ru": "таблетка",
+    "tr": "pɪl",
+    "dr": "a small piece of medicine you swallow",
+    "ex": "Take one pill after lunch."
+  },
+  {
+    "id": 570,
+    "en": "pipe",
+    "ru": "труба",
+    "tr": "paɪp",
+    "dr": "a tube that carries water or gas",
+    "ex": "The pipe is broken."
+  },
+  {
+    "id": 571,
+    "en": "plain",
+    "ru": "простой",
+    "tr": "pleɪn",
+    "dr": "simple and without decoration",
+    "ex": "She wore a plain white shirt."
+  },
+  {
+    "id": 572,
+    "en": "planet",
+    "ru": "планета",
+    "tr": "ˈplænɪt",
+    "dr": "a large round object in space",
+    "ex": "Mars is a planet."
+  },
+  {
+    "id": 573,
+    "en": "pleasure",
+    "ru": "удовольствие",
+    "tr": "ˈpleʒə(r)",
+    "dr": "a feeling of happiness",
+    "ex": "It was a pleasure to meet you."
+  },
+  {
+    "id": 574,
+    "en": "plenty",
+    "ru": "множество",
+    "tr": "ˈplenti",
+    "dr": "a lot of something",
+    "ex": "We have plenty of time."
+  },
+  {
+    "id": 575,
+    "en": "plug",
+    "ru": "вилка",
+    "tr": "plʌɡ",
+    "dr": "a device that connects a machine to electricity",
+    "ex": "Put the plug in the socket."
+  },
+  {
+    "id": 576,
+    "en": "poem",
+    "ru": "стихотворение",
+    "tr": "ˈpəʊɪm",
+    "dr": "a piece of writing in lines with rhythm",
+    "ex": "She wrote a poem for her mother."
+  },
+  {
+    "id": 577,
+    "en": "poetry",
+    "ru": "поэзия",
+    "tr": "ˈpəʊətri",
+    "dr": "poems in general",
+    "ex": "He loves reading poetry."
+  },
+  {
+    "id": 578,
+    "en": "point",
+    "ru": "точка",
+    "tr": "pɔɪnt",
+    "dr": "a particular place or time; a main idea",
+    "ex": "That is a good point."
+  },
+  {
+    "id": 579,
+    "en": "political",
+    "ru": "политический",
+    "tr": "pəˈlɪtɪkl",
+    "dr": "relating to government",
+    "ex": "They discussed political problems."
+  },
+  {
+    "id": 580,
+    "en": "politician",
+    "ru": "политик",
+    "tr": "ˌpɒləˈtɪʃn",
+    "dr": "a person who works in politics",
+    "ex": "The politician gave a speech."
+  },
+  {
+    "id": 581,
+    "en": "politics",
+    "ru": "политика",
+    "tr": "ˈpɒlətɪks",
+    "dr": "the work of governing a country",
+    "ex": "He is interested in politics."
+  },
+  {
+    "id": 582,
+    "en": "pollution",
+    "ru": "загрязнение",
+    "tr": "pəˈluːʃn",
+    "dr": "damage caused by dirty substances in the environment",
+    "ex": "Air pollution is a problem in big cities."
+  },
+  {
+    "id": 583,
+    "en": "population",
+    "ru": "население",
+    "tr": "ˌpɒpjuˈleɪʃn",
+    "dr": "the number of people in a place",
+    "ex": "The population of the city is two million."
+  },
+  {
+    "id": 584,
+    "en": "port",
+    "ru": "порт",
+    "tr": "pɔːt",
+    "dr": "a town with a harbour for ships",
+    "ex": "The ship arrived at the port."
+  },
+  {
+    "id": 585,
+    "en": "position",
+    "ru": "положение",
+    "tr": "pəˈzɪʃn",
+    "dr": "the place where someone or something is",
+    "ex": "What is your position in the team?"
+  },
+  {
+    "id": 586,
+    "en": "positive",
+    "ru": "позитивный",
+    "tr": "ˈpɒzətɪv",
+    "dr": "hopeful and confident",
+    "ex": "Try to stay positive."
+  },
+  {
+    "id": 587,
+    "en": "possibility",
+    "ru": "возможность",
+    "tr": "ˌpɒsəˈbɪləti",
+    "dr": "something that might happen",
+    "ex": "There is a possibility of snow."
+  },
+  {
+    "id": 588,
+    "en": "pot",
+    "ru": "горшок",
+    "tr": "pɒt",
+    "dr": "a deep round container",
+    "ex": "She put the soup in a big pot."
+  },
+  {
+    "id": 589,
+    "en": "pour",
+    "ru": "наливать",
+    "tr": "pɔː(r)",
+    "dr": "to make liquid flow out of a container",
+    "ex": "Pour some milk into the glass."
+  },
+  {
+    "id": 590,
+    "en": "powder",
+    "ru": "порошок",
+    "tr": "ˈpaʊdə(r)",
+    "dr": "a dry substance in very small bits",
+    "ex": "Mix the powder with water."
+  },
+  {
+    "id": 591,
+    "en": "power",
+    "ru": "сила",
+    "tr": "ˈpaʊə(r)",
+    "dr": "strength or energy",
+    "ex": "The storm cut off the power."
+  },
+  {
+    "id": 592,
+    "en": "powerful",
+    "ru": "мощный",
+    "tr": "ˈpaʊəfl",
+    "dr": "having great strength",
+    "ex": "It is a powerful engine."
+  },
+  {
+    "id": 593,
+    "en": "prayer",
+    "ru": "молитва",
+    "tr": "preə(r)",
+    "dr": "words said to God",
+    "ex": "They said a prayer."
+  },
+  {
+    "id": 594,
+    "en": "predict",
+    "ru": "предсказывать",
+    "tr": "prɪˈdɪkt",
+    "dr": "to say what will happen",
+    "ex": "Nobody can predict the future."
+  },
+  {
+    "id": 595,
+    "en": "pregnant",
+    "ru": "беременная",
+    "tr": "ˈpreɡnənt",
+    "dr": "having a baby growing inside her body",
+    "ex": "She is five months pregnant."
+  },
+  {
+    "id": 596,
+    "en": "presentation",
+    "ru": "презентация",
+    "tr": "ˌpreznˈteɪʃn",
+    "dr": "a talk that shows or explains something",
+    "ex": "He gave a presentation to the team."
+  },
+  {
+    "id": 597,
+    "en": "president",
+    "ru": "президент",
+    "tr": "ˈprezɪdənt",
+    "dr": "the leader of a country or company",
+    "ex": "The president gave a speech."
+  },
+  {
+    "id": 598,
+    "en": "press",
+    "ru": "нажимать",
+    "tr": "pres",
+    "dr": "to push something firmly",
+    "ex": "Press the button to start."
+  },
+  {
+    "id": 599,
+    "en": "prevent",
+    "ru": "предотвращать",
+    "tr": "prɪˈvent",
+    "dr": "to stop something from happening",
+    "ex": "Wash your hands to prevent illness."
+  },
+  {
+    "id": 600,
+    "en": "previous",
+    "ru": "предыдущий",
+    "tr": "ˈpriːviəs",
+    "dr": "coming before",
+    "ex": "The previous owner left a note."
+  },
+  {
+    "id": 601,
+    "en": "priest",
+    "ru": "священник",
+    "tr": "priːst",
+    "dr": "a person who leads religious services",
+    "ex": "The priest blessed the couple."
+  },
+  {
+    "id": 602,
+    "en": "prince",
+    "ru": "принц",
+    "tr": "prɪns",
+    "dr": "the son of a king or queen",
+    "ex": "The prince lives in the palace."
+  },
+  {
+    "id": 603,
+    "en": "princess",
+    "ru": "принцесса",
+    "tr": "ˌprɪnˈses",
+    "dr": "the daughter of a king or queen",
+    "ex": "The princess wore a crown."
+  },
+  {
+    "id": 604,
+    "en": "prison",
+    "ru": "тюрьма",
+    "tr": "ˈprɪzn",
+    "dr": "a place where criminals are kept",
+    "ex": "He spent two years in prison."
+  },
+  {
+    "id": 605,
+    "en": "prisoner",
+    "ru": "заключённый",
+    "tr": "ˈprɪznə(r)",
+    "dr": "a person kept in prison",
+    "ex": "The prisoner escaped."
+  },
+  {
+    "id": 606,
+    "en": "private",
+    "ru": "частный",
+    "tr": "ˈpraɪvət",
+    "dr": "belonging to one person or group",
+    "ex": "This is a private garden."
+  },
+  {
+    "id": 607,
+    "en": "produce",
+    "ru": "производить",
+    "tr": "prəˈdjuːs",
+    "dr": "to make something",
+    "ex": "The factory produces cars."
+  },
+  {
+    "id": 608,
+    "en": "product",
+    "ru": "продукт",
+    "tr": "ˈprɒdʌkt",
+    "dr": "something that is made to be sold",
+    "ex": "The company has a new product."
+  },
+  {
+    "id": 609,
+    "en": "profession",
+    "ru": "профессия",
+    "tr": "prəˈfeʃn",
+    "dr": "a job that needs special training",
+    "ex": "Teaching is a respected profession."
+  },
+  {
+    "id": 610,
+    "en": "professional",
+    "ru": "профессиональный",
+    "tr": "prəˈfeʃənl",
+    "dr": "done by a trained person",
+    "ex": "She is a professional singer."
+  },
+  {
+    "id": 611,
+    "en": "professor",
+    "ru": "профессор",
+    "tr": "prəˈfesə(r)",
+    "dr": "a senior teacher at a university",
+    "ex": "The professor gave a lecture."
+  },
+  {
+    "id": 612,
+    "en": "progress",
+    "ru": "прогресс",
+    "tr": "ˈprəʊɡres",
+    "dr": "development towards a goal",
+    "ex": "He is making good progress."
+  },
+  {
+    "id": 613,
+    "en": "promise",
+    "ru": "обещание",
+    "tr": "ˈprɒmɪs",
+    "dr": "a statement that you will definitely do something",
+    "ex": "I made a promise to my mother."
+  },
+  {
+    "id": 614,
+    "en": "promote",
+    "ru": "продвигать",
+    "tr": "prəˈməʊt",
+    "dr": "to give someone a better job; to advertise",
+    "ex": "She was promoted to manager."
+  },
+  {
+    "id": 615,
+    "en": "pronounce",
+    "ru": "произносить",
+    "tr": "prəˈnaʊns",
+    "dr": "to say a word in a particular way",
+    "ex": "How do you pronounce this word?"
+  },
+  {
+    "id": 616,
+    "en": "pronunciation",
+    "ru": "произношение",
+    "tr": "prəˌnʌnsiˈeɪʃn",
+    "dr": "the way a word is said",
+    "ex": "Her English pronunciation is excellent."
+  },
+  {
+    "id": 617,
+    "en": "proper",
+    "ru": "надлежащий",
+    "tr": "ˈprɒpə(r)",
+    "dr": "right or suitable",
+    "ex": "You need proper shoes for hiking."
+  },
+  {
+    "id": 618,
+    "en": "properly",
+    "ru": "как следует",
+    "tr": "ˈprɒpəli",
+    "dr": "in the correct way",
+    "ex": "The machine isn't working properly."
+  },
+  {
+    "id": 619,
+    "en": "property",
+    "ru": "собственность",
+    "tr": "ˈprɒpəti",
+    "dr": "things that belong to someone",
+    "ex": "Please do not damage the property."
+  },
+  {
+    "id": 620,
+    "en": "protect",
+    "ru": "защищать",
+    "tr": "prəˈtekt",
+    "dr": "to keep safe from harm",
+    "ex": "Wear a hat to protect your head."
+  },
+  {
+    "id": 621,
+    "en": "proud",
+    "ru": "гордый",
+    "tr": "praʊd",
+    "dr": "pleased about something you or others have done",
+    "ex": "I am proud of you."
+  },
+  {
+    "id": 622,
+    "en": "prove",
+    "ru": "доказывать",
+    "tr": "pruːv",
+    "dr": "to show that something is true",
+    "ex": "Can you prove it?"
+  },
+  {
+    "id": 623,
+    "en": "provide",
+    "ru": "обеспечивать",
+    "tr": "prəˈvaɪd",
+    "dr": "to give something to someone",
+    "ex": "The hotel provides breakfast."
+  },
+  {
+    "id": 624,
+    "en": "public",
+    "ru": "публичный",
+    "tr": "ˈpʌblɪk",
+    "dr": "open to everyone",
+    "ex": "There is a public library nearby."
+  },
+  {
+    "id": 625,
+    "en": "publish",
+    "ru": "публиковать",
+    "tr": "ˈpʌblɪʃ",
+    "dr": "to print and sell a book or news",
+    "ex": "The book was published last year."
+  },
+  {
+    "id": 626,
+    "en": "publishing",
+    "ru": "издательское дело",
+    "tr": "ˈpʌblɪʃɪŋ",
+    "dr": "the business of producing books",
+    "ex": "She works in publishing."
+  },
+  {
+    "id": 627,
+    "en": "punish",
+    "ru": "наказывать",
+    "tr": "ˈpʌnɪʃ",
+    "dr": "to make someone suffer for doing wrong",
+    "ex": "He was punished for lying."
+  },
+  {
+    "id": 628,
+    "en": "pure",
+    "ru": "чистый",
+    "tr": "pjʊə(r)",
+    "dr": "not mixed with anything else",
+    "ex": "The ring is made of pure gold."
+  },
+  {
+    "id": 629,
+    "en": "purpose",
+    "ru": "цель",
+    "tr": "ˈpɜːpəs",
+    "dr": "the reason for something",
+    "ex": "What is the purpose of your visit?"
+  },
+  {
+    "id": 630,
+    "en": "qualification",
+    "ru": "квалификация",
+    "tr": "ˌkwɒlɪfɪˈkeɪʃn",
+    "dr": "an exam you have passed",
+    "ex": "She has a teaching qualification."
+  },
+  {
+    "id": 631,
+    "en": "qualified",
+    "ru": "квалифицированный",
+    "tr": "ˈkwɒlɪfaɪd",
+    "dr": "having the right training",
+    "ex": "He is a qualified doctor."
+  },
+  {
+    "id": 632,
+    "en": "quality",
+    "ru": "качество",
+    "tr": "ˈkwɒləti",
+    "dr": "how good something is",
+    "ex": "The quality of the food is excellent."
+  },
+  {
+    "id": 633,
+    "en": "quantity",
+    "ru": "количество",
+    "tr": "ˈkwɒntəti",
+    "dr": "an amount or number",
+    "ex": "A large quantity of rice was sold."
+  },
+  {
+    "id": 634,
+    "en": "rail",
+    "ru": "рельс",
+    "tr": "reɪl",
+    "dr": "a metal bar for trains to run on",
+    "ex": "The train left the rail."
+  },
+  {
+    "id": 635,
+    "en": "raise",
+    "ru": "поднимать",
+    "tr": "reɪz",
+    "dr": "to move something higher",
+    "ex": "Raise your hand if you know."
+  },
+  {
+    "id": 636,
+    "en": "range",
+    "ru": "диапазон",
+    "tr": "reɪndʒ",
+    "dr": "a variety of different things",
+    "ex": "The shop sells a wide range of shoes."
+  },
+  {
+    "id": 637,
+    "en": "rare",
+    "ru": "редкий",
+    "tr": "reə(r)",
+    "dr": "not often seen or found",
+    "ex": "This is a rare bird."
+  },
+  {
+    "id": 638,
+    "en": "rarely",
+    "ru": "редко",
+    "tr": "ˈreəli",
+    "dr": "not often",
+    "ex": "He rarely eats meat."
+  },
+  {
+    "id": 639,
+    "en": "rate",
+    "ru": "темп",
+    "tr": "reɪt",
+    "dr": "the speed or level of something",
+    "ex": "The birth rate is falling."
+  },
+  {
+    "id": 640,
+    "en": "rather",
+    "ru": "скорее",
+    "tr": "ˈrɑːðə(r)",
+    "dr": "to some degree; preferably",
+    "ex": "It was rather cold."
+  },
+  {
+    "id": 641,
+    "en": "raw",
+    "ru": "сырой",
+    "tr": "rɔː",
+    "dr": "not cooked",
+    "ex": "Raw fish is common in Japan."
+  },
+  {
+    "id": 642,
+    "en": "reach",
+    "ru": "достигать",
+    "tr": "riːtʃ",
+    "dr": "to arrive at or stretch out to touch",
+    "ex": "We reached the hotel at night."
+  },
+  {
+    "id": 643,
+    "en": "reader",
+    "ru": "читатель",
+    "tr": "ˈriːdə(r)",
+    "dr": "a person who reads",
+    "ex": "She is an eager reader."
+  },
+  {
+    "id": 644,
+    "en": "realistic",
+    "ru": "реалистичный",
+    "tr": "ˌriːəˈlɪstɪk",
+    "dr": "sensible about what is possible",
+    "ex": "Set a realistic goal."
+  },
+  {
+    "id": 645,
+    "en": "realize",
+    "ru": "осознавать",
+    "tr": "ˈriːəlaɪz",
+    "dr": "to understand something suddenly",
+    "ex": "I realized I had lost my keys."
+  },
+  {
+    "id": 646,
+    "en": "reasonable",
+    "ru": "разумный",
+    "tr": "ˈriːznəbl",
+    "dr": "fair and sensible",
+    "ex": "The price is reasonable."
+  },
+  {
+    "id": 647,
+    "en": "recent",
+    "ru": "недавний",
+    "tr": "ˈriːsnt",
+    "dr": "happening a short time ago",
+    "ex": "Have you seen any recent films?"
+  },
+  {
+    "id": 648,
+    "en": "recently",
+    "ru": "недавно",
+    "tr": "ˈriːsntli",
+    "dr": "not long ago",
+    "ex": "I recently moved to Milan."
+  },
+  {
+    "id": 649,
+    "en": "reception",
+    "ru": "приёмная",
+    "tr": "rɪˈsepʃn",
+    "dr": "the place in a hotel where guests arrive",
+    "ex": "Ask at reception."
+  },
+  {
+    "id": 650,
+    "en": "recognize",
+    "ru": "узнавать",
+    "tr": "ˈrekəɡnaɪz",
+    "dr": "to know someone or something from before",
+    "ex": "I didn't recognize him."
+  },
+  {
+    "id": 651,
+    "en": "recommend",
+    "ru": "рекомендовать",
+    "tr": "ˌrekəˈmend",
+    "dr": "to suggest that something is good",
+    "ex": "I recommend this restaurant."
+  },
+  {
+    "id": 652,
+    "en": "recording",
+    "ru": "запись",
+    "tr": "rɪˈkɔːdɪŋ",
+    "dr": "sounds or pictures saved on a device",
+    "ex": "I made a recording of the song."
+  },
+  {
+    "id": 653,
+    "en": "recover",
+    "ru": "выздоравливать",
+    "tr": "rɪˈkʌvə(r)",
+    "dr": "to become well again",
+    "ex": "She is recovering from the flu."
+  },
+  {
+    "id": 654,
+    "en": "reduce",
+    "ru": "сокращать",
+    "tr": "rɪˈdjuːs",
+    "dr": "to make smaller or less",
+    "ex": "The shop reduced its prices."
+  },
+  {
+    "id": 655,
+    "en": "refuse",
+    "ru": "отказываться",
+    "tr": "rɪˈfjuːz",
+    "dr": "to say no",
+    "ex": "He refused to help."
+  },
+  {
+    "id": 656,
+    "en": "region",
+    "ru": "регион",
+    "tr": "ˈriːdʒən",
+    "dr": "a large area of a country",
+    "ex": "It is a rainy region."
+  },
+  {
+    "id": 657,
+    "en": "register",
+    "ru": "регистрироваться",
+    "tr": "ˈredʒɪstə(r)",
+    "dr": "to put your name on an official list",
+    "ex": "You must register for the course."
+  },
+  {
+    "id": 658,
+    "en": "regret",
+    "ru": "сожалеть",
+    "tr": "rɪˈɡret",
+    "dr": "to feel sorry about something",
+    "ex": "I regret what I said."
+  },
+  {
+    "id": 659,
+    "en": "regular",
+    "ru": "регулярный",
+    "tr": "ˈreɡjələ(r)",
+    "dr": "happening at equal times",
+    "ex": "He has regular meals."
+  },
+  {
+    "id": 660,
+    "en": "relation",
+    "ru": "отношение",
+    "tr": "rɪˈleɪʃn",
+    "dr": "a connection between things",
+    "ex": "There is no relation between the two events."
+  },
+  {
+    "id": 661,
+    "en": "relationship",
+    "ru": "отношения",
+    "tr": "rɪˈleɪʃnʃɪp",
+    "dr": "the way people feel about each other",
+    "ex": "They have a good relationship."
+  },
+  {
+    "id": 662,
+    "en": "relative",
+    "ru": "родственник",
+    "tr": "ˈrelətɪv",
+    "dr": "a member of your family",
+    "ex": "We visited our relatives."
+  },
+  {
+    "id": 663,
+    "en": "relax",
+    "ru": "расслабляться",
+    "tr": "rɪˈlæks",
+    "dr": "to rest and feel calm",
+    "ex": "Relax and enjoy the music."
+  },
+  {
+    "id": 664,
+    "en": "relaxed",
+    "ru": "расслабленный",
+    "tr": "rɪˈlækst",
+    "dr": "calm and not worried",
+    "ex": "He felt relaxed after the holiday."
+  },
+  {
+    "id": 665,
+    "en": "relaxing",
+    "ru": "расслабляющий",
+    "tr": "rɪˈlæksɪŋ",
+    "dr": "making you feel calm",
+    "ex": "A bath is very relaxing."
+  },
+  {
+    "id": 666,
+    "en": "religion",
+    "ru": "религия",
+    "tr": "rɪˈlɪdʒən",
+    "dr": "belief in God or gods",
+    "ex": "Religion is important to him."
+  },
+  {
+    "id": 667,
+    "en": "remain",
+    "ru": "оставаться",
+    "tr": "rɪˈmeɪn",
+    "dr": "to stay in a place",
+    "ex": "Please remain seated."
+  },
+  {
+    "id": 668,
+    "en": "remind",
+    "ru": "напоминать",
+    "tr": "rɪˈmaɪnd",
+    "dr": "to help someone remember",
+    "ex": "Remind me to call her."
+  },
+  {
+    "id": 669,
+    "en": "remove",
+    "ru": "убирать",
+    "tr": "rɪˈmuːv",
+    "dr": "to take something away",
+    "ex": "Remove your shoes at the door."
+  },
+  {
+    "id": 670,
+    "en": "repair",
+    "ru": "ремонтировать",
+    "tr": "rɪˈpeə(r)",
+    "dr": "to fix something broken",
+    "ex": "He repaired the bike."
+  },
+  {
+    "id": 671,
+    "en": "repeat",
+    "ru": "повторять",
+    "tr": "rɪˈpiːt",
+    "dr": "to say or do something again",
+    "ex": "Could you repeat that, please?"
+  },
+  {
+    "id": 672,
+    "en": "replace",
+    "ru": "заменять",
+    "tr": "rɪˈpleɪs",
+    "dr": "to put something new in place of old",
+    "ex": "I need to replace the battery."
+  },
+  {
+    "id": 673,
+    "en": "reply",
+    "ru": "ответ",
+    "tr": "rɪˈplaɪ",
+    "dr": "something you say or write in answer",
+    "ex": "I'm waiting for her reply."
+  },
+  {
+    "id": 674,
+    "en": "report",
+    "ru": "отчёт",
+    "tr": "rɪˈpɔːt",
+    "dr": "a document giving information",
+    "ex": "He wrote a report on sales."
+  },
+  {
+    "id": 675,
+    "en": "request",
+    "ru": "просьба",
+    "tr": "rɪˈkwest",
+    "dr": "a polite demand",
+    "ex": "She made a request for help."
+  },
+  {
+    "id": 676,
+    "en": "require",
+    "ru": "требовать",
+    "tr": "rɪˈkwaɪə(r)",
+    "dr": "to need something",
+    "ex": "The job requires experience."
+  },
+  {
+    "id": 677,
+    "en": "rescue",
+    "ru": "спасать",
+    "tr": "ˈreskjuː",
+    "dr": "to save someone from danger",
+    "ex": "Firefighters rescued the cat."
+  },
+  {
+    "id": 678,
+    "en": "research",
+    "ru": "исследование",
+    "tr": "rɪˈsɜːtʃ",
+    "dr": "careful study to find new information",
+    "ex": "She does research on climate."
+  },
+  {
+    "id": 679,
+    "en": "reservation",
+    "ru": "бронь",
+    "tr": "ˌrezəˈveɪʃn",
+    "dr": "an arrangement to keep a table or room",
+    "ex": "I made a reservation for two."
+  },
+  {
+    "id": 680,
+    "en": "reserve",
+    "ru": "бронировать",
+    "tr": "rɪˈzɜːv",
+    "dr": "to arrange to keep something for later",
+    "ex": "I reserved a table for eight."
+  },
+  {
+    "id": 681,
+    "en": "resort",
+    "ru": "курорт",
+    "tr": "rɪˈzɔːt",
+    "dr": "a place where people go for a holiday",
+    "ex": "We stayed at a seaside resort."
+  },
+  {
+    "id": 682,
+    "en": "respect",
+    "ru": "уважение",
+    "tr": "rɪˈspekt",
+    "dr": "a feeling of admiration for someone",
+    "ex": "Children should show respect."
+  },
+  {
+    "id": 683,
+    "en": "response",
+    "ru": "ответ",
+    "tr": "rɪˈspɒns",
+    "dr": "something said or done as an answer",
+    "ex": "There was no response."
+  },
+  {
+    "id": 684,
+    "en": "responsible",
+    "ru": "ответственный",
+    "tr": "rɪˈspɒnsəbl",
+    "dr": "having the duty to take care of something",
+    "ex": "He is responsible for the project."
+  },
+  {
+    "id": 685,
+    "en": "result",
+    "ru": "результат",
+    "tr": "rɪˈzʌlt",
+    "dr": "something that happens because of something else",
+    "ex": "The test results are good."
+  },
+  {
+    "id": 686,
+    "en": "retire",
+    "ru": "уходить на пенсию",
+    "tr": "rɪˈtaɪə(r)",
+    "dr": "to stop working because of your age",
+    "ex": "My father retired last year."
+  },
+  {
+    "id": 687,
+    "en": "reward",
+    "ru": "награда",
+    "tr": "rɪˈwɔːd",
+    "dr": "something given for good work",
+    "ex": "He got a reward for finding the dog."
+  },
+  {
+    "id": 688,
+    "en": "rhythm",
+    "ru": "ритм",
+    "tr": "ˈrɪðəm",
+    "dr": "a regular pattern of sound in music",
+    "ex": "I like the rhythm of this song."
+  },
+  {
+    "id": 689,
+    "en": "rob",
+    "ru": "грабить",
+    "tr": "rɒb",
+    "dr": "to steal from someone",
+    "ex": "They robbed a bank."
+  },
+  {
+    "id": 690,
+    "en": "root",
+    "ru": "корень",
+    "tr": "ruːt",
+    "dr": "the part of a plant under the ground",
+    "ex": "The tree has deep roots."
+  },
+  {
+    "id": 691,
+    "en": "rough",
+    "ru": "грубый",
+    "tr": "rʌf",
+    "dr": "not smooth",
+    "ex": "The sea was rough."
+  },
+  {
+    "id": 692,
+    "en": "route",
+    "ru": "маршрут",
+    "tr": "ruːt",
+    "dr": "the way you take to get somewhere",
+    "ex": "Which route do you take to work?"
+  },
+  {
+    "id": 693,
+    "en": "rubbish",
+    "ru": "мусор",
+    "tr": "ˈrʌbɪʃ",
+    "dr": "things you throw away",
+    "ex": "Put the rubbish in the bin."
+  },
+  {
+    "id": 694,
+    "en": "rude",
+    "ru": "грубый",
+    "tr": "ruːd",
+    "dr": "not polite",
+    "ex": "It is rude to interrupt."
+  },
+  {
+    "id": 695,
+    "en": "ruin",
+    "ru": "разрушать",
+    "tr": "ˈruːɪn",
+    "dr": "to spoil or destroy something",
+    "ex": "The rain ruined our picnic."
+  },
+  {
+    "id": 696,
+    "en": "rural",
+    "ru": "сельский",
+    "tr": "ˈrʊərəl",
+    "dr": "in the countryside",
+    "ex": "They live in a rural area."
+  },
+  {
+    "id": 697,
+    "en": "rush",
+    "ru": "спешка",
+    "tr": "rʌʃ",
+    "dr": "a hurry",
+    "ex": "Don't rush. We have time."
+  },
+  {
+    "id": 698,
+    "en": "sailor",
+    "ru": "моряк",
+    "tr": "ˈseɪlə(r)",
+    "dr": "a person who works on a ship",
+    "ex": "The sailor sat on the deck."
+  },
+  {
+    "id": 699,
+    "en": "salary",
+    "ru": "зарплата",
+    "tr": "ˈsæləri",
+    "dr": "money paid for a job each month",
+    "ex": "She earns a good salary."
+  },
+  {
+    "id": 700,
+    "en": "sauce",
+    "ru": "соус",
+    "tr": "sɔːs",
+    "dr": "a liquid put on food",
+    "ex": "I like tomato sauce on pasta."
+  },
+  {
+    "id": 701,
+    "en": "scale",
+    "ru": "масштаб",
+    "tr": "skeɪl",
+    "dr": "the size or level of something",
+    "ex": "The scale of the problem is huge."
+  },
+  {
+    "id": 702,
+    "en": "scene",
+    "ru": "сцена",
+    "tr": "siːn",
+    "dr": "a part of a film or play",
+    "ex": "My favourite scene is at the end."
+  },
+  {
+    "id": 703,
+    "en": "schedule",
+    "ru": "расписание",
+    "tr": "ˈʃedjuːl",
+    "dr": "a plan of times for events",
+    "ex": "The train schedule has changed."
+  },
+  {
+    "id": 704,
+    "en": "scientific",
+    "ru": "научный",
+    "tr": "ˌsaɪənˈtɪfɪk",
+    "dr": "relating to science",
+    "ex": "They did a scientific study."
+  },
+  {
+    "id": 705,
+    "en": "score",
+    "ru": "счёт",
+    "tr": "skɔː(r)",
+    "dr": "the number of points in a game",
+    "ex": "What was the final score?"
+  },
+  {
+    "id": 706,
+    "en": "scream",
+    "ru": "кричать",
+    "tr": "skriːm",
+    "dr": "to shout loudly in fear",
+    "ex": "She screamed when she saw the mouse."
+  },
+  {
+    "id": 707,
+    "en": "screen",
+    "ru": "экран",
+    "tr": "skriːn",
+    "dr": "the flat part of a TV or computer",
+    "ex": "The screen is too bright."
+  },
+  {
+    "id": 708,
+    "en": "search",
+    "ru": "искать",
+    "tr": "sɜːtʃ",
+    "dr": "to look for something carefully",
+    "ex": "They searched the house."
+  },
+  {
+    "id": 709,
+    "en": "seat",
+    "ru": "сиденье",
+    "tr": "siːt",
+    "dr": "a place to sit",
+    "ex": "Please take a seat."
+  },
+  {
+    "id": 710,
+    "en": "secret",
+    "ru": "секрет",
+    "tr": "ˈsiːkrət",
+    "dr": "something known by only a few people",
+    "ex": "Can you keep a secret?"
+  },
+  {
+    "id": 711,
+    "en": "section",
+    "ru": "раздел",
+    "tr": "ˈsekʃn",
+    "dr": "one part of something",
+    "ex": "Read the first section."
+  },
+  {
+    "id": 712,
+    "en": "security",
+    "ru": "безопасность",
+    "tr": "sɪˈkjʊərəti",
+    "dr": "protection from danger or crime",
+    "ex": "Airport security is strict."
+  },
+  {
+    "id": 713,
+    "en": "seed",
+    "ru": "семя",
+    "tr": "siːd",
+    "dr": "the small part of a plant that grows into a new plant",
+    "ex": "Plant the seeds in spring."
+  },
+  {
+    "id": 714,
+    "en": "seem",
+    "ru": "казаться",
+    "tr": "siːm",
+    "dr": "to appear to be something",
+    "ex": "She seems happy today."
+  },
+  {
+    "id": 715,
+    "en": "seldom",
+    "ru": "редко",
+    "tr": "ˈseldəm",
+    "dr": "not often",
+    "ex": "He seldom goes out."
+  },
+  {
+    "id": 716,
+    "en": "select",
+    "ru": "выбирать",
+    "tr": "sɪˈlekt",
+    "dr": "to choose something",
+    "ex": "Select a file from the list."
+  },
+  {
+    "id": 717,
+    "en": "selection",
+    "ru": "выбор",
+    "tr": "sɪˈlekʃn",
+    "dr": "a group of things chosen",
+    "ex": "The shop has a good selection of books."
+  },
+  {
+    "id": 718,
+    "en": "sense",
+    "ru": "чувство",
+    "tr": "sens",
+    "dr": "a natural ability, such as sight or hearing",
+    "ex": "She has a good sense of humour."
+  },
+  {
+    "id": 719,
+    "en": "sensible",
+    "ru": "разумный",
+    "tr": "ˈsensəbl",
+    "dr": "having good judgment",
+    "ex": "It is a sensible idea."
+  },
+  {
+    "id": 720,
+    "en": "sentence",
+    "ru": "предложение",
+    "tr": "ˈsentəns",
+    "dr": "a group of words that makes complete sense",
+    "ex": "Write a sentence with this word."
+  },
+  {
+    "id": 721,
+    "en": "separate",
+    "ru": "отдельный",
+    "tr": "ˈseprət",
+    "dr": "not joined to something else",
+    "ex": "They sleep in separate rooms."
+  },
+  {
+    "id": 722,
+    "en": "series",
+    "ru": "серия",
+    "tr": "ˈsɪəriːz",
+    "dr": "a number of things in order",
+    "ex": "I watched a TV series."
+  },
+  {
+    "id": 723,
+    "en": "serious",
+    "ru": "серьёзный",
+    "tr": "ˈsɪəriəs",
+    "dr": "not funny; very bad",
+    "ex": "It is a serious problem."
+  },
+  {
+    "id": 724,
+    "en": "servant",
+    "ru": "слуга",
+    "tr": "ˈsɜːvənt",
+    "dr": "a person who works in someone's house",
+    "ex": "The servant opened the door."
+  },
+  {
+    "id": 725,
+    "en": "service",
+    "ru": "обслуживание",
+    "tr": "ˈsɜːvɪs",
+    "dr": "help given to customers",
+    "ex": "The service in the restaurant was slow."
+  },
+  {
+    "id": 726,
+    "en": "session",
+    "ru": "сеанс",
+    "tr": "ˈseʃn",
+    "dr": "a period of time for an activity",
+    "ex": "We had a training session."
+  },
+  {
+    "id": 727,
+    "en": "settle",
+    "ru": "поселиться",
+    "tr": "ˈsetl",
+    "dr": "to make a home somewhere",
+    "ex": "They settled in Canada."
+  },
+  {
+    "id": 728,
+    "en": "severe",
+    "ru": "суровый",
+    "tr": "sɪˈvɪə(r)",
+    "dr": "very serious or strong",
+    "ex": "There was severe damage."
+  },
+  {
+    "id": 729,
+    "en": "shake",
+    "ru": "трясти",
+    "tr": "ʃeɪk",
+    "dr": "to move quickly up and down",
+    "ex": "He shook the bottle."
+  },
+  {
+    "id": 730,
+    "en": "shape",
+    "ru": "форма",
+    "tr": "ʃeɪp",
+    "dr": "the outer form of something",
+    "ex": "The cake was in the shape of a heart."
+  },
+  {
+    "id": 731,
+    "en": "share",
+    "ru": "делиться",
+    "tr": "ʃeə(r)",
+    "dr": "to give part of something to others",
+    "ex": "We share a room."
+  },
+  {
+    "id": 732,
+    "en": "sharp",
+    "ru": "острый",
+    "tr": "ʃɑːp",
+    "dr": "having a very thin edge",
+    "ex": "Be careful with the sharp knife."
+  },
+  {
+    "id": 733,
+    "en": "shave",
+    "ru": "брить",
+    "tr": "ʃeɪv",
+    "dr": "to cut hair from the skin",
+    "ex": "He shaves every morning."
+  },
+  {
+    "id": 734,
+    "en": "shelf",
+    "ru": "полка",
+    "tr": "ʃelf",
+    "dr": "a flat board on a wall for putting things",
+    "ex": "The book is on the top shelf."
+  },
+  {
+    "id": 735,
+    "en": "shine",
+    "ru": "сиять",
+    "tr": "ʃaɪn",
+    "dr": "to give out bright light",
+    "ex": "The sun was shining."
+  },
+  {
+    "id": 736,
+    "en": "shock",
+    "ru": "шок",
+    "tr": "ʃɒk",
+    "dr": "a sudden surprise",
+    "ex": "The news came as a shock."
+  },
+  {
+    "id": 737,
+    "en": "shoot",
+    "ru": "стрелять",
+    "tr": "ʃuːt",
+    "dr": "to fire a gun",
+    "ex": "The hunter shot a rabbit."
+  },
+  {
+    "id": 738,
+    "en": "shout",
+    "ru": "кричать",
+    "tr": "ʃaʊt",
+    "dr": "to speak very loudly",
+    "ex": "Don't shout at me."
+  },
+  {
+    "id": 739,
+    "en": "shut",
+    "ru": "закрывать",
+    "tr": "ʃʌt",
+    "dr": "to close something",
+    "ex": "Please shut the window."
+  },
+  {
+    "id": 740,
+    "en": "sight",
+    "ru": "зрение",
+    "tr": "saɪt",
+    "dr": "the ability to see",
+    "ex": "Her sight is poor."
+  },
+  {
+    "id": 741,
+    "en": "sign",
+    "ru": "знак",
+    "tr": "saɪn",
+    "dr": "a mark or notice with information",
+    "ex": "Follow the road signs."
+  },
+  {
+    "id": 742,
+    "en": "signal",
+    "ru": "сигнал",
+    "tr": "ˈsɪɡnəl",
+    "dr": "a sound or movement that gives information",
+    "ex": "There is no phone signal here."
+  },
+  {
+    "id": 743,
+    "en": "silence",
+    "ru": "тишина",
+    "tr": "ˈsaɪləns",
+    "dr": "a complete lack of sound",
+    "ex": "They sat in silence."
+  },
+  {
+    "id": 744,
+    "en": "silly",
+    "ru": "глупый",
+    "tr": "ˈsɪli",
+    "dr": "not sensible",
+    "ex": "Don't be silly."
+  },
+  {
+    "id": 745,
+    "en": "similar",
+    "ru": "похожий",
+    "tr": "ˈsɪmələ(r)",
+    "dr": "almost the same",
+    "ex": "The two bags are similar."
+  },
+  {
+    "id": 746,
+    "en": "simply",
+    "ru": "просто",
+    "tr": "ˈsɪmpli",
+    "dr": "in an easy way",
+    "ex": "Simply press the button."
+  },
+  {
+    "id": 747,
+    "en": "single",
+    "ru": "единственный",
+    "tr": "ˈsɪŋɡl",
+    "dr": "only one",
+    "ex": "I didn't say a single word."
+  },
+  {
+    "id": 748,
+    "en": "sink",
+    "ru": "тонуть",
+    "tr": "sɪŋk",
+    "dr": "to go down below the surface of water",
+    "ex": "The boat began to sink."
+  },
+  {
+    "id": 749,
+    "en": "site",
+    "ru": "участок",
+    "tr": "saɪt",
+    "dr": "a place where something happens",
+    "ex": "It is a building site."
+  },
+  {
+    "id": 750,
+    "en": "situation",
+    "ru": "ситуация",
+    "tr": "ˌsɪtʃuˈeɪʃn",
+    "dr": "the things happening at a certain time",
+    "ex": "The situation is difficult."
+  },
+  {
+    "id": 751,
+    "en": "skill",
+    "ru": "навык",
+    "tr": "skɪl",
+    "dr": "the ability to do something well",
+    "ex": "Typing is a useful skill."
+  },
+  {
+    "id": 752,
+    "en": "skilled",
+    "ru": "квалифицированный",
+    "tr": "skɪld",
+    "dr": "having the training to do a job well",
+    "ex": "He is a skilled worker."
+  },
+  {
+    "id": 753,
+    "en": "slice",
+    "ru": "ломтик",
+    "tr": "slaɪs",
+    "dr": "a thin piece cut from something",
+    "ex": "I'd like a slice of cake."
+  },
+  {
+    "id": 754,
+    "en": "slide",
+    "ru": "скользить",
+    "tr": "slaɪd",
+    "dr": "to move smoothly over a surface",
+    "ex": "The children slid on the ice."
+  },
+  {
+    "id": 755,
+    "en": "slight",
+    "ru": "небольшой",
+    "tr": "slaɪt",
+    "dr": "small in degree",
+    "ex": "There is a slight problem."
+  },
+  {
+    "id": 756,
+    "en": "slightly",
+    "ru": "слегка",
+    "tr": "ˈslaɪtli",
+    "dr": "a little",
+    "ex": "I feel slightly tired."
+  },
+  {
+    "id": 757,
+    "en": "slip",
+    "ru": "поскользнуться",
+    "tr": "slɪp",
+    "dr": "to slide by accident",
+    "ex": "She slipped on the wet floor."
+  },
+  {
+    "id": 758,
+    "en": "slow",
+    "ru": "медленный",
+    "tr": "sləʊ",
+    "dr": "not fast",
+    "ex": "The service is slow."
+  },
+  {
+    "id": 759,
+    "en": "smooth",
+    "ru": "гладкий",
+    "tr": "smuːð",
+    "dr": "having a flat, even surface",
+    "ex": "The table has a smooth top."
+  },
+  {
+    "id": 760,
+    "en": "snack",
+    "ru": "перекус",
+    "tr": "snæk",
+    "dr": "a small amount of food between meals",
+    "ex": "I had a snack at four."
+  },
+  {
+    "id": 761,
+    "en": "soap",
+    "ru": "мыло",
+    "tr": "səʊp",
+    "dr": "a substance used for washing",
+    "ex": "Wash your hands with soap."
+  },
+  {
+    "id": 762,
+    "en": "social",
+    "ru": "социальный",
+    "tr": "ˈsəʊʃl",
+    "dr": "relating to people and society",
+    "ex": "He has an active social life."
+  },
+  {
+    "id": 763,
+    "en": "society",
+    "ru": "общество",
+    "tr": "səˈsaɪəti",
+    "dr": "people living together in a country",
+    "ex": "Society is changing fast."
+  },
+  {
+    "id": 764,
+    "en": "soil",
+    "ru": "почва",
+    "tr": "sɔɪl",
+    "dr": "the earth in which plants grow",
+    "ex": "The soil is rich and dark."
+  },
+  {
+    "id": 765,
+    "en": "soldier",
+    "ru": "солдат",
+    "tr": "ˈsəʊldʒə(r)",
+    "dr": "a person in an army",
+    "ex": "The soldier stood guard."
+  },
+  {
+    "id": 766,
+    "en": "solid",
+    "ru": "твёрдый",
+    "tr": "ˈsɒlɪd",
+    "dr": "hard and not liquid",
+    "ex": "Ice is solid water."
+  },
+  {
+    "id": 767,
+    "en": "solution",
+    "ru": "решение",
+    "tr": "səˈluːʃn",
+    "dr": "an answer to a problem",
+    "ex": "We found a solution."
+  },
+  {
+    "id": 768,
+    "en": "solve",
+    "ru": "решать",
+    "tr": "sɒlv",
+    "dr": "to find an answer to a problem",
+    "ex": "Can you solve this puzzle?"
+  },
+  {
+    "id": 769,
+    "en": "sort",
+    "ru": "вид",
+    "tr": "sɔːt",
+    "dr": "a type or kind",
+    "ex": "What sort of music do you like?"
+  },
+  {
+    "id": 770,
+    "en": "sour",
+    "ru": "кислый",
+    "tr": "ˈsaʊə(r)",
+    "dr": "having a sharp taste like a lemon",
+    "ex": "The milk tastes sour."
+  },
+  {
+    "id": 771,
+    "en": "source",
+    "ru": "источник",
+    "tr": "sɔːs",
+    "dr": "the place something comes from",
+    "ex": "The river's source is in the mountains."
+  },
+  {
+    "id": 772,
+    "en": "southern",
+    "ru": "южный",
+    "tr": "ˈsʌðən",
+    "dr": "in or from the south",
+    "ex": "She has a southern accent."
+  },
+  {
+    "id": 773,
+    "en": "space",
+    "ru": "пространство",
+    "tr": "speɪs",
+    "dr": "an empty area; the universe",
+    "ex": "There is no space in the car."
+  },
+  {
+    "id": 774,
+    "en": "spare",
+    "ru": "запасной",
+    "tr": "speə(r)",
+    "dr": "extra and not in use",
+    "ex": "I have a spare key."
+  },
+  {
+    "id": 775,
+    "en": "special",
+    "ru": "особенный",
+    "tr": "ˈspeʃl",
+    "dr": "different from usual",
+    "ex": "Today is a special day."
+  },
+  {
+    "id": 776,
+    "en": "species",
+    "ru": "вид",
+    "tr": "ˈspiːʃiːz",
+    "dr": "a group of animals or plants of the same kind",
+    "ex": "Many species are in danger."
+  },
+  {
+    "id": 777,
+    "en": "specific",
+    "ru": "конкретный",
+    "tr": "spəˈsɪfɪk",
+    "dr": "exact and particular",
+    "ex": "Can you be more specific?"
+  },
+  {
+    "id": 778,
+    "en": "speech",
+    "ru": "речь",
+    "tr": "spiːtʃ",
+    "dr": "a talk given to an audience",
+    "ex": "He made a short speech."
+  },
+  {
+    "id": 779,
+    "en": "speed",
+    "ru": "скорость",
+    "tr": "spiːd",
+    "dr": "how fast something moves",
+    "ex": "The car travels at high speed."
+  },
+  {
+    "id": 780,
+    "en": "spell",
+    "ru": "писать по буквам",
+    "tr": "spel",
+    "dr": "to say or write the letters of a word",
+    "ex": "How do you spell your name?"
+  },
+  {
+    "id": 781,
+    "en": "spirit",
+    "ru": "дух",
+    "tr": "ˈspɪrɪt",
+    "dr": "the part of a person that is not the body",
+    "ex": "The team showed great spirit."
+  },
+  {
+    "id": 782,
+    "en": "spoil",
+    "ru": "портить",
+    "tr": "spɔɪl",
+    "dr": "to damage or ruin something",
+    "ex": "Don't spoil the surprise."
+  },
+  {
+    "id": 783,
+    "en": "spoon",
+    "ru": "ложка",
+    "tr": "spuːn",
+    "dr": "a tool for eating liquid food",
+    "ex": "Use a spoon for the soup."
+  },
+  {
+    "id": 784,
+    "en": "spot",
+    "ru": "пятно",
+    "tr": "spɒt",
+    "dr": "a small mark or place",
+    "ex": "There is a spot on your shirt."
+  },
+  {
+    "id": 785,
+    "en": "spread",
+    "ru": "распространять",
+    "tr": "spred",
+    "dr": "to open or move over a wider area",
+    "ex": "The news spread quickly."
+  },
+  {
+    "id": 786,
+    "en": "square",
+    "ru": "площадь",
+    "tr": "skweə(r)",
+    "dr": "a shape with four equal sides; an open area in a town",
+    "ex": "We met in the main square."
+  },
+  {
+    "id": 787,
+    "en": "staff",
+    "ru": "персонал",
+    "tr": "stɑːf",
+    "dr": "the people who work for a company",
+    "ex": "The hotel staff are friendly."
+  },
+  {
+    "id": 788,
+    "en": "stage",
+    "ru": "сцена",
+    "tr": "steɪdʒ",
+    "dr": "the raised area in a theatre",
+    "ex": "The singer walked onto the stage."
+  },
+  {
+    "id": 789,
+    "en": "stair",
+    "ru": "ступенька",
+    "tr": "steə(r)",
+    "dr": "one of the steps in a building",
+    "ex": "He sat on the bottom stair."
+  },
+  {
+    "id": 790,
+    "en": "stamp",
+    "ru": "марка",
+    "tr": "stæmp",
+    "dr": "a small piece of paper stuck on a letter",
+    "ex": "I need a stamp for this postcard."
+  },
+  {
+    "id": 791,
+    "en": "stare",
+    "ru": "пристально смотреть",
+    "tr": "steə(r)",
+    "dr": "to look at something for a long time",
+    "ex": "Don't stare at people."
+  },
+  {
+    "id": 792,
+    "en": "state",
+    "ru": "состояние",
+    "tr": "steɪt",
+    "dr": "the condition of something",
+    "ex": "The house is in a bad state."
+  },
+  {
+    "id": 793,
+    "en": "statement",
+    "ru": "заявление",
+    "tr": "ˈsteɪtmənt",
+    "dr": "something that you say or write officially",
+    "ex": "He made a short statement."
+  },
+  {
+    "id": 794,
+    "en": "steady",
+    "ru": "устойчивый",
+    "tr": "ˈstedi",
+    "dr": "firm and not shaking",
+    "ex": "Hold the ladder steady."
+  },
+  {
+    "id": 795,
+    "en": "steal",
+    "ru": "красть",
+    "tr": "stiːl",
+    "dr": "to take something that is not yours",
+    "ex": "Someone stole my bike."
+  },
+  {
+    "id": 796,
+    "en": "steam",
+    "ru": "пар",
+    "tr": "stiːm",
+    "dr": "the gas that water becomes when it boils",
+    "ex": "Steam rose from the pot."
+  },
+  {
+    "id": 797,
+    "en": "steel",
+    "ru": "сталь",
+    "tr": "stiːl",
+    "dr": "a strong metal made from iron",
+    "ex": "The bridge is made of steel."
+  },
+  {
+    "id": 798,
+    "en": "steep",
+    "ru": "крутой",
+    "tr": "stiːp",
+    "dr": "going up or down at a sharp angle",
+    "ex": "The hill is very steep."
+  },
+  {
+    "id": 799,
+    "en": "step",
+    "ru": "шаг",
+    "tr": "step",
+    "dr": "a movement of your foot",
+    "ex": "Take a step forward."
+  },
+  {
+    "id": 800,
+    "en": "stick",
+    "ru": "палка",
+    "tr": "stɪk",
+    "dr": "a thin piece of wood",
+    "ex": "The dog chased the stick."
+  },
+  {
+    "id": 801,
+    "en": "sticky",
+    "ru": "липкий",
+    "tr": "ˈstɪki",
+    "dr": "able to stick to things",
+    "ex": "My hands are sticky."
+  },
+  {
+    "id": 802,
+    "en": "stiff",
+    "ru": "жёсткий",
+    "tr": "stɪf",
+    "dr": "hard to bend or move",
+    "ex": "My neck is stiff."
+  },
+  {
+    "id": 803,
+    "en": "still",
+    "ru": "неподвижный",
+    "tr": "stɪl",
+    "dr": "not moving",
+    "ex": "Stand still."
+  },
+  {
+    "id": 804,
+    "en": "stir",
+    "ru": "помешивать",
+    "tr": "stɜː(r)",
+    "dr": "to mix with a spoon",
+    "ex": "Stir the soup slowly."
+  },
+  {
+    "id": 805,
+    "en": "stomach",
+    "ru": "живот",
+    "tr": "ˈstʌmək",
+    "dr": "the part of the body where food goes",
+    "ex": "I have a pain in my stomach."
+  },
+  {
+    "id": 806,
+    "en": "stone",
+    "ru": "камень",
+    "tr": "stəʊn",
+    "dr": "a small piece of rock",
+    "ex": "He threw a stone into the water."
+  },
+  {
+    "id": 807,
+    "en": "store",
+    "ru": "хранить",
+    "tr": "stɔː(r)",
+    "dr": "to keep something for later",
+    "ex": "Store the milk in the fridge."
+  },
+  {
+    "id": 808,
+    "en": "storm",
+    "ru": "буря",
+    "tr": "stɔːm",
+    "dr": "very bad weather with wind and rain",
+    "ex": "A storm is coming."
+  },
+  {
+    "id": 809,
+    "en": "straight",
+    "ru": "прямой",
+    "tr": "streɪt",
+    "dr": "not bending or curving",
+    "ex": "Draw a straight line."
+  },
+  {
+    "id": 810,
+    "en": "strange",
+    "ru": "странный",
+    "tr": "streɪndʒ",
+    "dr": "unusual or unexpected",
+    "ex": "I heard a strange noise."
+  },
+  {
+    "id": 811,
+    "en": "stranger",
+    "ru": "незнакомец",
+    "tr": "ˈstreɪndʒə(r)",
+    "dr": "a person you do not know",
+    "ex": "Don't talk to strangers."
+  },
+  {
+    "id": 812,
+    "en": "stream",
+    "ru": "ручей",
+    "tr": "striːm",
+    "dr": "a small narrow river",
+    "ex": "A stream runs through the forest."
+  },
+  {
+    "id": 813,
+    "en": "strength",
+    "ru": "сила",
+    "tr": "streŋθ",
+    "dr": "the quality of being physically strong",
+    "ex": "He lifted it with great strength."
+  },
+  {
+    "id": 814,
+    "en": "stress",
+    "ru": "стресс",
+    "tr": "stres",
+    "dr": "a feeling of worry",
+    "ex": "Too much stress is bad for you."
+  },
+  {
+    "id": 815,
+    "en": "stretch",
+    "ru": "растягивать",
+    "tr": "stretʃ",
+    "dr": "to make something longer or wider",
+    "ex": "She stretched her arms."
+  },
+  {
+    "id": 816,
+    "en": "strict",
+    "ru": "строгий",
+    "tr": "strɪkt",
+    "dr": "demanding that rules be obeyed",
+    "ex": "Our teacher is very strict."
+  },
+  {
+    "id": 817,
+    "en": "strike",
+    "ru": "забастовка",
+    "tr": "straɪk",
+    "dr": "a refusal to work as a protest",
+    "ex": "The workers are on strike."
+  },
+  {
+    "id": 818,
+    "en": "string",
+    "ru": "верёвка",
+    "tr": "strɪŋ",
+    "dr": "a thin rope",
+    "ex": "Tie it with string."
+  },
+  {
+    "id": 819,
+    "en": "strip",
+    "ru": "полоса",
+    "tr": "strɪp",
+    "dr": "a long narrow piece",
+    "ex": "Cut the paper into strips."
+  },
+  {
+    "id": 820,
+    "en": "stripe",
+    "ru": "полоска",
+    "tr": "straɪp",
+    "dr": "a long line of colour",
+    "ex": "The shirt has blue stripes."
+  },
+  {
+    "id": 821,
+    "en": "structure",
+    "ru": "структура",
+    "tr": "ˈstrʌktʃə(r)",
+    "dr": "the way parts are arranged",
+    "ex": "The structure of the essay is clear."
+  },
+  {
+    "id": 822,
+    "en": "struggle",
+    "ru": "бороться",
+    "tr": "ˈstrʌɡl",
+    "dr": "to try very hard to do something",
+    "ex": "She struggled to open the door."
+  },
+  {
+    "id": 823,
+    "en": "studio",
+    "ru": "студия",
+    "tr": "ˈstjuːdiəʊ",
+    "dr": "a room where artists or musicians work",
+    "ex": "The band recorded in a studio."
+  },
+  {
+    "id": 824,
+    "en": "style",
+    "ru": "стиль",
+    "tr": "staɪl",
+    "dr": "a way of doing or making something",
+    "ex": "I like your style."
+  },
+  {
+    "id": 825,
+    "en": "subject",
+    "ru": "предмет",
+    "tr": "ˈsʌbdʒɪkt",
+    "dr": "a topic or school lesson",
+    "ex": "History is my favourite subject."
+  },
+  {
+    "id": 826,
+    "en": "succeed",
+    "ru": "преуспевать",
+    "tr": "səkˈsiːd",
+    "dr": "to achieve what you wanted",
+    "ex": "She succeeded in passing the exam."
+  },
+  {
+    "id": 827,
+    "en": "success",
+    "ru": "успех",
+    "tr": "səkˈses",
+    "dr": "the achievement of a goal",
+    "ex": "The party was a great success."
+  },
+  {
+    "id": 828,
+    "en": "successful",
+    "ru": "успешный",
+    "tr": "səkˈsesfl",
+    "dr": "having achieved what you wanted",
+    "ex": "He is a successful writer."
+  },
+  {
+    "id": 829,
+    "en": "sudden",
+    "ru": "внезапный",
+    "tr": "ˈsʌdn",
+    "dr": "happening quickly and unexpectedly",
+    "ex": "There was a sudden noise."
+  },
+  {
+    "id": 830,
+    "en": "suddenly",
+    "ru": "внезапно",
+    "tr": "ˈsʌdənli",
+    "dr": "quickly and unexpectedly",
+    "ex": "Suddenly the lights went out."
+  },
+  {
+    "id": 831,
+    "en": "suffer",
+    "ru": "страдать",
+    "tr": "ˈsʌfə(r)",
+    "dr": "to feel pain or sadness",
+    "ex": "He suffers from headaches."
+  },
+  {
+    "id": 832,
+    "en": "suggest",
+    "ru": "предлагать",
+    "tr": "səˈdʒest",
+    "dr": "to offer an idea",
+    "ex": "I suggest we go home."
+  },
+  {
+    "id": 833,
+    "en": "suggestion",
+    "ru": "предложение",
+    "tr": "səˈdʒestʃən",
+    "dr": "an idea you offer",
+    "ex": "Do you have any suggestions?"
+  },
+  {
+    "id": 834,
+    "en": "suit",
+    "ru": "костюм",
+    "tr": "suːt",
+    "dr": "a set of matching jacket and trousers",
+    "ex": "He wore a dark suit."
+  },
+  {
+    "id": 835,
+    "en": "suitable",
+    "ru": "подходящий",
+    "tr": "ˈsuːtəbl",
+    "dr": "right for a purpose",
+    "ex": "This film is suitable for children."
+  },
+  {
+    "id": 836,
+    "en": "sum",
+    "ru": "сумма",
+    "tr": "sʌm",
+    "dr": "an amount of money",
+    "ex": "He paid a large sum."
+  },
+  {
+    "id": 837,
+    "en": "supply",
+    "ru": "поставлять",
+    "tr": "səˈplaɪ",
+    "dr": "to give or provide something",
+    "ex": "The farm supplies milk to shops."
+  },
+  {
+    "id": 838,
+    "en": "support",
+    "ru": "поддерживать",
+    "tr": "səˈpɔːt",
+    "dr": "to help someone or something",
+    "ex": "My family supports me."
+  },
+  {
+    "id": 839,
+    "en": "suppose",
+    "ru": "полагать",
+    "tr": "səˈpəʊz",
+    "dr": "to think something is probably true",
+    "ex": "I suppose you are right."
+  },
+  {
+    "id": 840,
+    "en": "sure",
+    "ru": "уверенный",
+    "tr": "ʃɔː(r)",
+    "dr": "certain",
+    "ex": "I'm sure he will come."
+  },
+  {
+    "id": 841,
+    "en": "surface",
+    "ru": "поверхность",
+    "tr": "ˈsɜːfɪs",
+    "dr": "the outside part of something",
+    "ex": "The table has a smooth surface."
+  },
+  {
+    "id": 842,
+    "en": "surprise",
+    "ru": "сюрприз",
+    "tr": "səˈpraɪz",
+    "dr": "something unexpected",
+    "ex": "The party was a surprise."
+  },
+  {
+    "id": 843,
+    "en": "surprised",
+    "ru": "удивлённый",
+    "tr": "səˈpraɪzd",
+    "dr": "feeling that something is unexpected",
+    "ex": "I was surprised by the news."
+  },
+  {
+    "id": 844,
+    "en": "surprising",
+    "ru": "удивительный",
+    "tr": "səˈpraɪzɪŋ",
+    "dr": "unexpected",
+    "ex": "It was surprising to see him."
+  },
+  {
+    "id": 845,
+    "en": "surround",
+    "ru": "окружать",
+    "tr": "səˈraʊnd",
+    "dr": "to be all around something",
+    "ex": "Trees surround the house."
+  },
+  {
+    "id": 846,
+    "en": "survey",
+    "ru": "опрос",
+    "tr": "ˈsɜːveɪ",
+    "dr": "a set of questions asked to many people",
+    "ex": "They did a survey about food."
+  },
+  {
+    "id": 847,
+    "en": "survive",
+    "ru": "выживать",
+    "tr": "səˈvaɪv",
+    "dr": "to stay alive",
+    "ex": "Few people survived the crash."
+  },
+  {
+    "id": 848,
+    "en": "suspect",
+    "ru": "подозревать",
+    "tr": "səˈspekt",
+    "dr": "to think someone may have done something wrong",
+    "ex": "They suspect him of lying."
+  },
+  {
+    "id": 849,
+    "en": "swallow",
+    "ru": "глотать",
+    "tr": "ˈswɒləʊ",
+    "dr": "to move food down the throat",
+    "ex": "Swallow the pill with water."
+  },
+  {
+    "id": 850,
+    "en": "swear",
+    "ru": "клясться",
+    "tr": "sweə(r)",
+    "dr": "to promise very seriously",
+    "ex": "I swear I'll be there."
+  },
+  {
+    "id": 851,
+    "en": "sweep",
+    "ru": "подметать",
+    "tr": "swiːp",
+    "dr": "to clean with a brush",
+    "ex": "Sweep the floor."
+  },
+  {
+    "id": 852,
+    "en": "swing",
+    "ru": "качели",
+    "tr": "swɪŋ",
+    "dr": "a seat that moves backwards and forwards",
+    "ex": "The child played on the swing."
+  },
+  {
+    "id": 853,
+    "en": "switch",
+    "ru": "выключатель",
+    "tr": "swɪtʃ",
+    "dr": "a button that turns something on or off",
+    "ex": "Press the light switch."
+  },
+  {
+    "id": 854,
+    "en": "symbol",
+    "ru": "символ",
+    "tr": "ˈsɪmbl",
+    "dr": "a sign that represents something",
+    "ex": "The dove is a symbol of peace."
+  },
+  {
+    "id": 855,
+    "en": "system",
+    "ru": "система",
+    "tr": "ˈsɪstəm",
+    "dr": "a set of ideas or parts that work together",
+    "ex": "The school system is good."
+  },
+  {
+    "id": 856,
+    "en": "tail",
+    "ru": "хвост",
+    "tr": "teɪl",
+    "dr": "the part at the back of an animal",
+    "ex": "The dog wagged its tail."
+  },
+  {
+    "id": 857,
+    "en": "talent",
+    "ru": "талант",
+    "tr": "ˈtælənt",
+    "dr": "a natural ability to do something well",
+    "ex": "She has a talent for music."
+  },
+  {
+    "id": 858,
+    "en": "target",
+    "ru": "цель",
+    "tr": "ˈtɑːɡɪt",
+    "dr": "something you aim at",
+    "ex": "We missed the sales target."
+  },
+  {
+    "id": 859,
+    "en": "task",
+    "ru": "задача",
+    "tr": "tɑːsk",
+    "dr": "a piece of work to be done",
+    "ex": "Cleaning is my task today."
+  },
+  {
+    "id": 860,
+    "en": "taste",
+    "ru": "вкус",
+    "tr": "teɪst",
+    "dr": "the flavour of food",
+    "ex": "I like the taste of lemon."
+  },
+  {
+    "id": 861,
+    "en": "tax",
+    "ru": "налог",
+    "tr": "tæks",
+    "dr": "money paid to the government",
+    "ex": "We pay tax on our income."
+  },
+  {
+    "id": 862,
+    "en": "tear",
+    "ru": "рвать",
+    "tr": "teə(r)",
+    "dr": "to pull something apart",
+    "ex": "Don't tear the paper."
+  },
+  {
+    "id": 863,
+    "en": "technical",
+    "ru": "технический",
+    "tr": "ˈteknɪkl",
+    "dr": "relating to machines or science",
+    "ex": "He has technical skills."
+  },
+  {
+    "id": 864,
+    "en": "technique",
+    "ru": "техника",
+    "tr": "tekˈniːk",
+    "dr": "a special way of doing something",
+    "ex": "She learned a new painting technique."
+  },
+  {
+    "id": 865,
+    "en": "technology",
+    "ru": "технология",
+    "tr": "tekˈnɒlədʒi",
+    "dr": "science used for practical purposes",
+    "ex": "Technology changes our lives."
+  },
+  {
+    "id": 866,
+    "en": "teenager",
+    "ru": "подросток",
+    "tr": "ˈtiːneɪdʒə(r)",
+    "dr": "a person between 13 and 19 years old",
+    "ex": "My brother is a teenager."
+  },
+  {
+    "id": 867,
+    "en": "temperature",
+    "ru": "температура",
+    "tr": "ˈtemprətʃə(r)",
+    "dr": "how hot or cold something is",
+    "ex": "The temperature fell at night."
+  },
+  {
+    "id": 868,
+    "en": "temporary",
+    "ru": "временный",
+    "tr": "ˈtemprəri",
+    "dr": "lasting for a short time",
+    "ex": "He has a temporary job."
+  },
+  {
+    "id": 869,
+    "en": "tend",
+    "ru": "иметь склонность",
+    "tr": "tend",
+    "dr": "to usually do something",
+    "ex": "I tend to wake up early."
+  },
+  {
+    "id": 870,
+    "en": "term",
+    "ru": "семестр",
+    "tr": "tɜːm",
+    "dr": "a period of time in a school year",
+    "ex": "The summer term starts in April."
+  },
+  {
+    "id": 871,
+    "en": "terrible",
+    "ru": "ужасный",
+    "tr": "ˈterəbl",
+    "dr": "very bad",
+    "ex": "We had a terrible journey."
+  },
+  {
+    "id": 872,
+    "en": "theatre",
+    "ru": "театр",
+    "tr": "ˈθɪətə(r)",
+    "dr": "a building where plays are performed",
+    "ex": "We went to the theatre."
+  },
+  {
+    "id": 873,
+    "en": "theme",
+    "ru": "тема",
+    "tr": "θiːm",
+    "dr": "the main subject of something",
+    "ex": "The theme of the party is the sea."
+  },
+  {
+    "id": 874,
+    "en": "therefore",
+    "ru": "поэтому",
+    "tr": "ˈðeəfɔː(r)",
+    "dr": "for that reason",
+    "ex": "He was ill and therefore stayed home."
+  },
+  {
+    "id": 875,
+    "en": "thick",
+    "ru": "толстый",
+    "tr": "θɪk",
+    "dr": "large from one side to the other",
+    "ex": "The wall is thick."
+  },
+  {
+    "id": 876,
+    "en": "thief",
+    "ru": "вор",
+    "tr": "θiːf",
+    "dr": "a person who steals",
+    "ex": "The thief ran away."
+  },
+  {
+    "id": 877,
+    "en": "thin",
+    "ru": "тонкий",
+    "tr": "θɪn",
+    "dr": "not thick or fat",
+    "ex": "She is tall and thin."
+  },
+  {
+    "id": 878,
+    "en": "thought",
+    "ru": "мысль",
+    "tr": "θɔːt",
+    "dr": "an idea in your mind",
+    "ex": "I had a sudden thought."
+  },
+  {
+    "id": 879,
+    "en": "threat",
+    "ru": "угроза",
+    "tr": "θret",
+    "dr": "a statement that you will hurt someone",
+    "ex": "The police received a threat."
+  },
+  {
+    "id": 880,
+    "en": "threaten",
+    "ru": "угрожать",
+    "tr": "ˈθretn",
+    "dr": "to say you will hurt someone",
+    "ex": "He threatened to call the police."
+  },
+  {
+    "id": 881,
+    "en": "thrill",
+    "ru": "трепет",
+    "tr": "θrɪl",
+    "dr": "a feeling of excitement",
+    "ex": "The ride gave me a thrill."
+  },
+  {
+    "id": 882,
+    "en": "throat",
+    "ru": "горло",
+    "tr": "θrəʊt",
+    "dr": "the back part of the mouth",
+    "ex": "I have a sore throat."
+  },
+  {
+    "id": 883,
+    "en": "throw",
+    "ru": "бросать",
+    "tr": "θrəʊ",
+    "dr": "to send something through the air",
+    "ex": "Throw the ball to me."
+  },
+  {
+    "id": 884,
+    "en": "tidy",
+    "ru": "аккуратный",
+    "tr": "ˈtaɪdi",
+    "dr": "neat and in order",
+    "ex": "Keep your room tidy."
+  },
+  {
+    "id": 885,
+    "en": "tight",
+    "ru": "тугой",
+    "tr": "taɪt",
+    "dr": "fitting very closely",
+    "ex": "These shoes are too tight."
+  },
+  {
+    "id": 886,
+    "en": "tiny",
+    "ru": "крошечный",
+    "tr": "ˈtaɪni",
+    "dr": "very small",
+    "ex": "She lives in a tiny flat."
+  },
+  {
+    "id": 887,
+    "en": "tip",
+    "ru": "чаевые",
+    "tr": "tɪp",
+    "dr": "a small extra payment for a service",
+    "ex": "I left a tip for the waiter."
+  },
+  {
+    "id": 888,
+    "en": "tire",
+    "ru": "уставать",
+    "tr": "ˈtaɪə(r)",
+    "dr": "to become weak and need rest",
+    "ex": "Long walks tire me."
+  },
+  {
+    "id": 889,
+    "en": "tired",
+    "ru": "усталый",
+    "tr": "ˈtaɪəd",
+    "dr": "needing rest or sleep",
+    "ex": "I am very tired."
+  },
+  {
+    "id": 890,
+    "en": "title",
+    "ru": "название",
+    "tr": "ˈtaɪtl",
+    "dr": "the name of a book or film",
+    "ex": "What is the title of the song?"
+  },
+  {
+    "id": 891,
+    "en": "tool",
+    "ru": "инструмент",
+    "tr": "tuːl",
+    "dr": "a device used to do a job",
+    "ex": "He keeps his tools in a box."
+  },
+  {
+    "id": 892,
+    "en": "topic",
+    "ru": "тема",
+    "tr": "ˈtɒpɪk",
+    "dr": "a subject to talk or write about",
+    "ex": "Choose a topic for your essay."
+  },
+  {
+    "id": 893,
+    "en": "total",
+    "ru": "общий",
+    "tr": "ˈtəʊtl",
+    "dr": "the whole amount",
+    "ex": "The total cost is fifty euros."
+  },
+  {
+    "id": 894,
+    "en": "touch",
+    "ru": "трогать",
+    "tr": "tʌtʃ",
+    "dr": "to put your hand on something",
+    "ex": "Don't touch the wet paint."
+  },
+  {
+    "id": 895,
+    "en": "tough",
+    "ru": "жёсткий",
+    "tr": "tʌf",
+    "dr": "strong or difficult",
+    "ex": "It was a tough exam."
+  },
+  {
+    "id": 896,
+    "en": "tour",
+    "ru": "экскурсия",
+    "tr": "tʊə(r)",
+    "dr": "a journey to visit places",
+    "ex": "We took a tour of the city."
+  },
+  {
+    "id": 897,
+    "en": "tourist",
+    "ru": "турист",
+    "tr": "ˈtʊərɪst",
+    "dr": "a person who visits a place for fun",
+    "ex": "Many tourists visit Milan."
+  },
+  {
+    "id": 898,
+    "en": "towards",
+    "ru": "к",
+    "tr": "təˈwɔːdz",
+    "dr": "in the direction of",
+    "ex": "She walked towards the door."
+  },
+  {
+    "id": 899,
+    "en": "tower",
+    "ru": "башня",
+    "tr": "ˈtaʊə(r)",
+    "dr": "a tall narrow building",
+    "ex": "We climbed the tower."
+  },
+  {
+    "id": 900,
+    "en": "trade",
+    "ru": "торговля",
+    "tr": "treɪd",
+    "dr": "the buying and selling of goods",
+    "ex": "Trade between countries is growing."
+  },
+  {
+    "id": 901,
+    "en": "tradition",
+    "ru": "традиция",
+    "tr": "trəˈdɪʃn",
+    "dr": "a custom passed down over time",
+    "ex": "It is a family tradition."
+  },
+  {
+    "id": 902,
+    "en": "traditional",
+    "ru": "традиционный",
+    "tr": "trəˈdɪʃənl",
+    "dr": "following old customs",
+    "ex": "We ate traditional food."
+  },
+  {
+    "id": 903,
+    "en": "traffic",
+    "ru": "движение",
+    "tr": "ˈtræfɪk",
+    "dr": "cars on the road",
+    "ex": "The traffic was terrible."
+  },
+  {
+    "id": 904,
+    "en": "trainer",
+    "ru": "тренер",
+    "tr": "ˈtreɪnə(r)",
+    "dr": "a person who teaches sport skills",
+    "ex": "My trainer is very strict."
+  },
+  {
+    "id": 905,
+    "en": "training",
+    "ru": "обучение",
+    "tr": "ˈtreɪnɪŋ",
+    "dr": "the process of learning a skill",
+    "ex": "She is in training for the race."
+  },
+  {
+    "id": 906,
+    "en": "transport",
+    "ru": "транспорт",
+    "tr": "ˈtrænspɔːt",
+    "dr": "a way of travelling or carrying goods",
+    "ex": "Public transport is cheap here."
+  },
+  {
+    "id": 907,
+    "en": "trap",
+    "ru": "ловушка",
+    "tr": "træp",
+    "dr": "a device for catching animals",
+    "ex": "The mouse was caught in a trap."
+  },
+  {
+    "id": 908,
+    "en": "trash",
+    "ru": "мусор",
+    "tr": "træʃ",
+    "dr": "things you throw away",
+    "ex": "Put the trash outside."
+  },
+  {
+    "id": 909,
+    "en": "treat",
+    "ru": "обращаться",
+    "tr": "triːt",
+    "dr": "to behave towards someone in a certain way",
+    "ex": "He treats everyone kindly."
+  },
+  {
+    "id": 910,
+    "en": "treatment",
+    "ru": "лечение",
+    "tr": "ˈtriːtmənt",
+    "dr": "medical care for an illness",
+    "ex": "She is having treatment for her back."
+  },
+  {
+    "id": 911,
+    "en": "trend",
+    "ru": "тенденция",
+    "tr": "trend",
+    "dr": "a general change or fashion",
+    "ex": "It is a new fashion trend."
+  },
+  {
+    "id": 912,
+    "en": "trial",
+    "ru": "испытание",
+    "tr": "ˈtraɪəl",
+    "dr": "a test of something new",
+    "ex": "We took the car for a trial."
+  },
+  {
+    "id": 913,
+    "en": "trick",
+    "ru": "трюк",
+    "tr": "trɪk",
+    "dr": "something done to deceive or amuse",
+    "ex": "The magician did a trick."
+  },
+  {
+    "id": 914,
+    "en": "trip",
+    "ru": "поездка",
+    "tr": "trɪp",
+    "dr": "a journey to a place",
+    "ex": "We went on a trip to the mountains."
+  },
+  {
+    "id": 915,
+    "en": "trouble",
+    "ru": "неприятности",
+    "tr": "ˈtrʌbl",
+    "dr": "problems or difficulties",
+    "ex": "He is in trouble with the police."
+  },
+  {
+    "id": 916,
+    "en": "truck",
+    "ru": "грузовик",
+    "tr": "trʌk",
+    "dr": "a large vehicle for goods",
+    "ex": "The truck was full of fruit."
+  },
+  {
+    "id": 917,
+    "en": "trust",
+    "ru": "доверять",
+    "tr": "trʌst",
+    "dr": "to believe someone is honest",
+    "ex": "I trust my friends."
+  },
+  {
+    "id": 918,
+    "en": "truth",
+    "ru": "правда",
+    "tr": "truːθ",
+    "dr": "what is true",
+    "ex": "Tell me the truth."
+  },
+  {
+    "id": 919,
+    "en": "tune",
+    "ru": "мелодия",
+    "tr": "tjuːn",
+    "dr": "a series of musical notes",
+    "ex": "I can't remember the tune."
+  },
+  {
+    "id": 920,
+    "en": "tunnel",
+    "ru": "туннель",
+    "tr": "ˈtʌnl",
+    "dr": "a passage under the ground",
+    "ex": "The train went through a tunnel."
+  },
+  {
+    "id": 921,
+    "en": "turn",
+    "ru": "поворачивать",
+    "tr": "tɜːn",
+    "dr": "to move in a new direction",
+    "ex": "Turn left at the corner."
+  },
+  {
+    "id": 922,
+    "en": "twin",
+    "ru": "близнец",
+    "tr": "twɪn",
+    "dr": "one of two children born at the same time",
+    "ex": "She has a twin sister."
+  },
+  {
+    "id": 923,
+    "en": "type",
+    "ru": "тип",
+    "tr": "taɪp",
+    "dr": "a kind of thing",
+    "ex": "What type of music do you like?"
+  },
+  {
+    "id": 924,
+    "en": "typical",
+    "ru": "типичный",
+    "tr": "ˈtɪpɪkl",
+    "dr": "having the usual features",
+    "ex": "It was a typical Monday."
+  },
+  {
+    "id": 925,
+    "en": "ugly",
+    "ru": "уродливый",
+    "tr": "ˈʌɡli",
+    "dr": "not nice to look at",
+    "ex": "The building is ugly."
+  },
+  {
+    "id": 926,
+    "en": "unable",
+    "ru": "неспособный",
+    "tr": "ʌnˈeɪbl",
+    "dr": "not able to do something",
+    "ex": "He was unable to come."
+  },
+  {
+    "id": 927,
+    "en": "unfair",
+    "ru": "несправедливый",
+    "tr": "ʌnˈfeə(r)",
+    "dr": "not treating people equally",
+    "ex": "It is unfair to blame him."
+  },
+  {
+    "id": 928,
+    "en": "unfortunately",
+    "ru": "к сожалению",
+    "tr": "ʌnˈfɔːtʃənətli",
+    "dr": "used to say something is sad or unlucky",
+    "ex": "Unfortunately, we missed the train."
+  },
+  {
+    "id": 929,
+    "en": "unhappy",
+    "ru": "несчастный",
+    "tr": "ʌnˈhæpi",
+    "dr": "not happy",
+    "ex": "She looked unhappy."
+  },
+  {
+    "id": 930,
+    "en": "uniform",
+    "ru": "форма",
+    "tr": "ˈjuːnɪfɔːm",
+    "dr": "special clothes worn by a group",
+    "ex": "Pupils wear a school uniform."
+  },
+  {
+    "id": 931,
+    "en": "union",
+    "ru": "союз",
+    "tr": "ˈjuːniən",
+    "dr": "a group of people or countries joined together",
+    "ex": "The workers joined the union."
+  },
+  {
+    "id": 932,
+    "en": "unit",
+    "ru": "единица",
+    "tr": "ˈjuːnɪt",
+    "dr": "a single thing that is part of a whole",
+    "ex": "The book has ten units."
+  },
+  {
+    "id": 933,
+    "en": "unknown",
+    "ru": "неизвестный",
+    "tr": "ʌnˈnəʊn",
+    "dr": "not known",
+    "ex": "The cause is unknown."
+  },
+  {
+    "id": 934,
+    "en": "unless",
+    "ru": "если не",
+    "tr": "ənˈles",
+    "dr": "if not",
+    "ex": "Don't go unless you want to."
+  },
+  {
+    "id": 935,
+    "en": "unlikely",
+    "ru": "маловероятный",
+    "tr": "ʌnˈlaɪkli",
+    "dr": "not probable",
+    "ex": "It is unlikely to rain."
+  },
+  {
+    "id": 936,
+    "en": "upper",
+    "ru": "верхний",
+    "tr": "ˈʌpə(r)",
+    "dr": "higher than something else",
+    "ex": "The upper floor has two bedrooms."
+  },
+  {
+    "id": 937,
+    "en": "upset",
+    "ru": "расстроенный",
+    "tr": "ʌpˈset",
+    "dr": "unhappy or worried",
+    "ex": "She was upset by the news."
+  },
+  {
+    "id": 938,
+    "en": "urgent",
+    "ru": "срочный",
+    "tr": "ˈɜːdʒənt",
+    "dr": "needing action immediately",
+    "ex": "I have an urgent message."
+  },
+  {
+    "id": 939,
+    "en": "useful",
+    "ru": "полезный",
+    "tr": "ˈjuːsfl",
+    "dr": "helpful",
+    "ex": "This is a useful tool."
+  },
+  {
+    "id": 940,
+    "en": "usual",
+    "ru": "обычный",
+    "tr": "ˈjuːʒuəl",
+    "dr": "happening most of the time",
+    "ex": "He came at the usual time."
+  },
+  {
+    "id": 941,
+    "en": "valley",
+    "ru": "долина",
+    "tr": "ˈvæli",
+    "dr": "low land between hills",
+    "ex": "The village is in a green valley."
+  },
+  {
+    "id": 942,
+    "en": "valuable",
+    "ru": "ценный",
+    "tr": "ˈvæljuəbl",
+    "dr": "worth a lot of money",
+    "ex": "The painting is very valuable."
+  },
+  {
+    "id": 943,
+    "en": "value",
+    "ru": "ценность",
+    "tr": "ˈvæljuː",
+    "dr": "how much something is worth",
+    "ex": "The value of the house has risen."
+  },
+  {
+    "id": 944,
+    "en": "variety",
+    "ru": "разнообразие",
+    "tr": "vəˈraɪəti",
+    "dr": "many different kinds",
+    "ex": "The menu offers a variety of dishes."
+  },
+  {
+    "id": 945,
+    "en": "various",
+    "ru": "различные",
+    "tr": "ˈveəriəs",
+    "dr": "several different",
+    "ex": "There are various ways to do it."
+  },
+  {
+    "id": 946,
+    "en": "vegetable",
+    "ru": "овощ",
+    "tr": "ˈvedʒtəbl",
+    "dr": "a plant you eat, such as a carrot",
+    "ex": "Eat more vegetables."
+  },
+  {
+    "id": 947,
+    "en": "vehicle",
+    "ru": "транспортное средство",
+    "tr": "ˈviːəkl",
+    "dr": "a machine for carrying people or goods",
+    "ex": "Cars and buses are vehicles."
+  },
+  {
+    "id": 948,
+    "en": "version",
+    "ru": "версия",
+    "tr": "ˈvɜːʃn",
+    "dr": "a different form of something",
+    "ex": "I read the English version."
+  },
+  {
+    "id": 949,
+    "en": "victim",
+    "ru": "жертва",
+    "tr": "ˈvɪktɪm",
+    "dr": "a person who is hurt or killed",
+    "ex": "The victim was taken to hospital."
+  },
+  {
+    "id": 950,
+    "en": "victory",
+    "ru": "победа",
+    "tr": "ˈvɪktəri",
+    "dr": "success in a game or fight",
+    "ex": "The team celebrated their victory."
+  },
+  {
+    "id": 951,
+    "en": "view",
+    "ru": "вид",
+    "tr": "vjuː",
+    "dr": "what you can see from a place",
+    "ex": "The room has a sea view."
+  },
+  {
+    "id": 952,
+    "en": "village",
+    "ru": "деревня",
+    "tr": "ˈvɪlɪdʒ",
+    "dr": "a very small town in the countryside",
+    "ex": "They live in a small village."
+  },
+  {
+    "id": 953,
+    "en": "violence",
+    "ru": "насилие",
+    "tr": "ˈvaɪələns",
+    "dr": "actions that hurt people",
+    "ex": "The film has too much violence."
+  },
+  {
+    "id": 954,
+    "en": "violent",
+    "ru": "жестокий",
+    "tr": "ˈvaɪələnt",
+    "dr": "using force to hurt people",
+    "ex": "He is a violent man."
+  },
+  {
+    "id": 955,
+    "en": "virus",
+    "ru": "вирус",
+    "tr": "ˈvaɪrəs",
+    "dr": "a tiny living thing that causes disease",
+    "ex": "The virus spreads quickly."
+  },
+  {
+    "id": 956,
+    "en": "visible",
+    "ru": "видимый",
+    "tr": "ˈvɪzəbl",
+    "dr": "able to be seen",
+    "ex": "The stars are visible tonight."
+  },
+  {
+    "id": 957,
+    "en": "vision",
+    "ru": "зрение",
+    "tr": "ˈvɪʒn",
+    "dr": "the ability to see",
+    "ex": "She has poor vision."
+  },
+  {
+    "id": 958,
+    "en": "visitor",
+    "ru": "посетитель",
+    "tr": "ˈvɪzɪtə(r)",
+    "dr": "a person who visits a place",
+    "ex": "We had many visitors today."
+  },
+  {
+    "id": 959,
+    "en": "vital",
+    "ru": "жизненно важный",
+    "tr": "ˈvaɪtl",
+    "dr": "extremely important",
+    "ex": "Water is vital for life."
+  },
+  {
+    "id": 960,
+    "en": "voice",
+    "ru": "голос",
+    "tr": "vɔɪs",
+    "dr": "the sound you make when you speak",
+    "ex": "She has a beautiful voice."
+  },
+  {
+    "id": 961,
+    "en": "volume",
+    "ru": "громкость",
+    "tr": "ˈvɒljuːm",
+    "dr": "how loud a sound is",
+    "ex": "Turn down the volume."
+  },
+  {
+    "id": 962,
+    "en": "vote",
+    "ru": "голосовать",
+    "tr": "vəʊt",
+    "dr": "to choose someone in an election",
+    "ex": "Did you vote yesterday?"
+  },
+  {
+    "id": 963,
+    "en": "wage",
+    "ru": "зарплата",
+    "tr": "weɪdʒ",
+    "dr": "money paid for work each week",
+    "ex": "The minimum wage went up."
+  },
+  {
+    "id": 964,
+    "en": "wake",
+    "ru": "просыпаться",
+    "tr": "weɪk",
+    "dr": "to stop sleeping",
+    "ex": "I wake up at seven."
+  },
+  {
+    "id": 965,
+    "en": "warn",
+    "ru": "предупреждать",
+    "tr": "wɔːn",
+    "dr": "to tell someone about danger",
+    "ex": "I warned him about the ice."
+  },
+  {
+    "id": 966,
+    "en": "warning",
+    "ru": "предупреждение",
+    "tr": "ˈwɔːnɪŋ",
+    "dr": "something that tells you of danger",
+    "ex": "The sign gave a warning."
+  },
+  {
+    "id": 967,
+    "en": "waste",
+    "ru": "тратить впустую",
+    "tr": "weɪst",
+    "dr": "to use too much of something",
+    "ex": "Don't waste water."
+  },
+  {
+    "id": 968,
+    "en": "wave",
+    "ru": "волна",
+    "tr": "weɪv",
+    "dr": "a moving line of water",
+    "ex": "The waves were very high."
+  },
+  {
+    "id": 969,
+    "en": "weak",
+    "ru": "слабый",
+    "tr": "wiːk",
+    "dr": "not strong",
+    "ex": "She felt weak after the illness."
+  },
+  {
+    "id": 970,
+    "en": "weakness",
+    "ru": "слабость",
+    "tr": "ˈwiːknəs",
+    "dr": "a lack of strength",
+    "ex": "Impatience is his weakness."
+  },
+  {
+    "id": 971,
+    "en": "wealth",
+    "ru": "богатство",
+    "tr": "welθ",
+    "dr": "a large amount of money",
+    "ex": "He inherited great wealth."
+  },
+  {
+    "id": 972,
+    "en": "weapon",
+    "ru": "оружие",
+    "tr": "ˈwepən",
+    "dr": "an object used to hurt people",
+    "ex": "The police found a weapon."
+  },
+  {
+    "id": 973,
+    "en": "weigh",
+    "ru": "весить",
+    "tr": "weɪ",
+    "dr": "to have a certain weight",
+    "ex": "How much do you weigh?"
+  },
+  {
+    "id": 974,
+    "en": "weight",
+    "ru": "вес",
+    "tr": "weɪt",
+    "dr": "how heavy something is",
+    "ex": "He lost some weight."
+  },
+  {
+    "id": 975,
+    "en": "welcome",
+    "ru": "добро пожаловать",
+    "tr": "ˈwelkəm",
+    "dr": "used to greet someone",
+    "ex": "Welcome to our home!"
+  },
+  {
+    "id": 976,
+    "en": "western",
+    "ru": "западный",
+    "tr": "ˈwestən",
+    "dr": "in or from the west",
+    "ex": "She comes from western Europe."
+  },
+  {
+    "id": 977,
+    "en": "whenever",
+    "ru": "всякий раз",
+    "tr": "wenˈevə(r)",
+    "dr": "at any time",
+    "ex": "Call me whenever you want."
+  },
+  {
+    "id": 978,
+    "en": "whether",
+    "ru": "ли",
+    "tr": "ˈweðə(r)",
+    "dr": "used to show a choice",
+    "ex": "I don't know whether he will come."
+  },
+  {
+    "id": 979,
+    "en": "whisper",
+    "ru": "шептать",
+    "tr": "ˈwɪspə(r)",
+    "dr": "to speak very quietly",
+    "ex": "She whispered in my ear."
+  },
+  {
+    "id": 980,
+    "en": "whole",
+    "ru": "целый",
+    "tr": "həʊl",
+    "dr": "complete",
+    "ex": "I ate the whole cake."
+  },
+  {
+    "id": 981,
+    "en": "wide",
+    "ru": "широкий",
+    "tr": "waɪd",
+    "dr": "large from side to side",
+    "ex": "The river is very wide."
+  },
+  {
+    "id": 982,
+    "en": "wild",
+    "ru": "дикий",
+    "tr": "waɪld",
+    "dr": "living in nature",
+    "ex": "Wild animals live in the forest."
+  },
+  {
+    "id": 983,
+    "en": "willing",
+    "ru": "готовый",
+    "tr": "ˈwɪlɪŋ",
+    "dr": "ready to do something",
+    "ex": "I am willing to help."
+  },
+  {
+    "id": 984,
+    "en": "wing",
+    "ru": "крыло",
+    "tr": "wɪŋ",
+    "dr": "the part a bird uses to fly",
+    "ex": "The bird has a broken wing."
+  },
+  {
+    "id": 985,
+    "en": "winner",
+    "ru": "победитель",
+    "tr": "ˈwɪnə(r)",
+    "dr": "a person who wins",
+    "ex": "The winner got a prize."
+  },
+  {
+    "id": 986,
+    "en": "wisdom",
+    "ru": "мудрость",
+    "tr": "ˈwɪzdəm",
+    "dr": "the ability to make good decisions",
+    "ex": "He is known for his wisdom."
+  },
+  {
+    "id": 987,
+    "en": "wise",
+    "ru": "мудрый",
+    "tr": "waɪz",
+    "dr": "having good judgment",
+    "ex": "She is a wise woman."
+  },
+  {
+    "id": 988,
+    "en": "wish",
+    "ru": "желание",
+    "tr": "wɪʃ",
+    "dr": "a hope for something",
+    "ex": "Make a wish."
+  },
+  {
+    "id": 989,
+    "en": "witness",
+    "ru": "свидетель",
+    "tr": "ˈwɪtnəs",
+    "dr": "a person who sees something happen",
+    "ex": "The witness spoke to the police."
+  },
+  {
+    "id": 990,
+    "en": "wonder",
+    "ru": "удивляться",
+    "tr": "ˈwʌndə(r)",
+    "dr": "to want to know something",
+    "ex": "I wonder who she is."
+  },
+  {
+    "id": 991,
+    "en": "wonderful",
+    "ru": "чудесный",
+    "tr": "ˈwʌndəfl",
+    "dr": "very good",
+    "ex": "We had a wonderful time."
+  },
+  {
+    "id": 992,
+    "en": "wood",
+    "ru": "дерево",
+    "tr": "wʊd",
+    "dr": "the hard material from trees",
+    "ex": "The table is made of wood."
+  },
+  {
+    "id": 993,
+    "en": "wool",
+    "ru": "шерсть",
+    "tr": "wʊl",
+    "dr": "soft hair from sheep",
+    "ex": "This sweater is made of wool."
+  },
+  {
+    "id": 994,
+    "en": "worried",
+    "ru": "обеспокоенный",
+    "tr": "ˈwʌrid",
+    "dr": "thinking about problems",
+    "ex": "She is worried about her exam."
+  },
+  {
+    "id": 995,
+    "en": "worry",
+    "ru": "беспокоиться",
+    "tr": "ˈwʌri",
+    "dr": "to think about problems",
+    "ex": "Don't worry about it."
+  },
+  {
+    "id": 996,
+    "en": "worth",
+    "ru": "стоящий",
+    "tr": "wɜːθ",
+    "dr": "having a certain value",
+    "ex": "The book is worth reading."
+  },
+  {
+    "id": 997,
+    "en": "wound",
+    "ru": "рана",
+    "tr": "wuːnd",
+    "dr": "an injury to the body",
+    "ex": "The wound is healing."
+  },
+  {
+    "id": 998,
+    "en": "wrist",
+    "ru": "запястье",
+    "tr": "rɪst",
+    "dr": "the joint between the hand and arm",
+    "ex": "She wears a watch on her wrist."
+  },
+  {
+    "id": 999,
+    "en": "yard",
+    "ru": "двор",
+    "tr": "jɑːd",
+    "dr": "an area next to a house",
+    "ex": "The children play in the yard."
+  },
+  {
+    "id": 1000,
+    "en": "youth",
+    "ru": "молодость",
+    "tr": "juːθ",
+    "dr": "the time when you are young",
+    "ex": "He spent his youth in Rome."
+  }
+]

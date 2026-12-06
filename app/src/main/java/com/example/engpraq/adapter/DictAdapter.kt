@@ -10,6 +10,8 @@ import android.widget.TextView
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.RecyclerView
 import com.example.engpraq.R
+import com.example.engpraq.data.B1WordDao
+import com.example.engpraq.data.B1WordEntity
 import com.example.engpraq.data.WordDao
 import com.example.engpraq.data.WordEntity
 import kotlinx.coroutines.CoroutineScope
@@ -31,8 +33,8 @@ class DictAdapter(private val wordDao: WordDao) : RecyclerView.Adapter<DictAdapt
     }
 
     override fun onBindViewHolder(holder: myViewHolder, position: Int) { // <- ЭТО ПО СУТИ ЦИКЛ
-        holder.engWord.text = elems[position].word
-        var dict_tr = elems[position].translation
+        holder.engWord.text = elems[position].en
+        var dict_tr = elems[position].ru
         val list = dict_tr.split(",", ";")
         val dict_status = elems[position].isSaved
         dict_tr = list[0]
@@ -44,14 +46,10 @@ class DictAdapter(private val wordDao: WordDao) : RecyclerView.Adapter<DictAdapt
         holder.dictStatus.setOnClickListener {
             val newStatus = !dict_status
 
-            val newIcon = if (!newStatus) R.drawable.unsaved else R.drawable.saved
-            holder.dictStatus.setImageResource(newIcon)
-
             CoroutineScope(Dispatchers.IO).launch {
-                wordDao.updateSavedStatus(elems[position].word, newStatus)
+                wordDao.updateSavedStatus(elems[position].id, newStatus)
             }
         }
-
     }
 
     override fun getItemCount(): Int {

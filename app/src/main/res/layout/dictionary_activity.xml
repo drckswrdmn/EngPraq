@@ -16,14 +16,17 @@
 
     <TextView
         android:id="@+id/dict_name"
-        android:layout_height="wrap_content"
-        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_width="200dp"
         android:text="EndPraqDictionary"
         android:textSize="20dp"
+        android:gravity="center"
+        android:background="@drawable/dict_name_bkgr"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/train_button"
-        android:layout_marginTop="5dp"/>
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="130dp"/>
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerView"
@@ -38,12 +41,14 @@
     <Button
         android:id="@+id/only_saved_btn"
         android:layout_height="40dp"
-        android:layout_width="80dp"
-        android:backgroundTint="#ffdc00"
+        android:layout_width="100dp"
+        android:background="@drawable/dict_choosen_button_off"
+        app:backgroundTint="@null"
         android:text="избранные"
-        android:textSize="7dp"
+        android:textSize="10dp"
         app:layout_constraintStart_toEndOf="@+id/dict_name"
         app:layout_constraintTop_toBottomOf="@id/train_button"
+        android:layout_marginTop="10dp"
         app:layout_constraintEnd_toEndOf="parent"/>
 
 

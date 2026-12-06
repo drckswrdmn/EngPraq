@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -23,13 +24,13 @@ abstract class AppDatabase : RoomDatabase() {
                 val instance = Room.databaseBuilder(
                     context.applicationContext,
                     AppDatabase::class.java,
-                    "word_database"
+                    "words_all_levels"
                 )
                     .addCallback(object : RoomDatabase.Callback() {
                         override fun onCreate(db: androidx.sqlite.db.SupportSQLiteDatabase) {
                             super.onCreate(db)
                             CoroutineScope(Dispatchers.IO).launch {
-                                val jsonString = loadJSONFromAsset(context, "words.json")
+                                val jsonString = loadJSONFromAsset(context, "words_all_levels.json")
                                 if (jsonString != null) {
                                     val words = parseJsonToWords(jsonString)
                                     getDataBase(context).wordDao().insertAll(words)
@@ -38,8 +39,8 @@ abstract class AppDatabase : RoomDatabase() {
                         }
                     })
                     .build()
-                    INSTANCE = instance
-                    instance
+                INSTANCE = instance
+                instance
             }
         }
 
@@ -64,15 +65,31 @@ abstract class AppDatabase : RoomDatabase() {
                 for (i in 0 until jsonArray.length()) {
                     val jsonObject = jsonArray.getJSONObject(i)
 
+                    val id = jsonObject.getInt("id")
                     val word = jsonObject.getString("en")
                     val translation = jsonObject.getString("ru")
+                    val transcription = jsonObject.getString("tr")
+                    val description = jsonObject.getString("dr")
+                    val example = jsonObject.getString("ex")
+                    val level = jsonObject.getString("level")
 
-                    wordsList.add(WordEntity(word = word, translation = translation))
+                    wordsList.add(
+                        WordEntity(
+                            id = id,
+                            en = word,
+                            ru = translation,
+                            transcription = transcription,
+                            description = description,
+                            example = example,
+                            level = level
+                        )
+                    )
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
             }
             return wordsList
         }
+
     }
 }

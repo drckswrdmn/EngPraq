@@ -11,6 +11,9 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.example.engpraq.data.AppDatabase
+import com.example.engpraq.data.B1AppDatabase
+import com.example.engpraq.data.B1WordDao
+import com.example.engpraq.data.B1WordEntity
 import com.example.engpraq.data.WordDao
 import com.example.engpraq.data.WordEntity
 import com.google.android.material.snackbar.Snackbar
@@ -19,8 +22,8 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
-    private lateinit var db: AppDatabase
-    private lateinit var wordDao: WordDao
+    private lateinit var db: B1AppDatabase
+    private lateinit var wordDao: B1WordDao
 
     private var index = 0
     private var indexmode = 0
@@ -30,7 +33,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var statusButton: Button
     private lateinit var modeButton: Button
 
-    private var curWordEntity: WordEntity? = null
+    private var curWordEntity: B1WordEntity? = null
 
     val statuses = listOf(
         R.drawable.unsaved,
@@ -57,7 +60,7 @@ class MainActivity : AppCompatActivity() {
 
         lifecycleScope.launch {
             delay(time)
-            var allWords = mutableListOf<WordEntity>()
+            var allWords = mutableListOf<B1WordEntity>()
 
             if (indexmode == 0) {
                 allWords = wordDao.getAllWordsList().toMutableList()
@@ -92,8 +95,8 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.main_activity)
 
-        db = AppDatabase.getDataBase(this)
-        wordDao = db.wordDao()
+        db = B1AppDatabase.getDataBase(this)
+        wordDao = db.b1WordDao()
 
         val rootLayout = findViewById<View>(R.id.main_layout)
         val ansButton = findViewById<Button>(R.id.answering)
@@ -159,7 +162,7 @@ class MainActivity : AppCompatActivity() {
                 val newStatus = !curWord.isSaved
 
                 lifecycleScope.launch {
-                    wordDao.updateSavedStatus(curWord.word, newStatus)
+                    wordDao.updateSavedStatus(curWord.id, newStatus)
                     curWordEntity = curWord.copy(isSaved = newStatus)
                     updateStatusIcon()
                 }
