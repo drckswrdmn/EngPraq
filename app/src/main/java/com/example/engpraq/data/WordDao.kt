@@ -13,8 +13,11 @@ import kotlinx.coroutines.flow.Flow
     @Query("SELECT * FROM words_all_levels WHERE level = :lvl")
     suspend fun getAllLevelWordsList(lvl: String): List<WordEntity>
 
-    @Query("SELECT * FROM words_all_levels WHERE isSaved = 1")
-    fun getSavedWords(): Flow<List<WordEntity>>
+    @Query("SELECT * FROM words_all_levels WHERE isSaved = 1 AND level = :lvl ")
+    fun getSavedWords(lvl: String): Flow<List<WordEntity>>
+
+    @Query("SELECT * FROM words_all_levels WHERE isSaved AND level = :lvl")
+    suspend fun getSavedWordsList(lvl: String): List<WordEntity>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertAll(words: List<WordEntity>)

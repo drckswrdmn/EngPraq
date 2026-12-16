@@ -13,7 +13,7 @@
         android:theme="@style/Theme.EngPraq">
 
         <activity
-            android:name=".MainActivity"
+            android:name=".HomeActivity"
             android:windowSoftInputMode="adjustResize"
             android:exported="true">
             <intent-filter>
@@ -23,6 +23,8 @@
         </activity>
 
         <activity android:name=".DictActivity"/>
+
+        <activity android:name=".TrainActivity"/>
 
     </application>
 

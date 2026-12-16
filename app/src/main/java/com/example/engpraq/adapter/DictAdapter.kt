@@ -9,9 +9,8 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.RecyclerView
+import com.example.engpraq.DictActivity
 import com.example.engpraq.R
-import com.example.engpraq.data.B1WordDao
-import com.example.engpraq.data.B1WordEntity
 import com.example.engpraq.data.WordDao
 import com.example.engpraq.data.WordEntity
 import kotlinx.coroutines.CoroutineScope
@@ -40,11 +39,21 @@ class DictAdapter(private val wordDao: WordDao) : RecyclerView.Adapter<DictAdapt
         dict_tr = list[0]
         holder.ruWord.text = dict_tr
 
-        val iconStatus = if (!dict_status) R.drawable.unsaved else R.drawable.saved
+        var iconStatus = if (!dict_status) R.drawable.unsaved else R.drawable.saved
         holder.dictStatus.setImageResource(iconStatus)
 
         holder.dictStatus.setOnClickListener {
-            val newStatus = !dict_status
+            val curentWord = elems[position]
+            val newStatus = !curentWord.isSaved
+
+            val updatedWord = elems[position].copy(isSaved = newStatus)
+
+            val newList = elems.toMutableList()
+            newList[position] = updatedWord
+            elems = newList
+
+            iconStatus = if (!newStatus) R.drawable.unsaved else R.drawable.saved
+            holder.dictStatus.setImageResource(iconStatus)
 
             CoroutineScope(Dispatchers.IO).launch {
                 wordDao.updateSavedStatus(elems[position].id, newStatus)

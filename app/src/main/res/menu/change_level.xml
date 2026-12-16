@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/A1" android:title="A1" />
+    <item android:id="@+id/A2" android:title="A2" />
+    <item android:id="@+id/B1" android:title="B1" />
+    <item android:id="@+id/B2" android:title="B2" />
+    <item android:id="@+id/C1" android:title="C1" />
+</menu>

@@ -1,19 +1,19 @@
 package com.example.engpraq
 
-import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import android.view.View
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageView
+import android.widget.PopupMenu
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
+import com.example.engpraq.Utils.changeLevel
 import com.example.engpraq.data.AppDatabase
-import com.example.engpraq.data.B1AppDatabase
-import com.example.engpraq.data.B1WordDao
-import com.example.engpraq.data.B1WordEntity
+
 import com.example.engpraq.data.WordDao
 import com.example.engpraq.data.WordEntity
 import com.google.android.material.snackbar.Snackbar
@@ -21,9 +21,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
-class MainActivity : AppCompatActivity() {
-    private lateinit var db: B1AppDatabase
-    private lateinit var wordDao: B1WordDao
+class TrainActivity : AppCompatActivity() {
+    private lateinit var db: AppDatabase
+    private lateinit var wordDao: WordDao
 
     private var index = 0
     private var indexmode = 0
@@ -32,8 +32,11 @@ class MainActivity : AppCompatActivity() {
     private lateinit var enter: EditText
     private lateinit var statusButton: Button
     private lateinit var modeButton: Button
+    private lateinit var levelBtn: Button
 
-    private var curWordEntity: B1WordEntity? = null
+    private var curWordEntity: WordEntity? = null
+
+    private var wordsLevel = "A1"
 
     val statuses = listOf(
         R.drawable.unsaved,
@@ -60,16 +63,16 @@ class MainActivity : AppCompatActivity() {
 
         lifecycleScope.launch {
             delay(time)
-            var allWords = mutableListOf<B1WordEntity>()
+            var allWords = mutableListOf<WordEntity>()
 
             if (indexmode == 0) {
-                allWords = wordDao.getAllWordsList().toMutableList()
+                allWords = wordDao.getAllLevelWordsList(wordsLevel).toMutableList()
             } else {
-                allWords = wordDao.getSavedWords().first().toMutableList()
+                allWords = wordDao.getSavedWords(wordsLevel).first().toMutableList()
             }
             if (allWords.isNotEmpty()) {
                 curWordEntity = allWords.random()
-                text.text = curWordEntity?.word
+                text.text = curWordEntity?.en
             }
 
             enter.text?.clear()
@@ -93,10 +96,10 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
 
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.main_activity)
+        setContentView(R.layout.train_voc_activity)
 
-        db = B1AppDatabase.getDataBase(this)
-        wordDao = db.b1WordDao()
+        db = AppDatabase.getDataBase(this)
+        wordDao = db.wordDao()
 
         val rootLayout = findViewById<View>(R.id.main_layout)
         val ansButton = findViewById<Button>(R.id.answering)
@@ -110,11 +113,11 @@ class MainActivity : AppCompatActivity() {
         text.text = "Загрузка . . ."
 
         lifecycleScope.launch {
-            wordDao.getAllWords().collect { allWords ->
+            wordDao.getAllLevelWords(wordsLevel).collect { allWords ->
                 if (allWords.isNotEmpty()) {
                     if (curWordEntity == null) {
                         curWordEntity = allWords.random()
-                        text.text = curWordEntity?.word
+                        text.text = curWordEntity?.en
                         updateStatusIcon()
                     }
                 } else {
@@ -125,7 +128,7 @@ class MainActivity : AppCompatActivity() {
 
         ansButton.setOnClickListener {
             val userInput = enter.text.toString().replace(" ", "").lowercase()
-            val curTranslation = curWordEntity?.translation ?: ""
+            val curTranslation = curWordEntity?.ru ?: ""
 
             var acceptWords = curTranslation.split(",").toMutableList()
 
@@ -152,7 +155,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         idkButton.setOnClickListener {
-            val curTranslation = curWordEntity?.translation ?: ""
+            val curTranslation = curWordEntity?.ru ?: ""
             showNextWord("Перевод: ${curTranslation}", rootLayout, false, 2000L,idkButton, ansButton)
         }
 
@@ -179,9 +182,15 @@ class MainActivity : AppCompatActivity() {
             modeButton.setBackgroundResource(modes[indexmode])
         }
 
-        val intent = Intent(this, DictActivity::class.java)
-        findViewById<Button>(R.id.dict_button).setOnClickListener {
-            startActivity(intent)
+        levelBtn = findViewById<Button>(R.id.train_level)
+
+        levelBtn.setOnClickListener {
+            Utils.changeLevel(levelBtn = levelBtn) {selectedLevel ->
+                wordsLevel = selectedLevel
+            }
         }
+
+
+        NavBarHelper.setupNavBar(this)
     }
 }
